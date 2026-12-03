@@ -1,0 +1,4134 @@
+{
+ "buffer_m": 1500,
+ "count": 250,
+ "places": [
+  {
+   "id": "wd:Q85763145",
+   "name": "George L. Coleman Sr. House",
+   "description": "house in Miami, Oklahoma",
+   "lon": -94.861111111,
+   "lat": 36.883333333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85763145",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "83002113",
+   "distance_to_corridor_m": 1419
+  },
+  {
+   "id": "wd:Q138948137",
+   "name": "St. James Hotel",
+   "description": "historic building in Miami, Oklahoma, United States",
+   "lon": -94.87627,
+   "lat": 36.87481,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138948137",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "83002115",
+   "distance_to_corridor_m": 15
+  },
+  {
+   "id": "wd:Q55757612",
+   "name": "Miami Marathon Oil Company Service Station",
+   "description": "filling station in Miami, United States of America",
+   "lon": -94.87694444,
+   "lat": 36.86972222,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757612",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000041",
+   "distance_to_corridor_m": 55
+  },
+  {
+   "id": "wd:Q43185436",
+   "name": "Coleman Theatre",
+   "description": "theater and former movie theater in Miami, Oklahoma, United States",
+   "lon": -94.877791,
+   "lat": 36.87644,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q43185436",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "83002114",
+   "distance_to_corridor_m": 20
+  },
+  {
+   "id": "wd:Q138948043",
+   "name": "Dobson Family House",
+   "description": "historic house in Miami, Oklahoma, United States",
+   "lon": -94.87905,
+   "lat": 36.87311,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138948043",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "11000340",
+   "distance_to_corridor_m": 132
+  },
+  {
+   "id": "wd:Q138947976",
+   "name": "Riviera Courts-Motel",
+   "description": "historic building in Miami, Oklahoma, United States",
+   "lon": -94.90041,
+   "lat": 36.86583,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138947976",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000524",
+   "distance_to_corridor_m": 58
+  },
+  {
+   "id": "wd:Q55624659",
+   "name": "Narcissa D-X Gas Station",
+   "description": "gas station in Ottawa County, Oklahoma",
+   "lon": -94.92666667,
+   "lat": 36.80083333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55624659",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "03001240",
+   "distance_to_corridor_m": 45
+  },
+  {
+   "id": "wd:Q125342213",
+   "name": "Horse Creek Bridge",
+   "description": null,
+   "lon": -94.9566205,
+   "lat": 36.6969826,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q125342213",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000040",
+   "distance_to_corridor_m": 5
+  },
+  {
+   "id": "wd:Q55757609",
+   "name": "Cities Service Station",
+   "description": "United States historic place in Afton, Oklahoma, United States",
+   "lon": -94.96555556,
+   "lat": 36.6925,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757609",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000039",
+   "distance_to_corridor_m": 27
+  },
+  {
+   "id": "wd:Q55757479",
+   "name": "McDougal Filling Station",
+   "description": "filling station in Craig County, United States of America",
+   "lon": -95.08944444,
+   "lat": 36.62722222,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757479",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000521",
+   "distance_to_corridor_m": 30
+  },
+  {
+   "id": "wd:Q125342274",
+   "name": "Little Cabin Creek Bridge",
+   "description": "bridge in Craig County, Oklahoma, United States",
+   "lon": -95.1201025,
+   "lat": 36.6268949,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q125342274",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "09000072",
+   "distance_to_corridor_m": 2
+  },
+  {
+   "id": "wd:Q4818738",
+   "name": "Attucks School",
+   "description": "historic school building in Vinita, Oklahoma, USA",
+   "lon": -95.151074,
+   "lat": 36.630616,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4818738",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "09000974",
+   "distance_to_corridor_m": 656
+  },
+  {
+   "id": "wd:Q55757642",
+   "name": "Randall Tire Company",
+   "description": null,
+   "lon": -95.15194444,
+   "lat": 36.64166667,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757642",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000029",
+   "distance_to_corridor_m": 387
+  },
+  {
+   "id": "wd:Q138807708",
+   "name": "Hotel Vinita",
+   "description": "historic building in Vinita, Oklahoma, United States",
+   "lon": -95.15596,
+   "lat": 36.63683,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138807708",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "94001608",
+   "distance_to_corridor_m": 32
+  },
+  {
+   "id": "wd:Q55757613",
+   "name": "Spraker Service Station",
+   "description": "filling station in Vinita, United States of America",
+   "lon": -95.15611111,
+   "lat": 36.635,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757613",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000030",
+   "distance_to_corridor_m": 42
+  },
+  {
+   "id": "wd:Q5453296",
+   "name": "First Methodist Episcopal Church, South",
+   "description": "historic church in Vinita, Oklahoma, United States",
+   "lon": -95.158056,
+   "lat": 36.638056,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5453296",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "99000673",
+   "distance_to_corridor_m": 260
+  },
+  {
+   "id": "wd:Q138807665",
+   "name": "Carselowey House",
+   "description": "historic house in Vinita, Oklahoma, United States",
+   "lon": -95.15823,
+   "lat": 36.64654,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138807665",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "11000894",
+   "distance_to_corridor_m": 930
+  },
+  {
+   "id": "wd:Q106544621",
+   "name": "Pryor Creek Bridge",
+   "description": "road bridge in Rogers County, Oklahoma",
+   "lon": -95.415055555,
+   "lat": 36.538416666,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q106544621",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "06000796",
+   "distance_to_corridor_m": 3
+  },
+  {
+   "id": "wd:Q139042993",
+   "name": "Chelsea Motel",
+   "description": "historic building in Chelsea, Oklahoma, United States",
+   "lon": -95.42628,
+   "lat": 36.53755,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139042993",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000525",
+   "distance_to_corridor_m": 46
+  },
+  {
+   "id": "wd:Q139043035",
+   "name": "Hogue House",
+   "description": "historic house in Chelsea, Oklahoma, United States",
+   "lon": -95.43492,
+   "lat": 36.53105,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139043035",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "82001498",
+   "distance_to_corridor_m": 180
+  },
+  {
+   "id": "wd:Q55757648",
+   "name": "Foyil Filling Station",
+   "description": null,
+   "lon": -95.52,
+   "lat": 36.43416667,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757648",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "15000875",
+   "distance_to_corridor_m": 19
+  },
+  {
+   "id": "wd:Q139043083",
+   "name": "The Belvidere",
+   "description": "historic house in Claremore, Oklahoma, United States",
+   "lon": -95.61026,
+   "lat": 36.31107,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139043083",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "82003696",
+   "distance_to_corridor_m": 549
+  },
+  {
+   "id": "wd:Q139043233",
+   "name": "Will Rogers Hotel",
+   "description": "historic building in Claremore, Oklahoma, United States",
+   "lon": -95.61573,
+   "lat": 36.31262,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139043233",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "94001508",
+   "distance_to_corridor_m": 34
+  },
+  {
+   "id": "wd:Q55757647",
+   "name": "Claremore Auto Dealership",
+   "description": "building in Claremore, United States of America",
+   "lon": -95.61722222,
+   "lat": 36.31277778,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757647",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000042",
+   "distance_to_corridor_m": 7
+  },
+  {
+   "id": "wd:Q18379372",
+   "name": "White City",
+   "description": "human settlement in Tulsa, Oklahoma, United States of America",
+   "lon": -95.9175,
+   "lat": 36.1511,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q18379372",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "01000663",
+   "distance_to_corridor_m": 359
+  },
+  {
+   "id": "wd:Q8003051",
+   "name": "Will Rogers High School",
+   "description": "school in Tulsa, Oklahoma",
+   "lon": -95.933272,
+   "lat": 36.153833,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q8003051",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "07000918",
+   "distance_to_corridor_m": 668
+  },
+  {
+   "id": "wd:Q55757615",
+   "name": "Sinclair Service Station",
+   "description": "historic petrol station in Tulsa, Oklahoma, USA",
+   "lon": -95.937909839,
+   "lat": 36.148023172,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757615",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "96001486",
+   "distance_to_corridor_m": 20
+  },
+  {
+   "id": "wd:Q119240964",
+   "name": "Casa Loma Hotel",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.95278,
+   "lat": 36.14778,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q119240964",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "10000805",
+   "distance_to_corridor_m": 5
+  },
+  {
+   "id": "wd:Q43189600",
+   "name": "Circle Cinema Theatre",
+   "description": "movie theater in Tulsa, Oklahoma, United States",
+   "lon": -95.9582842,
+   "lat": 36.1595596,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q43189600",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "03000098",
+   "distance_to_corridor_m": 10
+  },
+  {
+   "id": "wd:Q139265242",
+   "name": "Phillips 66 Station No. 473",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.95967,
+   "lat": 36.15971,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139265242",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04001332",
+   "distance_to_corridor_m": 134
+  },
+  {
+   "id": "wd:Q5562146",
+   "name": "Gillette",
+   "description": "human settlement in Tulsa, Oklahoma, United States of America",
+   "lon": -95.95997,
+   "lat": 36.13913,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5562146",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "82003702",
+   "distance_to_corridor_m": 968
+  },
+  {
+   "id": "wd:Q17059534",
+   "name": "Yorktown",
+   "description": "historic district in Tulsa, Oklahoma, United States",
+   "lon": -95.96206,
+   "lat": 36.13695,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17059534",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "02000657",
+   "distance_to_corridor_m": 1211
+  },
+  {
+   "id": "wd:Q139265092",
+   "name": "Robert Lawton Jones House",
+   "description": "historic house in Tulsa, Oklahoma, United States",
+   "lon": -95.96444,
+   "lat": 36.09465,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139265092",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "01001355",
+   "distance_to_corridor_m": 520
+  },
+  {
+   "id": "wd:Q139265278",
+   "name": "Tulsa Monument Company",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.96592,
+   "lat": 36.14805,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139265278",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "08000849",
+   "distance_to_corridor_m": 22
+  },
+  {
+   "id": "wd:Q28406494",
+   "name": "The Church Studio",
+   "description": "historic church in Oklahoma, United States",
+   "lon": -95.9696,
+   "lat": 36.1565,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q28406494",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "100001595",
+   "distance_to_corridor_m": 130
+  },
+  {
+   "id": "wd:Q7653464",
+   "name": "Swan Lake",
+   "description": "historic district in Tulsa, Oklahoma",
+   "lon": -95.97,
+   "lat": 36.135556,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7653464",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "98000140",
+   "distance_to_corridor_m": 1371
+  },
+  {
+   "id": "nps-greenbook:737",
+   "name": "Lincoln Lodge",
+   "description": "Hotel",
+   "address": "1407-1/2 E. 15th St.",
+   "city": "Tulsa",
+   "dates_of_operation": "1941",
+   "legacy_status": "S",
+   "lon": -95.97302099989085,
+   "lat": 36.14068399980716,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 801
+  },
+  {
+   "id": "wd:Q23135079",
+   "name": "Tracy Park Historic District",
+   "description": "historic neighborhood in Tulsa, Oklahoma",
+   "lon": -95.976944444,
+   "lat": 36.145833333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q23135079",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "82003707",
+   "distance_to_corridor_m": 228
+  },
+  {
+   "id": "wd:Q7852333",
+   "name": "Tulsa Fire Alarm Building",
+   "description": "fire station in Oklahoma, United States of America",
+   "lon": -95.978728,
+   "lat": 36.149869,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7852333",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "03000879",
+   "distance_to_corridor_m": 221
+  },
+  {
+   "id": "nps-greenbook:738",
+   "name": "Manard Hotel",
+   "description": "Hotel",
+   "address": "922 E. Haskell Pl.",
+   "city": "Tulsa",
+   "dates_of_operation": "1939-1941",
+   "legacy_status": "D",
+   "lon": -95.98062480937621,
+   "lat": 36.16408427174901,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 710
+  },
+  {
+   "id": "wd:Q123425399",
+   "name": "Cheairs Furniture Company Building",
+   "description": "1934 building in Tulsa, Oklahoma, US",
+   "lon": -95.981833,
+   "lat": 36.153162,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q123425399",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "100002546",
+   "distance_to_corridor_m": 407
+  },
+  {
+   "id": "wd:Q139297362",
+   "name": "Hooper Brothers Coffee Company Building",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.98273,
+   "lat": 36.15923,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139297362",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "78002272",
+   "distance_to_corridor_m": 185
+  },
+  {
+   "id": "nps-greenbook:742",
+   "name": "Miller Hotel",
+   "description": "Hotel",
+   "address": "124 N. Hartford St.",
+   "city": "Tulsa",
+   "dates_of_operation": "1950-1963",
+   "legacy_status": "D",
+   "lon": -95.98412833690064,
+   "lat": 36.158494631556955,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 158
+  },
+  {
+   "id": "wd:Q4947741",
+   "name": "Boston Avenue Methodist Church",
+   "description": "church building in Tulsa, United States of America",
+   "lon": -95.984444,
+   "lat": 36.143889,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4947741",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "78002270",
+   "distance_to_corridor_m": 396
+  },
+  {
+   "id": "wd:Q117455403",
+   "name": "Blue Dome Historic District",
+   "description": "historic district in Tulsa, Oklahoma, United States",
+   "lon": -95.98469,
+   "lat": 36.15451,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q117455403",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "11000895",
+   "distance_to_corridor_m": 229
+  },
+  {
+   "id": "wd:Q139265205",
+   "name": "Vickery Phillips 66 Station",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.98499,
+   "lat": 36.15189,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139265205",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000135",
+   "distance_to_corridor_m": 90
+  },
+  {
+   "id": "nps-greenbook:736",
+   "name": "Lincoln Hotel",
+   "description": "Hotel",
+   "address": "6416 E. Archer St.",
+   "city": "Tulsa",
+   "dates_of_operation": "1939-1948",
+   "legacy_status": "D",
+   "lon": -95.98575284307393,
+   "lat": 36.15989805089049,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 359
+  },
+  {
+   "id": "nps-greenbook:747",
+   "name": "Small Hotel",
+   "description": "Hotel",
+   "address": "615 E. Archer St.",
+   "city": "Tulsa",
+   "dates_of_operation": "1930-1963",
+   "legacy_status": "D",
+   "lon": -95.9858520000133,
+   "lat": 36.15993200032473,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 366
+  },
+  {
+   "id": "nps-greenbook:755",
+   "name": "Williams Hotel",
+   "description": "Hotel",
+   "address": "606-1/2 E. Archer St.",
+   "city": "Tulsa",
+   "dates_of_operation": "1949",
+   "legacy_status": "D",
+   "lon": -95.9858806877119,
+   "lat": 36.15980239491336,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 354
+  },
+  {
+   "id": "nps-greenbook:748",
+   "name": "Spinner Café",
+   "description": "Restaurant",
+   "address": "611 E. Archer St.",
+   "city": "Tulsa",
+   "dates_of_operation": "1949",
+   "legacy_status": "D",
+   "lon": -95.98590399989183,
+   "lat": 36.159913000276795,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 366
+  },
+  {
+   "id": "nps-greenbook:734",
+   "name": "Lafayette Hotel",
+   "description": "Hotel",
+   "address": "604 E. Archer St.",
+   "city": "Tulsa",
+   "dates_of_operation": "1949-1959",
+   "legacy_status": "D",
+   "lon": -95.98592599963315,
+   "lat": 36.15978600002898,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 354
+  },
+  {
+   "id": "nps-greenbook:746",
+   "name": "Royal Hotel",
+   "description": "Hotel",
+   "address": "605 E. Archer St.",
+   "city": "Tulsa",
+   "dates_of_operation": "1939-1949",
+   "legacy_status": "D",
+   "lon": -95.98598099988473,
+   "lat": 36.1598859997045,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 366
+  },
+  {
+   "id": "nps-greenbook:740",
+   "name": "Meharry Drug Co.",
+   "description": "Fountain Service",
+   "address": "101 Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1939-1947",
+   "legacy_status": "S",
+   "lon": -95.98603556265677,
+   "lat": 36.15985144899622,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 364
+  },
+  {
+   "id": "nps-greenbook:753",
+   "name": "Warren Inn",
+   "description": "Restaurant",
+   "address": "Archer Ave. & Greenwood St.",
+   "city": "Tulsa",
+   "dates_of_operation": "1949",
+   "legacy_status": "US",
+   "lon": -95.98606187431143,
+   "lat": 36.15978374586808,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 359
+  },
+  {
+   "id": "nps-greenbook:752",
+   "name": "Warren Hotel",
+   "description": "Hotel",
+   "address": "105 N. Greenwood St.",
+   "city": "Tulsa",
+   "dates_of_operation": "1941-1949",
+   "legacy_status": "S",
+   "lon": -95.98606435276331,
+   "lat": 36.15989666198705,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 370
+  },
+  {
+   "id": "nps-greenbook:751",
+   "name": "The Upstairs Dining Room",
+   "description": "Restaurant",
+   "address": "119-1/2 N. Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1950-1961",
+   "legacy_status": "D",
+   "lon": -95.98618170507876,
+   "lat": 36.16013680556493,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 399
+  },
+  {
+   "id": "nps-greenbook:731",
+   "name": "Del Rio Hotel",
+   "description": "Hotel",
+   "address": "607-1/2 N. Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1950-1963",
+   "legacy_status": "D",
+   "lon": -95.986223019497,
+   "lat": 36.163238666705425,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 717
+  },
+  {
+   "id": "nps-greenbook:726",
+   "name": "Art's Chili Parlor",
+   "description": "Restaurant",
+   "address": "110 N. Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1949-1961",
+   "legacy_status": "S",
+   "lon": -95.98626670546759,
+   "lat": 36.16004479220816,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 392
+  },
+  {
+   "id": "nps-greenbook:725",
+   "name": "(Mrs.) W.H. Smith T.H.",
+   "description": "Rooms",
+   "address": "124-1/2 N. Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1930-1963",
+   "legacy_status": "S",
+   "lon": -95.98631202098208,
+   "lat": 36.16012641094113,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 402
+  },
+  {
+   "id": "wd:Q139265528",
+   "name": "Vernon A.M.E. Church",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.98633,
+   "lat": 36.16156,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139265528",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "100002547",
+   "distance_to_corridor_m": 550
+  },
+  {
+   "id": "nps-greenbook:741",
+   "name": "Meharry Drug Co.",
+   "description": "Fountain Service",
+   "address": "126 N. Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1949",
+   "legacy_status": "S",
+   "lon": -95.9863332679352,
+   "lat": 36.16018532708797,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 409
+  },
+  {
+   "id": "nps-greenbook:756",
+   "name": "YMCA (W.L. Hutcherson Br.)",
+   "description": "Rooms",
+   "address": "331 N. Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1952",
+   "legacy_status": "D",
+   "lon": -95.98649008503772,
+   "lat": 36.16179693013538,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 580
+  },
+  {
+   "id": "nps-greenbook:728",
+   "name": "Barbeque Restaurant",
+   "description": "Restaurant",
+   "address": "1111 N. Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1939-1948",
+   "legacy_status": "D",
+   "lon": -95.98653200581876,
+   "lat": 36.16956185359447,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 1384
+  },
+  {
+   "id": "nps-greenbook:739",
+   "name": "McHunt Hotel",
+   "description": "Hotel",
+   "address": "1121 N. Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1939-1963",
+   "legacy_status": "D",
+   "lon": -95.98656433798247,
+   "lat": 36.16987142278559,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 1418
+  },
+  {
+   "id": "nps-greenbook:735",
+   "name": "Lewis Lunch Room",
+   "description": "Restaurant",
+   "address": "Cameron St. & Greenwood Ave.",
+   "city": "Tulsa",
+   "dates_of_operation": "1949",
+   "legacy_status": "D",
+   "lon": -95.98658500013231,
+   "lat": 36.16118999966603,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 521
+  },
+  {
+   "id": "wd:Q3116157",
+   "name": "Greenwood District",
+   "description": "human settlement in Tulsa, Oklahoma, United States of America",
+   "lon": -95.9866,
+   "lat": 36.1617,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3116157",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "100008199",
+   "distance_to_corridor_m": 574
+  },
+  {
+   "id": "nps-greenbook:745",
+   "name": "Red Wing Hotel",
+   "description": "Hotel",
+   "address": "206 N. Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1939-1949",
+   "legacy_status": "D",
+   "lon": -95.9866672480831,
+   "lat": 36.16075932439612,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 480
+  },
+  {
+   "id": "nps-greenbook:743",
+   "name": "Mrs. R.C. Baughman",
+   "description": "Rooms",
+   "address": "320 N. Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1930-1939",
+   "legacy_status": "D",
+   "lon": -95.98674983020716,
+   "lat": 36.16162299992937,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 571
+  },
+  {
+   "id": "nps-greenbook:732",
+   "name": "Gray's Rooms for Transients",
+   "description": "Rooms",
+   "address": "332 N. Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1949",
+   "legacy_status": "D",
+   "lon": -95.98676441345751,
+   "lat": 36.16182692971713,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 592
+  },
+  {
+   "id": "wd:Q21016210",
+   "name": "Southwestern Bell Main Dial Building",
+   "description": "building in Tulsa, United States of America",
+   "lon": -95.98697,
+   "lat": 36.15285,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q21016210",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003445",
+   "distance_to_corridor_m": 32
+  },
+  {
+   "id": "nps-greenbook:733",
+   "name": "Grayson's Tavern",
+   "description": "Restaurant",
+   "address": "1004 N. Greenwood",
+   "city": "Tulsa",
+   "dates_of_operation": "1949",
+   "legacy_status": "D",
+   "lon": -95.98703449374429,
+   "lat": 36.16850786475238,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 1288
+  },
+  {
+   "id": "nps-greenbook:758",
+   "name": "Your Cab",
+   "description": "Restaurant",
+   "address": "517 E. Brady St.",
+   "city": "Tulsa",
+   "dates_of_operation": "1939-1949",
+   "legacy_status": "D",
+   "lon": -95.98717828527519,
+   "lat": 36.16064039486342,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 486
+  },
+  {
+   "id": "wd:Q7191777",
+   "name": "Pierce Block",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.98746,
+   "lat": 36.15493,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7191777",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79002033",
+   "distance_to_corridor_m": 19
+  },
+  {
+   "id": "wd:Q19864040",
+   "name": "Ambassador Hotel",
+   "description": "historic hotel in Tulsa, Oklahoma, United States",
+   "lon": -95.9875,
+   "lat": 36.1428,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q19864040",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "99001085",
+   "distance_to_corridor_m": 378
+  },
+  {
+   "id": "wd:Q139296704",
+   "name": "Blue Cross Blue Shield of Oklahoma Building",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.98813,
+   "lat": 36.14431,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139296704",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "16000624",
+   "distance_to_corridor_m": 201
+  },
+  {
+   "id": "wd:Q7082274",
+   "name": "Oklahoma Natural Gas Company Building",
+   "description": null,
+   "lon": -95.988333,
+   "lat": 36.15,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7082274",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003458",
+   "distance_to_corridor_m": 19
+  },
+  {
+   "id": "wd:Q126478327",
+   "name": "Tulsa Municipal Building",
+   "description": "city hall in Tulsa, Oklahoma, United States",
+   "lon": -95.988333333,
+   "lat": 36.152777777,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q126478327",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "75001574",
+   "distance_to_corridor_m": 148
+  },
+  {
+   "id": "wd:Q3381275",
+   "name": "Philtower Building",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.988611,
+   "lat": 36.151944,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3381275",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79002032",
+   "distance_to_corridor_m": 207
+  },
+  {
+   "id": "wd:Q18156803",
+   "name": "Philcade Building",
+   "description": "Office building in Tulsa, Oklahoma, U.S.",
+   "lon": -95.988662,
+   "lat": 36.151496,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q18156803",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "86002196",
+   "distance_to_corridor_m": 183
+  },
+  {
+   "id": "wd:Q4816823",
+   "name": "Atlas Life Building",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.988889,
+   "lat": 36.152222,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4816823",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "09000358",
+   "distance_to_corridor_m": 218
+  },
+  {
+   "id": "wd:Q6840691",
+   "name": "Mid-Continent Tower",
+   "description": "office in Tulsa, Oklahoma",
+   "lon": -95.989006,
+   "lat": 36.152603,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6840691",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79002029",
+   "distance_to_corridor_m": 211
+  },
+  {
+   "id": "wd:Q21015927",
+   "name": "Boulder on the Park",
+   "description": null,
+   "lon": -95.9893,
+   "lat": 36.1342,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q21015927",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "03000872",
+   "distance_to_corridor_m": 1307
+  },
+  {
+   "id": "wd:Q139265554",
+   "name": "Elizabeth Manor",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.98933,
+   "lat": 36.13537,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139265554",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "15000329",
+   "distance_to_corridor_m": 1177
+  },
+  {
+   "id": "wd:Q139300139",
+   "name": "Public Service of Oklahoma Building",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.98972,
+   "lat": 36.15026,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139300139",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003443",
+   "distance_to_corridor_m": 95
+  },
+  {
+   "id": "wd:Q6128571",
+   "name": "James Alexander Veasey House",
+   "description": "historic house in Oklahoma, United States",
+   "lon": -95.989722,
+   "lat": 36.136667,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6128571",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "89001006",
+   "distance_to_corridor_m": 1032
+  },
+  {
+   "id": "wd:Q6801159",
+   "name": "McFarlin Building",
+   "description": "office in Tulsa, Oklahoma",
+   "lon": -95.989722222,
+   "lat": 36.151666666,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6801159",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79002030",
+   "distance_to_corridor_m": 239
+  },
+  {
+   "id": "nps-greenbook:729",
+   "name": "Chicken Shack",
+   "description": "Restaurant",
+   "address": "316 N. Elgin",
+   "city": "Tulsa",
+   "dates_of_operation": "1950-1954",
+   "legacy_status": "D",
+   "lon": -95.98981449208775,
+   "lat": 36.16105715512417,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 622
+  },
+  {
+   "id": "wd:Q14708609",
+   "name": "Mount Zion Baptist Church",
+   "description": "church building in Tulsa, Oklahoma, United States",
+   "lon": -95.99,
+   "lat": 36.1644,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q14708609",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "08000847",
+   "distance_to_corridor_m": 970
+  },
+  {
+   "id": "wd:Q4985461",
+   "name": "Buena Vista Park Historic District",
+   "description": "historic district in Oklahoma, United States",
+   "lon": -95.99,
+   "lat": 36.134722,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4985461",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "07000919",
+   "distance_to_corridor_m": 1242
+  },
+  {
+   "id": "wd:Q5885411",
+   "name": "Holy Family Cathedral",
+   "description": "church in Oklahoma, United States",
+   "lon": -95.99,
+   "lat": 36.147778,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5885411",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "82003704",
+   "distance_to_corridor_m": 75
+  },
+  {
+   "id": "wd:Q18356491",
+   "name": "Oil Capital Historic District",
+   "description": "historic district in Tulsa, Oklahoma",
+   "lon": -95.99,
+   "lat": 36.151388888,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q18356491",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "10001013",
+   "distance_to_corridor_m": 221
+  },
+  {
+   "id": "wd:Q19866514",
+   "name": "Creek Council Oak Tree",
+   "description": null,
+   "lon": -95.9901,
+   "lat": 36.1362,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q19866514",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "76001576",
+   "distance_to_corridor_m": 1083
+  },
+  {
+   "id": "wd:Q6797495",
+   "name": "Mayo Building",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.990556,
+   "lat": 36.1525,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6797495",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "08001152",
+   "distance_to_corridor_m": 344
+  },
+  {
+   "id": "nps-greenbook:724",
+   "name": "(Mrs.) C.U. Netherland",
+   "description": "Rooms",
+   "address": "542 N. Elgin St.",
+   "city": "Tulsa",
+   "dates_of_operation": "1930-1963",
+   "legacy_status": "D",
+   "lon": -95.99083682788168,
+   "lat": 36.16304714086106,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 861
+  },
+  {
+   "id": "wd:Q139297483",
+   "name": "Moore Manor",
+   "description": "historic house in Tulsa, Oklahoma, United States",
+   "lon": -95.9909,
+   "lat": 36.13676,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139297483",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "82003705",
+   "distance_to_corridor_m": 1001
+  },
+  {
+   "id": "wd:Q139297432",
+   "name": "Robert M. McFarlin House",
+   "description": "historic house in Tulsa, Oklahoma, United States",
+   "lon": -95.99108,
+   "lat": 36.13909,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139297432",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79002031",
+   "distance_to_corridor_m": 751
+  },
+  {
+   "id": "wd:Q60785257",
+   "name": "Pythian Building",
+   "description": "historic building in Tulsa, Oklahoma",
+   "lon": -95.9911,
+   "lat": 36.1514,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60785257",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "82003703",
+   "distance_to_corridor_m": 261
+  },
+  {
+   "id": "wd:Q2080663",
+   "name": "Petroleum Building",
+   "description": "building at 420 South Boulder in Tulsa, Oklahoma",
+   "lon": -95.991389,
+   "lat": 36.151111,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2080663",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "82003706",
+   "distance_to_corridor_m": 241
+  },
+  {
+   "id": "wd:Q110968981",
+   "name": "Carl K. Dresser House",
+   "description": "Registered Historic Place in Tulsa, Oklahoma",
+   "lon": -95.99157,
+   "lat": 36.13631,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q110968981",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "00000625",
+   "distance_to_corridor_m": 1031
+  },
+  {
+   "id": "nps-greenbook:754",
+   "name": "Williams Hotel",
+   "description": "Hotel",
+   "address": "124 E. Archer",
+   "city": "Tulsa",
+   "dates_of_operation": "1930",
+   "legacy_status": "D",
+   "lon": -95.99163599970115,
+   "lat": 36.15778700022383,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 410
+  },
+  {
+   "id": "nps-greenbook:744",
+   "name": "Mrs. Thomas Gentry T.H.",
+   "description": "Rooms",
+   "address": "537 N. Detroit Ave.",
+   "city": "Tulsa",
+   "dates_of_operation": "1930-1948",
+   "legacy_status": "D",
+   "lon": -95.99169583558391,
+   "lat": 36.16299529440003,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 887
+  },
+  {
+   "id": "nps-greenbook:759",
+   "name": "YWCA",
+   "description": "Rooms",
+   "address": "123 E. Archer",
+   "city": "Tulsa",
+   "dates_of_operation": "1930",
+   "legacy_status": "D",
+   "lon": -95.99171299969404,
+   "lat": 36.157879999729836,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 421
+  },
+  {
+   "id": "wd:Q6797525",
+   "name": "Mayo Hotel",
+   "description": "Tulsa, Oklahoma, on the National Register of Historic Places",
+   "lon": -95.99214,
+   "lat": 36.15094,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6797525",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "80003303",
+   "distance_to_corridor_m": 250
+  },
+  {
+   "id": "wd:Q26701018",
+   "name": "Tulsa Tribune Building",
+   "description": "commercial building in Tulsa, Oklahoma",
+   "lon": -95.99222,
+   "lat": 36.15746,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q26701018",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79003644",
+   "distance_to_corridor_m": 434
+  },
+  {
+   "id": "wd:Q7891109",
+   "name": "United States Post Office and Courthouse",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.9925,
+   "lat": 36.153333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7891109",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "00000244",
+   "distance_to_corridor_m": 468
+  },
+  {
+   "id": "wd:Q139296071",
+   "name": "Belmont Apartments",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.99258,
+   "lat": 36.14307,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139296071",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "15000876",
+   "distance_to_corridor_m": 291
+  },
+  {
+   "id": "wd:Q20714667",
+   "name": "Mincks-Adams Hotel",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.99264,
+   "lat": 36.15155,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q20714667",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "78002273",
+   "distance_to_corridor_m": 331
+  },
+  {
+   "id": "wd:Q139265455",
+   "name": "Mayo Motor Inn",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.993,
+   "lat": 36.15114,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139265455",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "08000850",
+   "distance_to_corridor_m": 305
+  },
+  {
+   "id": "wd:Q139297222",
+   "name": "Downtown Tulsa YMCA",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.99302,
+   "lat": 36.14979,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139297222",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "16000625",
+   "distance_to_corridor_m": 191
+  },
+  {
+   "id": "wd:Q5017561",
+   "name": "Cain's Ballroom",
+   "description": "music venue in Tulsa, Oklahoma, United States",
+   "lon": -95.993142,
+   "lat": 36.160683,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5017561",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "03000874",
+   "distance_to_corridor_m": 732
+  },
+  {
+   "id": "wd:Q4955223",
+   "name": "Tulsa Theater",
+   "description": "theater and convention hall in Tulsa, Oklahoma, United States",
+   "lon": -95.995147,
+   "lat": 36.157919,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4955223",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79002028",
+   "distance_to_corridor_m": 694
+  },
+  {
+   "id": "wd:Q139265491",
+   "name": "Sophian Plaza Apartment Hotel",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -95.99525,
+   "lat": 36.14041,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139265491",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "11000896",
+   "distance_to_corridor_m": 510
+  },
+  {
+   "id": "wd:Q5134038",
+   "name": "Clinton–Hardy House",
+   "description": "historic house in Oklahoma, United States",
+   "lon": -95.995833,
+   "lat": 36.142778,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5134038",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79002027",
+   "distance_to_corridor_m": 243
+  },
+  {
+   "id": "wd:Q7338618",
+   "name": "Riverside Studio",
+   "description": "theater in Tusla, Oklahoma, USA",
+   "lon": -95.996389,
+   "lat": 36.112222,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7338618",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "01000656",
+   "distance_to_corridor_m": 1134
+  },
+  {
+   "id": "wd:Q20714438",
+   "name": "McBirney Mansion",
+   "description": "historic house in Oklahoma, United States",
+   "lon": -95.99777778,
+   "lat": 36.14166667,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q20714438",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "76001577",
+   "distance_to_corridor_m": 357
+  },
+  {
+   "id": "wd:Q139295577",
+   "name": "Sally Ann Apartments",
+   "description": "historic building in Tulsa, Oklahoma, United States",
+   "lon": -96.0005,
+   "lat": 36.14349,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139295577",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "15000581",
+   "distance_to_corridor_m": 167
+  },
+  {
+   "id": "wd:Q4547986",
+   "name": "11th Street Bridge",
+   "description": "bridge in Tulsa, Oklahoma, United States of America",
+   "lon": -96.004651,
+   "lat": 36.142946,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4547986",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "96001488",
+   "distance_to_corridor_m": 3
+  },
+  {
+   "id": "wd:Q55757611",
+   "name": "Cities Service Station No. 8",
+   "description": null,
+   "lon": -96.00722222,
+   "lat": 36.13805556,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757611",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "11000080",
+   "distance_to_corridor_m": 22
+  },
+  {
+   "id": "wd:Q7978929",
+   "name": "Webster High School",
+   "description": "high school in Oklahoma, United States",
+   "lon": -96.014238,
+   "lat": 36.105524,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7978929",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "100006632",
+   "distance_to_corridor_m": 308
+  },
+  {
+   "id": "nps-greenbook:622",
+   "name": "Brooklyn Hotel",
+   "description": "Hotel",
+   "address": "511 E. Hobson Ave.",
+   "city": "Sapulpa",
+   "dates_of_operation": "1949-1963",
+   "legacy_status": "D",
+   "lon": -96.10675643556263,
+   "lat": 36.0001155960926,
+   "green_book": true,
+   "sources": [
+    {
+     "type": "nps-greenbook-layer",
+     "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0",
+     "license": "public (NPS)"
+    }
+   ],
+   "distance_to_corridor_m": 143
+  },
+  {
+   "id": "wd:Q138808649",
+   "name": "Creek County Courthouse",
+   "description": "historic building in Sapulpa, Oklahoma, United States",
+   "lon": -96.11062,
+   "lat": 35.99834,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138808649",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "85000679",
+   "distance_to_corridor_m": 40
+  },
+  {
+   "id": "wd:Q138808923",
+   "name": "Berryhill Building",
+   "description": "historic building in Sapulpa, Oklahoma, United States",
+   "lon": -96.11342,
+   "lat": 35.99841,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138808923",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "99001423",
+   "distance_to_corridor_m": 22
+  },
+  {
+   "id": "wd:Q125342099",
+   "name": "Bridge No. 18 at Rock Creek",
+   "description": "historic Route 66 bridge in Oklahoma, United States",
+   "lon": -96.1364856,
+   "lat": 35.9937263,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q125342099",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000031",
+   "distance_to_corridor_m": 1
+  },
+  {
+   "id": "wd:Q105957522",
+   "name": "West Sapulpa Route 66 Roadbed",
+   "description": null,
+   "lon": -96.136557,
+   "lat": 35.993764,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105957522",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000128",
+   "distance_to_corridor_m": 1
+  },
+  {
+   "id": "wd:Q138807745",
+   "name": "Beard Motor Company",
+   "description": "historic building in Bristow, Oklahoma, United States",
+   "lon": -96.38841,
+   "lat": 35.8357,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138807745",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000522",
+   "distance_to_corridor_m": 230
+  },
+  {
+   "id": "wd:Q138807778",
+   "name": "Creek Masonic Lodge No. 226",
+   "description": "historic building in Bristow, Oklahoma, United States",
+   "lon": -96.39074,
+   "lat": 35.83634,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138807778",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "100000768",
+   "distance_to_corridor_m": 19
+  },
+  {
+   "id": "wd:Q55757576",
+   "name": "Bristow Firestone Service Station",
+   "description": "filling station in Bristow, United States of America",
+   "lon": -96.390786256,
+   "lat": 35.835506289,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757576",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "07000912",
+   "distance_to_corridor_m": 15
+  },
+  {
+   "id": "wd:Q138807808",
+   "name": "Bristow Motor Company Building",
+   "description": "historic building in Bristow, Oklahoma, United States",
+   "lon": -96.39132,
+   "lat": 35.83707,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138807808",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000032",
+   "distance_to_corridor_m": 33
+  },
+  {
+   "id": "wd:Q55757575",
+   "name": "Bristow Tire Shop",
+   "description": null,
+   "lon": -96.39138889,
+   "lat": 35.83083333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757575",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000033",
+   "distance_to_corridor_m": 3
+  },
+  {
+   "id": "wd:Q4969140",
+   "name": "Bristow Presbyterian Church",
+   "description": "church building in Oklahoma, United States of America",
+   "lon": -96.393056,
+   "lat": 35.8325,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4969140",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79001992",
+   "distance_to_corridor_m": 183
+  },
+  {
+   "id": "wd:Q55757614",
+   "name": "Texaco Service Station",
+   "description": "filling station in Oklahoma, United States of America",
+   "lon": -96.39333333,
+   "lat": 35.83083333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757614",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000034",
+   "distance_to_corridor_m": 3
+  },
+  {
+   "id": "wd:Q125342000",
+   "name": "Little Deep Fork Creek Bridge",
+   "description": null,
+   "lon": -96.435343,
+   "lat": 35.8136724,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q125342000",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "03001237",
+   "distance_to_corridor_m": 4
+  },
+  {
+   "id": "wd:Q138853734",
+   "name": "James W. Stroud House",
+   "description": "historic house in Stroud, Oklahoma, United States",
+   "lon": -96.6534,
+   "lat": 35.74775,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138853734",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003134",
+   "distance_to_corridor_m": 143
+  },
+  {
+   "id": "wd:Q7354299",
+   "name": "Rock Café",
+   "description": "restaurant in Stroud, Oklahoma, US on U.S. Route 66",
+   "lon": -96.6544,
+   "lat": 35.749,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7354299",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "01000661",
+   "distance_to_corridor_m": 4
+  },
+  {
+   "id": "wd:Q6282001",
+   "name": "Joseph Carpenter House",
+   "description": "historic house in Oklahoma, United States",
+   "lon": -96.655278,
+   "lat": 35.751667,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6282001",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "86002346",
+   "distance_to_corridor_m": 292
+  },
+  {
+   "id": "wd:Q138853633",
+   "name": "Stroud Trading Company Building",
+   "description": "historic building in Stroud, Oklahoma, United States",
+   "lon": -96.65537,
+   "lat": 35.74927,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138853633",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79001999",
+   "distance_to_corridor_m": 25
+  },
+  {
+   "id": "wd:Q138853604",
+   "name": "William Alfred Mensch Building",
+   "description": "historic building in Stroud, Oklahoma, United States",
+   "lon": -96.656,
+   "lat": 35.74886,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138853604",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "00001576",
+   "distance_to_corridor_m": 21
+  },
+  {
+   "id": "wd:Q138853770",
+   "name": "Southwestern Bell Telephone Building",
+   "description": "historic building in Stroud, Oklahoma, United States",
+   "lon": -96.65664,
+   "lat": 35.75352,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138853770",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "86001093",
+   "distance_to_corridor_m": 496
+  },
+  {
+   "id": "wd:Q138853816",
+   "name": "George Hughes House",
+   "description": "historic house in Stroud, Oklahoma, United States",
+   "lon": -96.65688,
+   "lat": 35.7509,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138853816",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "86002370",
+   "distance_to_corridor_m": 204
+  },
+  {
+   "id": "wd:Q138853829",
+   "name": "Hotel Lincoln",
+   "description": "historic building in Stroud, Oklahoma, United States",
+   "lon": -96.65754,
+   "lat": 35.7493,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138853829",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000037",
+   "distance_to_corridor_m": 25
+  },
+  {
+   "id": "wd:Q138853803",
+   "name": "Bon Ton House",
+   "description": "historic house in Stroud, Oklahoma, United States",
+   "lon": -96.65795,
+   "lat": 35.75094,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138853803",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "86002350",
+   "distance_to_corridor_m": 207
+  },
+  {
+   "id": "wd:Q138853717",
+   "name": "Hadley House",
+   "description": "historic house in Stroud, Oklahoma, United States",
+   "lon": -96.65796,
+   "lat": 35.753,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138853717",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84000457",
+   "distance_to_corridor_m": 437
+  },
+  {
+   "id": "wd:Q138853789",
+   "name": "Walter Hadley House",
+   "description": "historic house in Stroud, Oklahoma, United States",
+   "lon": -96.65863,
+   "lat": 35.75304,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138853789",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "86002308",
+   "distance_to_corridor_m": 440
+  },
+  {
+   "id": "wd:Q138853836",
+   "name": "Old Stroud School",
+   "description": "historic building in Stroud, Oklahoma, United States",
+   "lon": -96.68099,
+   "lat": 35.75367,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138853836",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "97001150",
+   "distance_to_corridor_m": 326
+  },
+  {
+   "id": "wd:Q138849868",
+   "name": "Davenport Broadway Avenue Brick Street",
+   "description": "historic road in Davenport, Oklahoma, United States",
+   "lon": -96.7652,
+   "lat": 35.70479,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138849868",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000518",
+   "distance_to_corridor_m": 558
+  },
+  {
+   "id": "wd:Q85748387",
+   "name": "Boston Store",
+   "description": "historic two-story building in Chandler, Oklahoma",
+   "lon": -96.875277777,
+   "lat": 35.700833333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85748387",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003107",
+   "distance_to_corridor_m": 493
+  },
+  {
+   "id": "wd:Q85751449",
+   "name": "Chandler Bookstore",
+   "description": "historic building in Chandler, Oklahoma",
+   "lon": -96.875277777,
+   "lat": 35.703333333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85751449",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003110",
+   "distance_to_corridor_m": 478
+  },
+  {
+   "id": "wd:Q85752684",
+   "name": "Clapp-Cunningham Building",
+   "description": "historic two-story building in Chandler, Oklahoma",
+   "lon": -96.875277777,
+   "lat": 35.699444444,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85752684",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003112",
+   "distance_to_corridor_m": 493
+  },
+  {
+   "id": "wd:Q85784134",
+   "name": "Mascho Building and Public Privy",
+   "description": "commercial building in Chandler, Oklahoma",
+   "lon": -96.875277777,
+   "lat": 35.703055555,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85784134",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003127",
+   "distance_to_corridor_m": 493
+  },
+  {
+   "id": "wd:Q84957096",
+   "name": "St. Cloud Hotel",
+   "description": "hotel building in Chandler, Oklahoma",
+   "lon": -96.875555555,
+   "lat": 35.698055555,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q84957096",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003131",
+   "distance_to_corridor_m": 468
+  },
+  {
+   "id": "wd:Q5071146",
+   "name": "Chandler Armory",
+   "description": "building and museum in Chandler, Oklahoma",
+   "lon": -96.877778,
+   "lat": 35.709722,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5071146",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "91000276",
+   "distance_to_corridor_m": 12
+  },
+  {
+   "id": "wd:Q85761459",
+   "name": "Flynt Building",
+   "description": "historic building in Chandler, Oklahoma",
+   "lon": -96.88,
+   "lat": 35.702777777,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85761459",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "07000516",
+   "distance_to_corridor_m": 67
+  },
+  {
+   "id": "wd:Q138845268",
+   "name": "Crane Motor Company Building",
+   "description": "historic building in Chandler, Oklahoma, United States",
+   "lon": -96.88046,
+   "lat": 35.70283,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138845268",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000036",
+   "distance_to_corridor_m": 25
+  },
+  {
+   "id": "wd:Q138845244",
+   "name": "Wolcott Building",
+   "description": "historic building in Chandler, Oklahoma, United States",
+   "lon": -96.88103,
+   "lat": 35.70274,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138845244",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003136",
+   "distance_to_corridor_m": 27
+  },
+  {
+   "id": "wd:Q138845169",
+   "name": "Oleson-Crane Building",
+   "description": "historic building in Chandler, Oklahoma, United States",
+   "lon": -96.88104,
+   "lat": 35.70278,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138845169",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003129",
+   "distance_to_corridor_m": 27
+  },
+  {
+   "id": "wd:Q138845223",
+   "name": "Johnson House",
+   "description": "historic house in Chandler, Oklahoma, United States",
+   "lon": -96.88105,
+   "lat": 35.70554,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138845223",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003121",
+   "distance_to_corridor_m": 24
+  },
+  {
+   "id": "wd:Q106545815",
+   "name": "Phillips 66 Station No. 1423",
+   "description": "U.S. Route 66 Building in Oklahoma",
+   "lon": -96.881055555,
+   "lat": 35.703527777,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q106545815",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "11000640",
+   "distance_to_corridor_m": 29
+  },
+  {
+   "id": "wd:Q5161218",
+   "name": "Conklin House",
+   "description": "house in Oklahoma, United States of America",
+   "lon": -96.882222,
+   "lat": 35.7025,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5161218",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003116",
+   "distance_to_corridor_m": 134
+  },
+  {
+   "id": "wd:Q138845292",
+   "name": "Old Chandler High School",
+   "description": "historic building in Chandler, Oklahoma, United States",
+   "lon": -96.88242,
+   "lat": 35.70522,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138845292",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "96000372",
+   "distance_to_corridor_m": 149
+  },
+  {
+   "id": "wd:Q7591761",
+   "name": "St. Stephen's Episcopal Church",
+   "description": "church building in Oklahoma, United States of America",
+   "lon": -96.8825,
+   "lat": 35.702222,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7591761",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "00000655",
+   "distance_to_corridor_m": 159
+  },
+  {
+   "id": "wd:Q5453679",
+   "name": "First Presbyterian Church of Chandler",
+   "description": "church building in Oklahoma, United States of America",
+   "lon": -96.882778,
+   "lat": 35.702778,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5453679",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003118",
+   "distance_to_corridor_m": 185
+  },
+  {
+   "id": "wd:Q138845343",
+   "name": "National Guard Statistical Building",
+   "description": "historic building in Chandler, Oklahoma, United States",
+   "lon": -96.88591,
+   "lat": 35.70352,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138845343",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "99000672",
+   "distance_to_corridor_m": 468
+  },
+  {
+   "id": "wd:Q55757484",
+   "name": "Seaba's Filling Station",
+   "description": "filling station in Warwick, United States of America",
+   "lon": -97.000230751,
+   "lat": 35.686531961,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757484",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "94001609",
+   "distance_to_corridor_m": 38
+  },
+  {
+   "id": "wd:Q138853421",
+   "name": "Warwick School",
+   "description": "historic building near Meeker, Oklahoma, United States",
+   "lon": -97.00524,
+   "lat": 35.68583,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138853421",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "96000377",
+   "distance_to_corridor_m": 407
+  },
+  {
+   "id": "wd:Q138853844",
+   "name": "Captain Creek Bridge",
+   "description": "historic road bridge in Wellston, Oklahoma, United States",
+   "lon": -97.07134,
+   "lat": 35.69327,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138853844",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000134",
+   "distance_to_corridor_m": 8
+  },
+  {
+   "id": "wd:Q55757522",
+   "name": "Threatt Filling Station",
+   "description": "filling station in Oklahoma County, United States of America",
+   "lon": -97.141508565,
+   "lat": 35.666372834,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55757522",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000038",
+   "distance_to_corridor_m": 20
+  },
+  {
+   "id": "wd:Q138868310",
+   "name": "Engels' Dry Goods Store",
+   "description": "historic building in Luther, Oklahoma, United States",
+   "lon": -97.19568,
+   "lat": 35.66175,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138868310",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "80003280",
+   "distance_to_corridor_m": 568
+  },
+  {
+   "id": "wd:Q138867066",
+   "name": "Edward Richardson Building",
+   "description": "historic building in Arcadia, Oklahoma, United States",
+   "lon": -97.32544,
+   "lat": 35.66249,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138867066",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "100001870",
+   "distance_to_corridor_m": 18
+  },
+  {
+   "id": "wd:Q138867416",
+   "name": "Tuton's Drugstore",
+   "description": "historic building in Arcadia, Oklahoma, United States",
+   "lon": -97.32544,
+   "lat": 35.6632,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138867416",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "80003278",
+   "distance_to_corridor_m": 90
+  },
+  {
+   "id": "wd:Q4785159",
+   "name": "Arcadia Round Barn",
+   "description": "round barn in Arcadia, Oklahoma",
+   "lon": -97.325833,
+   "lat": 35.662222,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4785159",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "77001094",
+   "distance_to_corridor_m": 6
+  },
+  {
+   "id": "wd:Q138868254",
+   "name": "The \"Y\" Chapel of Song",
+   "description": "historic building in Edmond, Oklahoma, United States",
+   "lon": -97.47356,
+   "lat": 35.65556,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138868254",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "01000657",
+   "distance_to_corridor_m": 309
+  },
+  {
+   "id": "wd:Q22097140",
+   "name": "Old North Tower, University of Central Oklahoma",
+   "description": "educational building in Edmond, Oklahoma, listed on the National Register of Historic Places",
+   "lon": -97.47361111,
+   "lat": 35.65583333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q22097140",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "71000671",
+   "distance_to_corridor_m": 339
+  },
+  {
+   "id": "wd:Q138868277",
+   "name": "Kivlehen House",
+   "description": "historic house in Edmond, Oklahoma, United States",
+   "lon": -97.47694,
+   "lat": 35.66081,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138868277",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "08001150",
+   "distance_to_corridor_m": 890
+  },
+  {
+   "id": "wd:Q138868298",
+   "name": "Edmond Armory",
+   "description": "historic building in Edmond, Oklahoma, United States",
+   "lon": -97.47862,
+   "lat": 35.65007,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138868298",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "91000275",
+   "distance_to_corridor_m": 305
+  },
+  {
+   "id": "wd:Q4744343",
+   "name": "American Legion Hut",
+   "description": "historic veterans hall in Edmond, Oklahoma, USA",
+   "lon": -97.479722,
+   "lat": 35.65,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4744343",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "93001336",
+   "distance_to_corridor_m": 207
+  },
+  {
+   "id": "wd:Q138868292",
+   "name": "Citizens State Bank",
+   "description": "historic building in Edmond, Oklahoma, United States",
+   "lon": -97.48112,
+   "lat": 35.65407,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138868292",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "80003279",
+   "distance_to_corridor_m": 101
+  },
+  {
+   "id": "wd:Q138868288",
+   "name": "Edmond Ice Company",
+   "description": "historic building in Edmond, Oklahoma, United States",
+   "lon": -97.48436,
+   "lat": 35.65371,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138868288",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "16000371",
+   "distance_to_corridor_m": 266
+  },
+  {
+   "id": "wd:Q138886363",
+   "name": "John Sinopoulo House",
+   "description": "historic house in Oklahoma City, Oklahoma, United States",
+   "lon": -97.4936,
+   "lat": 35.51183,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138886363",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "78002251",
+   "distance_to_corridor_m": 883
+  },
+  {
+   "id": "wd:Q60743243",
+   "name": "Oklahoma Judicial Center",
+   "description": "historic building In Oklahoma City, Oklahoma, United States",
+   "lon": -97.501944444,
+   "lat": 35.490277777,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60743243",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "90000124",
+   "distance_to_corridor_m": 348
+  },
+  {
+   "id": "wd:Q2937492",
+   "name": "Oklahoma State Capitol",
+   "description": "state capitol building of the U.S. state of Oklahoma",
+   "lon": -97.503333333,
+   "lat": 35.492222222,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2937492",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "76001572",
+   "distance_to_corridor_m": 105
+  },
+  {
+   "id": "wd:Q138884091",
+   "name": "Harn House",
+   "description": "historic house in Oklahoma City, Oklahoma, United States",
+   "lon": -97.50695,
+   "lat": 35.4865,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138884091",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "73001566",
+   "distance_to_corridor_m": 743
+  },
+  {
+   "id": "wd:Q138912326",
+   "name": "Walcourt Building",
+   "description": "historic building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.50912,
+   "lat": 35.4828,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138912326",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "82003694",
+   "distance_to_corridor_m": 1157
+  },
+  {
+   "id": "wd:Q5017567",
+   "name": "Cain's Coffee Building",
+   "description": "building in Oklahoma City, United States",
+   "lon": -97.5125,
+   "lat": 35.4814,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5017567",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "82004854",
+   "distance_to_corridor_m": 1313
+  },
+  {
+   "id": "wd:Q138879389",
+   "name": "The Mayfair",
+   "description": "historic building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.51507,
+   "lat": 35.48185,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138879389",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "12000786",
+   "distance_to_corridor_m": 1269
+  },
+  {
+   "id": "wd:Q138917745",
+   "name": "Norton-Johnson Buick Company",
+   "description": "historic building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.51508,
+   "lat": 35.48273,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138917745",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "98000668",
+   "distance_to_corridor_m": 1171
+  },
+  {
+   "id": "wd:Q138880015",
+   "name": "Wesley Hospital",
+   "description": "historic building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.518,
+   "lat": 35.48108,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138880015",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "13000706",
+   "distance_to_corridor_m": 1361
+  },
+  {
+   "id": "wd:Q55316472",
+   "name": "Heritage Hills, Oklahoma City",
+   "description": "place in Oklahoma, United States",
+   "lon": -97.51892,
+   "lat": 35.48599,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55316472",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79002006",
+   "distance_to_corridor_m": 816
+  },
+  {
+   "id": "wd:Q5452695",
+   "name": "First Church of Christ, Scientist",
+   "description": "church building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.5191,
+   "lat": 35.485278,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5452695",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "01000949",
+   "distance_to_corridor_m": 895
+  },
+  {
+   "id": "wd:Q30622339",
+   "name": "Hales Mansion",
+   "description": "single-family detached home in Oklahoma City, Oklahoma",
+   "lon": -97.51916667,
+   "lat": 35.48583333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q30622339",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "78002245",
+   "distance_to_corridor_m": 833
+  },
+  {
+   "id": "wd:Q138868334",
+   "name": "Sieber Grocery and Apartment Hotel",
+   "description": "historic building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.51936,
+   "lat": 35.48153,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138868334",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "05001001",
+   "distance_to_corridor_m": 1313
+  },
+  {
+   "id": "wd:Q30588326",
+   "name": "Overholser Mansion",
+   "description": "mansion in Oklahoma City's Heritage Hills neighborhood built in 1903",
+   "lon": -97.51944444,
+   "lat": 35.48527778,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q30588326",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "70000536",
+   "distance_to_corridor_m": 896
+  },
+  {
+   "id": "wd:Q138877372",
+   "name": "Osler Building",
+   "description": "historic building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.52082,
+   "lat": 35.48033,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138877372",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "12000347",
+   "distance_to_corridor_m": 1448
+  },
+  {
+   "id": "wd:Q7141892",
+   "name": "Paseo Arts District",
+   "description": "human settlement in Oklahoma City, Oklahoma, United States of America",
+   "lon": -97.5225,
+   "lat": 35.4994,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7141892",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "83002108",
+   "distance_to_corridor_m": 670
+  },
+  {
+   "id": "wd:Q138882679",
+   "name": "Mutual Savings and Loan Association Building",
+   "description": "historic building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.52271,
+   "lat": 35.49349,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138882679",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "16000621",
+   "distance_to_corridor_m": 18
+  },
+  {
+   "id": "wd:Q49525634",
+   "name": "Mesta Park",
+   "description": "park in Oklahoma County, Oklahoma, United States of America",
+   "lon": -97.525,
+   "lat": 35.488611111,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q49525634",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "83002102",
+   "distance_to_corridor_m": 524
+  },
+  {
+   "id": "wd:Q55075463",
+   "name": "Mid-Continent Life Building",
+   "description": "historic building in Oklahoma City, US",
+   "lon": -97.52601,
+   "lat": 35.48333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55075463",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79002009",
+   "distance_to_corridor_m": 1111
+  },
+  {
+   "id": "wd:Q5656081",
+   "name": "Harding Charter Preparatory High School",
+   "description": "charter school in Oklahoma City, Oklahoma, United States",
+   "lon": -97.5264,
+   "lat": 35.5039,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5656081",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "02000172",
+   "distance_to_corridor_m": 314
+  },
+  {
+   "id": "wd:Q7193925",
+   "name": "Pilgrim Congregational Church",
+   "description": "church building in Oklahoma City, United States of America",
+   "lon": -97.526964,
+   "lat": 35.4834,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7193925",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003389",
+   "distance_to_corridor_m": 1102
+  },
+  {
+   "id": "wd:Q138881756",
+   "name": "Electric Transformer House",
+   "description": "historic building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.52856,
+   "lat": 35.49387,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138881756",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "16000372",
+   "distance_to_corridor_m": 64
+  },
+  {
+   "id": "wd:Q5122669",
+   "name": "The Classen",
+   "description": "High-rise in Oklahoma City, Oklahoma, United States",
+   "lon": -97.5308,
+   "lat": 35.4919,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5122669",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "09000978",
+   "distance_to_corridor_m": 154
+  },
+  {
+   "id": "wd:Q5578712",
+   "name": "Gold Dome",
+   "description": "building in Oklahoma, United States",
+   "lon": -97.530833,
+   "lat": 35.492778,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5578712",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "03000875",
+   "distance_to_corridor_m": 56
+  },
+  {
+   "id": "wd:Q138886766",
+   "name": "Weather Service Building",
+   "description": "historic building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.53163,
+   "lat": 35.48889,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138886766",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "78002255",
+   "distance_to_corridor_m": 488
+  },
+  {
+   "id": "wd:Q15253396",
+   "name": "Milk Bottle Grocery",
+   "description": "historic building in Oklahoma City",
+   "lon": -97.53194444,
+   "lat": 35.49416667,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q15253396",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "98000199",
+   "distance_to_corridor_m": 38
+  },
+  {
+   "id": "wd:Q138917883",
+   "name": "Smith and Kernke Funeral Directors",
+   "description": "historic building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.53468,
+   "lat": 35.49357,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138917883",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "99000671",
+   "distance_to_corridor_m": 33
+  },
+  {
+   "id": "wd:Q3443498",
+   "name": "Oklahoma City University",
+   "description": "American university",
+   "lon": -97.541388888,
+   "lat": 35.494722222,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3443498",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "78002247",
+   "distance_to_corridor_m": 161
+  },
+  {
+   "id": "wd:Q138868331",
+   "name": "Frank and Merle Buttram House and Grounds",
+   "description": "historic house in Nichols Hills, Oklahoma, United States",
+   "lon": -97.54409,
+   "lat": 35.55729,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138868331",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "90001367",
+   "distance_to_corridor_m": 926
+  },
+  {
+   "id": "wd:Q5295001",
+   "name": "Donald Pollock House",
+   "description": "historic house in Oklahoma, United States",
+   "lon": -97.553611,
+   "lat": 35.535278,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5295001",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "01001356",
+   "distance_to_corridor_m": 1093
+  },
+  {
+   "id": "wd:Q65121040",
+   "name": "Taft Middle School",
+   "description": "historic school building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.566111111,
+   "lat": 35.493888888,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q65121040",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "07000515",
+   "distance_to_corridor_m": 41
+  },
+  {
+   "id": "wd:Q138882465",
+   "name": "Tiffany House",
+   "description": "historic building in Oklahoma City, Oklahoma, United States",
+   "lon": -97.56838,
+   "lat": 35.52616,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138882465",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "16000375",
+   "distance_to_corridor_m": 248
+  },
+  {
+   "id": "wd:Q4635645",
+   "name": "Founders Tower",
+   "description": "residential in Oklahoma City, Oklahoma",
+   "lon": -97.571666666,
+   "lat": 35.531111111,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4635645",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "13000076",
+   "distance_to_corridor_m": 545
+  },
+  {
+   "id": "wd:Q8003050",
+   "name": "Will Rogers Gardens",
+   "description": "Oklahoma City, Oklahoma",
+   "lon": -97.5778,
+   "lat": 35.5066,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q8003050",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "05001000",
+   "distance_to_corridor_m": 520
+  },
+  {
+   "id": "wd:Q106455216",
+   "name": "North Canadian River Bridge",
+   "description": "U.S. Route 66 in Oklahoma",
+   "lon": -97.663247,
+   "lat": 35.51459,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q106455216",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000133",
+   "distance_to_corridor_m": 3
+  },
+  {
+   "id": "wd:Q24895570",
+   "name": "Mulvey Mercantile",
+   "description": "historic building in Yukon, Oklahoma, United States",
+   "lon": -97.7496,
+   "lat": 35.50816,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q24895570",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "82003670",
+   "distance_to_corridor_m": 24
+  },
+  {
+   "id": "wd:Q25001176",
+   "name": "Yukon Public Library",
+   "description": "historic library building in Oklahoma, USA",
+   "lon": -97.75055556,
+   "lat": 35.50666667,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q25001176",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84002977",
+   "distance_to_corridor_m": 143
+  },
+  {
+   "id": "wd:Q15223674",
+   "name": "Henry Lassen House",
+   "description": "historic house in Oklahoma, United States",
+   "lon": -97.9475,
+   "lat": 35.52805556,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q15223674",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "08000852",
+   "distance_to_corridor_m": 170
+  },
+  {
+   "id": "wd:Q5043921",
+   "name": "Carnegie Library",
+   "description": "historic building in El Reno, Oklahoma, United States",
+   "lon": -97.951389,
+   "lat": 35.531389,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5043921",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "80003257",
+   "distance_to_corridor_m": 7
+  },
+  {
+   "id": "wd:Q25006039",
+   "name": "Jackson Conoco Service Station",
+   "description": "petrol station in El Reno, Oklahoma",
+   "lon": -97.954167,
+   "lat": 35.531389,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q25006039",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000132",
+   "distance_to_corridor_m": 7
+  },
+  {
+   "id": "wd:Q15194442",
+   "name": "Avant's Cities Service Station",
+   "description": "gas station in El Reno in United States of America",
+   "lon": -97.95472222,
+   "lat": 35.53138889,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q15194442",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000131",
+   "distance_to_corridor_m": 7
+  },
+  {
+   "id": "wd:Q5352003",
+   "name": "El Reno High School",
+   "description": "high school in Oklahoma, United States",
+   "lon": -97.9548,
+   "lat": 35.5304,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5352003",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "00000179",
+   "distance_to_corridor_m": 117
+  },
+  {
+   "id": "wd:Q24971211",
+   "name": "El Reno Hotel",
+   "description": "hotel building in El Reno, Oklahoma",
+   "lon": -97.95496,
+   "lat": 35.53114,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q24971211",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79001988",
+   "distance_to_corridor_m": 39
+  },
+  {
+   "id": "wd:Q15207074",
+   "name": "Canadian County Jail and Stable",
+   "description": "Oklahoma historical landmark",
+   "lon": -97.95527778,
+   "lat": 35.53527778,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q15207074",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "85002790",
+   "distance_to_corridor_m": 325
+  },
+  {
+   "id": "wd:Q16903451",
+   "name": "William I. and Magdalen M. Goff House",
+   "description": "El Reno, Oklahoma, listed on the NRHP in Canadian County, Oklahoma",
+   "lon": -97.9558,
+   "lat": 35.5294,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16903451",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "88001317",
+   "distance_to_corridor_m": 247
+  },
+  {
+   "id": "wd:Q25197243",
+   "name": "Southern Hotel",
+   "description": "listed on the NRHP in Oklahoma",
+   "lon": -97.9575,
+   "lat": 35.53055556,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q25197243",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "78002220",
+   "distance_to_corridor_m": 200
+  },
+  {
+   "id": "wd:Q25207433",
+   "name": "Rock Island Depot",
+   "description": "former train station in El Reno, Oklahoma",
+   "lon": -97.958611,
+   "lat": 35.531111,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q25207433",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "83002078",
+   "distance_to_corridor_m": 138
+  },
+  {
+   "id": "wd:Q20858244",
+   "name": "Red Cross Canteen",
+   "description": "historic building in El Reno, Oklahoma, United States",
+   "lon": -97.95861111,
+   "lat": 35.53083333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q20858244",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "75001560",
+   "distance_to_corridor_m": 169
+  },
+  {
+   "id": "wd:Q20639069",
+   "name": "El Reno Municipal Swimming Pool Bath House",
+   "description": "public bath in El Reno, United States of America",
+   "lon": -97.9647,
+   "lat": 35.5256,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q20639069",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "00000178",
+   "distance_to_corridor_m": 753
+  },
+  {
+   "id": "wd:Q25006056",
+   "name": "Bridgeport Hill Service Station",
+   "description": "group of three buildings on Bridgeport Hill near Geary, Oklahoma",
+   "lon": -98.27666667,
+   "lat": 35.55083333,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q25006056",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "03001239",
+   "distance_to_corridor_m": 23
+  },
+  {
+   "id": "wd:Q138780577",
+   "name": "Public Water Trough",
+   "description": "historic structure in Geary, Oklahoma, United States",
+   "lon": -98.31544,
+   "lat": 35.63117,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138780577",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "89001965",
+   "distance_to_corridor_m": 818
+  },
+  {
+   "id": "wd:Q138780539",
+   "name": "Gillespie Building",
+   "description": "historic building in Geary, Oklahoma, United States",
+   "lon": -98.31712,
+   "lat": 35.63084,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138780539",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "89001963",
+   "distance_to_corridor_m": 780
+  },
+  {
+   "id": "wd:Q7252710",
+   "name": "Provine Service Station",
+   "description": "U.S. Route 66 Building in Oklahoma",
+   "lon": -98.588381225,
+   "lat": 35.53702024,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7252710",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "97000803",
+   "distance_to_corridor_m": 11
+  },
+  {
+   "id": "wd:Q138809053",
+   "name": "Science Building",
+   "description": "historic building in Weatherford, Oklahoma, United States",
+   "lon": -98.7064,
+   "lat": 35.53525,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138809053",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84003004",
+   "distance_to_corridor_m": 1020
+  },
+  {
+   "id": "wd:Q138809056",
+   "name": "Weatherford Armory",
+   "description": "historic building in Weatherford, Oklahoma, United States",
+   "lon": -98.71017,
+   "lat": 35.52521,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138809056",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "94000492",
+   "distance_to_corridor_m": 97
+  },
+  {
+   "id": "wd:Q49523867",
+   "name": "McLain Rogers Park",
+   "description": "park in Clinton, Oklahoma",
+   "lon": -98.97361111,
+   "lat": 35.50555556,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q49523867",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000944",
+   "distance_to_corridor_m": 144
+  },
+  {
+   "id": "wd:Q138809009",
+   "name": "Clinton Armory",
+   "description": "historic building in Clinton, Oklahoma, United States",
+   "lon": -98.97575,
+   "lat": 35.50691,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138809009",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "94000281",
+   "distance_to_corridor_m": 339
+  },
+  {
+   "id": "wd:Q138808943",
+   "name": "Crawford House",
+   "description": "historic house in Clinton, Oklahoma, United States",
+   "lon": -98.97633,
+   "lat": 35.51975,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138808943",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84002998",
+   "distance_to_corridor_m": 479
+  },
+  {
+   "id": "wd:Q55638015",
+   "name": "Y Service Station and Cafe",
+   "description": "coffeehouse in Oklahoma, United States of America",
+   "lon": -98.97972222,
+   "lat": 35.4825,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55638015",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000523",
+   "distance_to_corridor_m": 1
+  },
+  {
+   "id": "wd:Q18148811",
+   "name": "Canute Service Station",
+   "description": "filling station in Canute, United States of America",
+   "lon": -99.280753641,
+   "lat": 35.421754801,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q18148811",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "94001611",
+   "distance_to_corridor_m": 28
+  },
+  {
+   "id": "wd:Q16852625",
+   "name": "Casa Grande Hotel",
+   "description": "listed on the National Register of Historic Places in Beckham County, Oklahoma",
+   "lon": -99.4042,
+   "lat": 35.4119,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16852625",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000043",
+   "distance_to_corridor_m": 20
+  },
+  {
+   "id": "wd:Q16892218",
+   "name": "Hedlund Motor Company Building",
+   "description": "historic commercial building in Elk City, Oklahoma, USA",
+   "lon": -99.4042,
+   "lat": 35.4097,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16892218",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "83002072",
+   "distance_to_corridor_m": 225
+  },
+  {
+   "id": "wd:Q17039090",
+   "name": "Storm House",
+   "description": "historic house in Oklahoma, United States",
+   "lon": -99.4125,
+   "lat": 35.41111111,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17039090",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "83004162",
+   "distance_to_corridor_m": 71
+  },
+  {
+   "id": "wd:Q16903285",
+   "name": "Whited Grist Mill",
+   "description": "mill in Elk City, United States of America",
+   "lon": -99.4347,
+   "lat": 35.4125,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16903285",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "76001554",
+   "distance_to_corridor_m": 85
+  },
+  {
+   "id": "wd:Q16839644",
+   "name": "Beckham County Courthouse",
+   "description": "county courthouse in Sayre, United States of America",
+   "lon": -99.6367,
+   "lat": 35.2914,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16839644",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "84002968",
+   "distance_to_corridor_m": 292
+  },
+  {
+   "id": "wd:Q16933410",
+   "name": "Sayre Rock Island Depot",
+   "description": "former train station in Sayre, Oklahoma",
+   "lon": -99.63861111,
+   "lat": 35.29305556,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16933410",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "00000654",
+   "distance_to_corridor_m": 121
+  },
+  {
+   "id": "wd:Q16958449",
+   "name": "J. W. Danner House",
+   "description": "historic house in Oklahoma, United States",
+   "lon": -99.63944444,
+   "lat": 35.295,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16958449",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "02000169",
+   "distance_to_corridor_m": 45
+  },
+  {
+   "id": "wd:Q17031001",
+   "name": "Sayre Downtown Historic District",
+   "description": "historic district in Oklahoma, United States",
+   "lon": -99.63944444,
+   "lat": 35.29138889,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17031001",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "02000972",
+   "distance_to_corridor_m": 43
+  },
+  {
+   "id": "wd:Q16899856",
+   "name": "Sayre Champlin Service Station",
+   "description": "filling station in Sayre, United States of America",
+   "lon": -99.641130653,
+   "lat": 35.290999688,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16899856",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000130",
+   "distance_to_corridor_m": 38
+  },
+  {
+   "id": "wd:Q16899858",
+   "name": "Sayre City Park",
+   "description": "park in Sayre, United States of America",
+   "lon": -99.645719783,
+   "lat": 35.274570808,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16899858",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000127",
+   "distance_to_corridor_m": 101
+  },
+  {
+   "id": "wd:Q16992203",
+   "name": "First National Bank",
+   "description": "historic building in Erick, Oklahoma, United States",
+   "lon": -99.86694444,
+   "lat": 35.21472222,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16992203",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "79001987",
+   "distance_to_corridor_m": 31
+  },
+  {
+   "id": "wd:Q16903159",
+   "name": "West Winds Motel",
+   "description": "motel in Erick, United States of America",
+   "lon": -99.8731,
+   "lat": 35.2153,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16903159",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "04000520",
+   "distance_to_corridor_m": 29
+  },
+  {
+   "id": "wd:Q16894510",
+   "name": "Magnolia Service Station",
+   "description": "filling station in Texola, United States of America",
+   "lon": -99.991666476,
+   "lat": 35.219010213,
+   "sources": [
+    {
+     "type": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16894510",
+     "license": "CC0"
+    }
+   ],
+   "nrhp_ref": "95000028",
+   "distance_to_corridor_m": 23
+  }
+ ]
+}

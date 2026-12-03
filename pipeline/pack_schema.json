@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Route 66 offline pack",
+  "type": "object",
+  "required": ["pack_id", "version", "region", "places", "sources"],
+  "properties": {
+    "pack_id": {"type": "string", "examples": ["us-ok-route66"]},
+    "version": {"type": "string"},
+    "region": {"type": "string"},
+    "trust_tier": {"enum": ["reviewed", "auto_sourced"], "description": "reviewed = every script passed human review; auto_sourced = worldwide layer"},
+    "alignments": {"type": "array", "items": {"type": "object", "required": ["id", "era", "coordinates", "source_ids"],
+      "properties": {"id": {"type": "string"}, "era": {"type": "string"}, "coordinates": {"type": "array"}, "source_ids": {"type": "array", "items": {"type": "string"}}}}},
+    "places": {"type": "array", "items": {"type": "object", "required": ["id", "name", "lat", "lon", "scripts"],
+      "properties": {
+        "id": {"type": "string"}, "name": {"type": "string"}, "lat": {"type": "number"}, "lon": {"type": "number"},
+        "scripts": {"type": "object", "properties": {
+          "drive_by": {"$ref": "#/$defs/script"}, "context": {"$ref": "#/$defs/script"}, "archive": {"$ref": "#/$defs/script"}}}}}},
+    "sources": {"type": "array", "items": {"type": "object", "required": ["id", "url", "license"],
+      "properties": {"id": {"type": "string"}, "url": {"type": "string"}, "license": {"type": "string"}, "retrieved": {"type": "string"}}}}
+  },
+  "$defs": {"script": {"type": "object", "required": ["text", "claims", "status"],
+    "properties": {
+      "text": {"type": "string"},
+      "claims": {"type": "array", "items": {"type": "object", "required": ["text", "source_ids"],
+        "properties": {"text": {"type": "string"}, "source_ids": {"type": "array", "items": {"type": "string"}, "minItems": 1}}}},
+      "status": {"enum": ["draft", "auto_checked", "flagged", "approved", "rejected"]},
+      "reviewer": {"type": "string"}, "audio": {"type": "string"}}}}
+}
