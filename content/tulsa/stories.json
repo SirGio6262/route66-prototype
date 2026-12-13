@@ -1,0 +1,309 @@
+{
+  "_note": "Hand-written drafts, 2026-12-13. Status: unreviewed. Tier letters: D = Drive-By, C = added for Context, A = added for Archive. Context plays D+C, Archive plays D+C+A. 'record' cites the place's own catalog record (NPS Green Book layer).",
+  "author": "Claude (drafted without a model API, from the excerpts in sources.json)",
+  "stories": [
+    {"place_id": "wd:Q55757615", "name": "Sinclair Service Station", "claims": [
+      ["D", "The Sinclair Service Station at 3501 E. 11th St. was built in 1929.", ["wp-sinclair"]],
+      ["D", "The station is located on the original U.S. Route 66.", ["wp-sinclair"]],
+      ["C", "Its NRHP nomination calls it an excellent example of a Spanish Eclectic service station.", ["wp-sinclair"]],
+      ["C", "The station consists of three parts: the office, the covered gas pump area, and an attached double-bay service garage.", ["wp-sinclair"]],
+      ["C", "It was listed on the National Register of Historic Places in 1996.", ["wp-sinclair"]],
+      ["A", "A stucco exterior, a triangular parapet, and the Ludowici-tiled visor roof are characteristics commonly associated with the style.", ["wp-sinclair"]],
+      ["A", "Its listing was consistent with a study of historic resources on Route 66 in Oklahoma.", ["wp-sinclair"]]
+    ]},
+    {"place_id": "wd:Q119240964", "name": "Casa Loma Hotel", "claims": [
+      ["D", "The Casa Loma Hotel at 2630 E. Eleventh St. was built in 1927.", ["wp-casaloma"]],
+      ["D", "It became the first full-service hotel on Route 66 in Tulsa when Route 66 was realigned to run along 11th Street in 1932.", ["wp-casaloma"]],
+      ["C", "It was built by Max Campbell in Spanish Mission style.", ["wp-casaloma"]],
+      ["C", "It had retail spaces on the first floor and hotel rooms with in-room baths on the second.", ["wp-casaloma"]],
+      ["C", "It is also known as the Max W. Campbell Building or the Campbell Hotel.", ["wp-casaloma"]],
+      ["A", "It was listed on the National Register of Historic Places in 2010.", ["wp-casaloma"]],
+      ["A", "Its listing was consistent with two studies, in 1994 and 2003, which evaluated historic resources on Route 66 in Oklahoma.", ["wp-casaloma"]]
+    ]},
+    {"place_id": "wd:Q43189600", "name": "Circle Cinema Theatre", "claims": [
+      ["D", "Circle Cinema opened as The Circle Theatre on July 15, 1928, as a single-screen silent picture house.", ["wp-circle"]],
+      ["D", "It is the city's oldest movie theater.", ["wp-circle"]],
+      ["C", "The cinema was built on the 1926-1932 alignment of U.S. Route 66.", ["wp-circle"]],
+      ["C", "Its opening night show was the Warner Bros. film Across the Pacific.", ["wp-circle"]],
+      ["C", "The building was featured in the opening scene of the 1983 Francis Ford Coppola film The Outsiders.", ["wp-circle"]],
+      ["A", "In 1978, due to a decline in business in the neighborhood, the cinema converted to an adult movie theater.", ["wp-circle"]],
+      ["A", "In the late 1980s, the theater reopened as Cine Centro with a focus on Hispanic-language films.", ["wp-circle"]],
+      ["A", "It closed in the mid-1990s and was reopened in October 2004 as Circle Cinema by the non-profit Circle Cinema Foundation.", ["wp-circle"]],
+      ["A", "The restoration project was completed with a grand re-opening on July 15, 2013, its 85th anniversary.", ["wp-circle"]],
+      ["A", "On the front sidewalk is an Oklahoma Walk of Fame.", ["wp-circle"]],
+      ["A", "It is listed on the National Register of Historic Places.", ["wp-circle"]]
+    ]},
+    {"place_id": "wd:Q7852333", "name": "Tulsa Fire Alarm Building", "claims": [
+      ["D", "The Tulsa Fire Alarm Building was built in 1931 and served as the central reporting station for the Tulsa Fire Department.", ["wp-firealarm"]],
+      ["D", "It was designed by architect Frederick V. Kershner and inspired by Mayan temple design.", ["wp-firealarm"]],
+      ["C", "Fires were reported from alarm boxes spread around town to this building.", ["wp-firealarm"]],
+      ["C", "The firemen in this building would alert the fire station closest to the fire.", ["wp-firealarm"]],
+      ["C", "A recurring theme on the front facade is a double-headed dragon.", ["wp-firealarm"]],
+      ["C", "The frieze over the front door depicts a half-naked male figure holding Gamewell alarm tape, flanked by two helmeted firefighters.", ["wp-firealarm"]],
+      ["A", "Although the building was completed in 1931, the system went into service in 1934.", ["wp-firealarm"]],
+      ["A", "Advances in alarm technology made the Gamewell obsolete by 1958, although Tulsa maintained its system as a backup until 1966.", ["wp-firealarm"]],
+      ["A", "The building was used by the Fire department until 1984, then left vacant, and it fell into disrepair.", ["wp-firealarm"]],
+      ["A", "The American Lung Association of Oklahoma spent more than five years raising $3.2 million and rebuilding the facility.", ["wp-firealarm"]],
+      ["A", "The building was listed on the National Register of Historic Places in 2003.", ["wp-firealarm"]]
+    ]},
+    {"place_id": "wd:Q139265205", "name": "Vickery Phillips 66 Station", "claims": [
+      ["D", "In 1931 Phillips Petroleum Company replaced a two-story home at Sixth and Elgin Streets with a gas station.", ["nps-vickery"]],
+      ["D", "Phillips built it in the Cotswold Cottage design, which the company used throughout the country.", ["nps-vickery"]],
+      ["C", "In 1926, Second Street was designated as U.S. Route 66.", ["nps-vickery"]],
+      ["C", "Each station had a central chimney and was painted a distinctive dark green with orange and blue trim.", ["nps-vickery"]],
+      ["C", "By 1943, it became the Victory V W Phillips 66, a name that hinted at the new lessee, V.W. Vickery.", ["nps-vickery"]],
+      ["C", "In 1946 the name changed from the Victory Station to the Vickery Phillips 66 Station.", ["nps-vickery"]],
+      ["A", "Phillips operated the station for seven years and then leased it to individuals.", ["nps-vickery"]],
+      ["A", "By the end of the 1950s, with the rerouting of Route 66 south of the station, business declined.", ["nps-vickery"]],
+      ["A", "In 1973, the buildings became vacant, and Phillips sold the property.", ["nps-vickery"]],
+      ["A", "The station was listed in the National Register of Historic Places in 2004.", ["nps-vickery"]],
+      ["A", "Between 2006 and 2008, a new owner restored the station with Cost-Share Grant assistance from the National Park Service Route 66 Corridor Preservation Program.", ["nps-vickery"]],
+      ["A", "The station now operates as an Avis Rental Car field office.", ["nps-vickery"]]
+    ]},
+    {"place_id": "wd:Q117455403", "name": "Blue Dome Historic District", "claims": [
+      ["D", "The district is named for the Art Deco-style Blue Dome Building at 318 E. 2nd Street, a former Gulf Oil gas station and auto garage.", ["wp-bluedome"]],
+      ["D", "East Second Street was designated in 1926 to be the official route of Route 66.", ["wp-bluedome"]],
+      ["C", "The district was listed on the National Register of Historic Places in 2016.", ["wp-bluedome"]],
+      ["C", "It is a seventeen block area of commercial, industrial, and mixed-use buildings just east of the downtown business area.", ["wp-bluedome"]],
+      ["C", "The Santa Fe built a large freight depot and rail yard in the district in 1918.", ["wp-bluedome"]],
+      ["A", "The Route 66 designation significantly increased traffic and then auto-related services.", ["wp-bluedome"]],
+      ["A", "Trade in the wholesale businesses using the warehouses prospered through World War II, and then declined as transportation shifted from railroads to trucking.", ["wp-bluedome"]],
+      ["A", "The listing included 73 resources, including 45 contributing buildings and three contributing structures, on 59 acres.", ["wp-bluedome"]]
+    ]},
+    {"place_id": "wd:Q3116157", "name": "Greenwood District", "claims": [
+      ["D", "Greenwood Avenue, the heart of the Greenwood District, was called Black Wall Street.", ["ohs-greenwood"]],
+      ["D", "In 1921 the Greenwood District lay in ruins after the worst racial violence in American history.", ["ohs-greenwood"]],
+      ["C", "Black Wall Street had nightclubs, hotels, cafés, newspapers, movie theaters, doctors' and lawyers' offices, and grocery stores.", ["ohs-greenwood"]],
+      ["C", "During eighteen hours on May 31 and June 1, 1921, more than one thousand homes and businesses were destroyed.", ["ohs-massacre"]],
+      ["C", "Credible estimates of deaths range from fifty to three hundred.", ["ohs-massacre"]],
+      ["C", "Tulsa's African Americans rebuilt the district, which by 1942 had 242 Black-owned and Black-operated business establishments.", ["ohs-greenwood"]],
+      ["A", "As the Greenwood District began to emerge in the early 1900s, rigid segregation held sway.", ["ohs-greenwood"]],
+      ["A", "Most of the city's ten thousand African American residents lived in the Greenwood District.", ["ohs-massacre"]],
+      ["A", "It was home to two newspapers, several churches, a library branch, and scores of Black-owned businesses.", ["ohs-massacre"]],
+      ["A", "When daybreak came on June 1, armed whites poured into the district, looting homes and businesses and setting them on fire.", ["ohs-massacre"]],
+      ["A", "Despite overwhelming evidence, no whites were ever sent to prison for the murders and arson.", ["ohs-massacre"]],
+      ["A", "Thousands were forced to spend the winter of 1921-22 living in tents.", ["ohs-massacre"]],
+      ["A", "A state commission was formed in 1997 to investigate.", ["ohs-massacre"]],
+      ["A", "Integration, urban renewal, and a new business climate caused the community to decline, beginning in the 1960s.", ["ohs-greenwood"]],
+      ["A", "The Greenwood Cultural Center, constructed in the 1980s, anchors the modern-day Greenwood District.", ["ohs-greenwood"]]
+    ]},
+    {"place_id": "wd:Q14708609", "name": "Mount Zion Baptist Church", "claims": [
+      ["D", "The first service in the new Mount Zion Baptist Church building was held on April 4, 1921.", ["wp-mtzion"]],
+      ["D", "During the Tulsa Race Massacre, the new church was deliberately burned by a mob of white men.", ["wp-mtzion"]],
+      ["C", "Reverend R. A. Whitaker led a campaign that raised $42,000, and a local Jewish contractor offered an unsecured loan of $50,000.", ["wp-mtzion"]],
+      ["C", "The mob had heard a rumor that the building was used to store rifles.", ["wp-mtzion"]],
+      ["C", "No evidence of such storage ever surfaced.", ["wp-mtzion"]],
+      ["C", "The building was a total loss, and the insurance policy eliminated coverage for damages due to riot.", ["wp-mtzion"]],
+      ["A", "Reverend J. H. Dotson became pastor in 1937.", ["wp-mtzion"]],
+      ["A", "The congregation completed full repayment of the old mortgage on November 23, 1942.", ["wp-mtzion"]],
+      ["A", "The church building was rebuilt in 1952 on its original site.", ["wp-mtzion"]],
+      ["A", "It was listed on the National Register of Historic Places on September 5, 2008.", ["wp-mtzion"]]
+    ]},
+    {"place_id": "nps-greenbook:747", "name": "Small Hotel", "claims": [
+      ["D", "The Small Hotel at 615 E. Archer St. in Tulsa was listed in the Green Book.", ["record"]],
+      ["D", "Its years of operation were 1930-1963.", ["record"]],
+      ["C", "The Green Book was an annual travel guide published from 1936 to 1964 by Victor H. Green.", ["nps-greenbook-article"]],
+      ["C", "It was intended to provide Black travelers with lodging, dining, and other information necessary to stay safe during the era of segregation.", ["nps-greenbook-article"]],
+      ["A", "After the Civil Rights Act, the Green Book was no longer printed.", ["nps-greenbook-article"]],
+      ["A", "Many of these locations closed as patronage diversified.", ["nps-greenbook-article"]],
+      ["A", "Research in 2014 found that approximately 30% of Green Book sites in Route 66 communities remained standing.", ["nps-greenbook-article"]]
+    ]},
+    {"place_id": "nps-greenbook:740", "name": "Meharry Drug Co.", "claims": [
+      ["D", "Meharry Drug Co. at 101 Greenwood in Tulsa was listed in the Green Book.", ["record"]],
+      ["D", "Its years of operation were 1939-1947.", ["record"]],
+      ["C", "The Green Book was an annual travel guide published from 1936 to 1964 by Victor H. Green.", ["nps-greenbook-article"]],
+      ["C", "Greenwood Avenue, the heart of the Greenwood District, was called Black Wall Street.", ["ohs-greenwood"]],
+      ["A", "Tulsa's African Americans rebuilt the district after 1921, and by 1942 it had 242 Black-owned and Black-operated business establishments.", ["ohs-greenwood"]],
+      ["A", "The Green Book boosted Black-owned business in communities along the road.", ["nps-greenbook-article"]]
+    ]},
+    {"place_id": "wd:Q5017561", "name": "Cain's Ballroom", "claims": [
+      ["D", "Cain's Ballroom was built in 1924 by W. Tate Brady as his garage.", ["wp-cains"]],
+      ["D", "It was during his performances at the Cain's that Bob Wills popularized the Western swing genre.", ["wp-cains"]],
+      ["C", "The building was purchased in 1930 by Madison W. Daddy Cain to serve as Cain's Dance Academy.", ["wp-cains"]],
+      ["C", "In the 1930s and 40s it offered dance lessons for ten cents.", ["wp-cains"]],
+      ["C", "His first concert at the Cain's was on New Year's Night in 1935, and Wills performed there regularly until 1943.", ["wp-cains"]],
+      ["A", "While much of Tulsa was segregated at the time, the Cain's regularly booked black artists such as Count Basie and Ernie Fields.", ["wp-cains"]],
+      ["A", "In 1976, concert promoter Larry Shaeffer purchased the venue for $60,000.", ["wp-cains"]],
+      ["A", "The Sex Pistols played the Cain's on January 11, 1978, during their only North American tour.", ["wp-cains"]],
+      ["A", "In 2002, the Cain's was purchased by James Rodgers and his wife Alice, and the Rodgers family has owned the venue since.", ["wp-cains"]],
+      ["A", "Cain's Dancing Academy was listed in the National Register in 2003.", ["wp-cains"]]
+    ]},
+    {"place_id": "wd:Q4955223", "name": "Tulsa Theater", "claims": [
+      ["D", "The Tulsa Theater was completed in 1914 by The City of Tulsa as a municipal auditorium and convention hall.", ["wp-tulsatheater"]],
+      ["D", "The building was used as a detention center during the 1921 Tulsa race massacre.", ["wp-tulsatheater"]],
+      ["C", "When it opened, it was billed as the largest hall between Kansas City and Houston.", ["wp-tulsatheater"]],
+      ["C", "The theater hosted traveling opera productions, including Carmen starring Mary Garden in October 1916.", ["wp-tulsatheater"]],
+      ["C", "According to a local legend, the building is haunted by the ghost of Enrico Caruso, who performed there in 1920.", ["wp-tulsatheater"]],
+      ["A", "Because of its size and proximity to Greenwood, the building was used to detain black men rounded up by the National Guard during the massacre.", ["wp-tulsatheater"]],
+      ["A", "It was previously named after W. Tate Brady and was renamed in 2019 due to Brady's affiliation with the Ku Klux Klan.", ["wp-tulsatheater"]],
+      ["A", "It was designed with a seating capacity for 4,200 people.", ["wp-tulsatheater"]]
+    ]},
+    {"place_id": "wd:Q4947741", "name": "Boston Avenue Methodist Church", "claims": [
+      ["D", "The Boston Avenue Church has a 225-foot tower and was designated a National Historic Landmark in 1999.", ["wp-boston"]],
+      ["D", "Art teacher Adah Robinson sketched the original ideas, and her former student Bruce Goff came up with the design.", ["wp-boston"]],
+      ["C", "At the top of the tower is a stylized sculpture of two hands raised upward in prayer.", ["wp-boston"]],
+      ["C", "Above the south entrance are the equestrian Circuit Riders, statues of the early Methodists.", ["wp-boston"]],
+      ["C", "There is still some debate over who was more responsible for the building.", ["wp-boston"]],
+      ["A", "The exterior has terra cotta sculptures by the Denver sculptor Robert Garrison.", ["wp-boston"]],
+      ["A", "The stained glass windows were based on designs drawn from Oklahoma flora, most notably the tritomas and coreopsis flowers.", ["wp-boston"]],
+      ["A", "Metal, glass, terra cotta, Indiana limestone and Minnesota granite can all be found in the building.", ["wp-boston"]],
+      ["A", "The church was built by W. S. Bellows Construction Corporation.", ["wp-boston"]],
+      ["A", "In 1978 the building was listed on the National Register of Historic Places.", ["wp-boston"]]
+    ]},
+    {"place_id": "wd:Q3381275", "name": "Philtower Building", "claims": [
+      ["D", "The Philtower Building was completed in 1928 and financed by oilman Waite Phillips.", ["wp-philtower"]],
+      ["D", "A notable feature is the illuminated, sloping tiled roof.", ["wp-philtower"]],
+      ["C", "It was designed by Edward Buehler Delk and is an example of neo-Gothic and art deco architecture.", ["wp-philtower"]],
+      ["C", "In 1941, Phillips deeded the Philtower Building to the Boy Scouts of America, and its income helped support Philmont.", ["wp-philtower"]],
+      ["C", "The office on the 21st floor that was used by Waite Phillips has been preserved.", ["wp-philtower"]],
+      ["A", "The vaulted lobby ceiling has carved stone rosettes that were created in Italy and reassembled in the building by the same craftsmen.", ["wp-philtower"]],
+      ["A", "Floors 12-20 were converted to loft apartments in 2004, making the Philtower Tulsa's first mixed use high-rise.", ["wp-philtower"]],
+      ["A", "The building has 24 floors and is 323 feet tall.", ["wp-philtower"]],
+      ["A", "It was listed on the National Register of Historic Places in 1979.", ["wp-philtower"]]
+    ]},
+    {"place_id": "wd:Q18156803", "name": "Philcade Building", "claims": [
+      ["D", "The Philcade Building was designed by Leon B. Senter for oilman Waite Phillips and completed in 1931.", ["wp-philcade"]],
+      ["D", "It is noted for its Art Deco zigzag style architecture.", ["wp-philcade"]],
+      ["C", "The Philcade was designed to complement the Philtower Building directly across 5th Street.", ["wp-philcade"]],
+      ["C", "Phillips originally planned it to be six stories tall, then nine, and finally 13 stories.", ["wp-philcade"]],
+      ["C", "A penthouse added in 1937 was designed to be a private residence for Waite Phillips and his wife.", ["wp-philcade"]],
+      ["A", "The building was renamed the Stanolind Building after the company bought it from Phillips in 1942.", ["wp-philcade"]],
+      ["A", "The building was listed in the National Register on September 18, 1986.", ["wp-philcade"]]
+    ]},
+    {"place_id": "wd:Q6840691", "name": "Mid-Continent Tower", "claims": [
+      ["D", "The Mid-Continent Tower started out as the 16-story Cosden Building, built for oil baron Joshua Cosden in 1918.", ["wp-midcon"]],
+      ["D", "In 1984 a new 20-story tower was cantilevered over it, bringing the total number of floors to 36.", ["wp-midcon"]],
+      ["C", "The tower appears to rest on the Cosden Building, but it is supported by an addition built onto the east side.", ["wp-midcon"]],
+      ["C", "The architects of the addition matched the original so carefully that the result is considered a single structure.", ["wp-midcon"]],
+      ["C", "It is faced with white terra cotta and crowned with a copper roof.", ["wp-midcon"]],
+      ["A", "The Cosden Building was built on the site of the first Tulsa schoolhouse, established as a mission in 1885 on Creek Indian land.", ["wp-midcon"]],
+      ["A", "It was designed by Kansas City architect Henry F. Hoit.", ["wp-midcon"]],
+      ["A", "At 156 meters, it is the fourth-tallest building in Tulsa.", ["wp-midcon"]],
+      ["A", "The Cosden Building was listed on the National Register of Historic Places in 1979.", ["wp-midcon"]]
+    ]},
+    {"place_id": "wd:Q4816823", "name": "Atlas Life Building", "claims": [
+      ["D", "The Atlas Life Building was completed in 1922, and its four-story neon sign was installed in 1946.", ["wp-atlas"]],
+      ["D", "At the top is a cornice surmounted by a crouching statue of Atlas.", ["wp-atlas"]],
+      ["C", "Atlas Life Insurance Company was founded in Tulsa in 1918.", ["wp-atlas"]],
+      ["C", "The company's logo showed Atlas, a Titan of Greek mythology, carrying the world on his back.", ["wp-atlas"]],
+      ["C", "It is sandwiched between the Philtower and Mid-Continent Tower.", ["wp-atlas"]],
+      ["A", "It was designed by the firm Rush, Endacott and Rush.", ["wp-atlas"]],
+      ["A", "The company remained in business at this location until it was sold in 1991.", ["wp-atlas"]],
+      ["A", "It was added to the National Register of Historic Places on May 19, 2009.", ["wp-atlas"]],
+      ["A", "It was converted to the Courtyard by Marriott Tulsa Downtown hotel in 2010.", ["wp-atlas"]]
+    ]},
+    {"place_id": "wd:Q60785257", "name": "Pythian Building", "claims": [
+      ["D", "Two Tulsa oilmen began the Pythian Building in 1929 as offices topped by a ten-story hotel.", ["wp-pythian"]],
+      ["D", "During the Great Depression they stopped construction at the third floor, and in 1931 they sold it to the Knights of Pythias.", ["wp-pythian"]],
+      ["C", "Its architecture is a mix of the Art Deco styles Modern and Zig Zag.", ["wp-pythian"]],
+      ["C", "Its piers are decorated with back-to-back diamond patterns, a theme throughout the building.", ["wp-pythian"]],
+      ["C", "The roofline is colored with blue, burnt sienna and green terra cotta.", ["wp-pythian"]],
+      ["A", "The lobby ceiling appears to be a large skylight, but it is a large lighting fixture.", ["wp-pythian"]],
+      ["A", "It was considered an extremely novel design at the time.", ["wp-pythian"]],
+      ["A", "The building was added to the National Register of Historic Places on January 21, 1982.", ["wp-pythian"]]
+    ]},
+    {"place_id": "wd:Q6797525", "name": "Mayo Hotel", "claims": [
+      ["D", "The Mayo Hotel opened in 1925 at 115 West 5th Street.", ["wp-mayo"]],
+      ["D", "At the time the 600-room hotel was the tallest building in Oklahoma.", ["wp-mayo"]],
+      ["C", "It was designed by architect George Winkler and financed by John D. and Cass A. Mayo.", ["wp-mayo"]],
+      ["C", "Ceiling fans in each room and Tulsa's first running ice water made the hotel a haven from summer heat.", ["wp-mayo"]],
+      ["C", "Visitors included President John F. Kennedy, Charles Lindbergh, Babe Ruth and Charlie Chaplin.", ["wp-mayo"]],
+      ["A", "In 1951 the segregated hotel had its first black guest, after President Harry Truman phoned and asked that his daughter Margaret be allowed to bring her black maid.", ["wp-mayo"]],
+      ["A", "She was still required to use the service elevator.", ["wp-mayo"]],
+      ["A", "In 1980, the hotel was listed on the National Register of Historic Places.", ["wp-mayo"]],
+      ["A", "It closed in early 1981 for a renovation that had ceased by November 1981.", ["wp-mayo"]],
+      ["A", "Vacant for 20 years, the Mayo was purchased by John Snyder in June 2001 for $250,000.", ["wp-mayo"]],
+      ["A", "The hotel opened for business in late September 2009.", ["wp-mayo"]]
+    ]},
+    {"place_id": "wd:Q5885411", "name": "Holy Family Cathedral", "claims": [
+      ["D", "Construction of the Cathedral of the Holy Family began May 23, 1912, and the Mass dedicating the church was on April 1, 1914.", ["wp-holyfamily"]],
+      ["D", "It is the mother church of the Diocese of Tulsa.", ["wp-holyfamily"]],
+      ["C", "The parish chose architect J.P. Curtin of the Tulsa firm Curtin, Winkler, and Macdonald.", ["wp-holyfamily"]],
+      ["C", "Its stained glass windows based on the life of Christ were designed by Franz Meyer of Munich.", ["wp-holyfamily"]],
+      ["C", "Buildings at this site were listed on the National Register of Historic Places on February 11, 1982.", ["wp-holyfamily"]],
+      ["A", "Beginning in November 1897, the Rev. Charles Van Hulse visited Tulsa once a month to hold services in a private residence.", ["wp-holyfamily"]],
+      ["A", "The first church building was dedicated on September 10, 1899.", ["wp-holyfamily"]],
+      ["A", "In 1899, Mother Katharine Drexel provided funds to construct St. Theresa's Institute for Creek Indian Girls, later renamed Holy Family School.", ["wp-holyfamily"]]
+    ]},
+    {"place_id": "wd:Q19866514", "name": "Creek Council Oak Tree", "claims": [
+      ["D", "In 1836 the Lochapokas chose this oak tree, on a hill overlooking the Arkansas River, as the site of their council ground.", ["wp-counciloak"]],
+      ["D", "The tree represents the founding of the modern city of Tulsa by the Lochapoka Tribal Town of the Creek Nation.", ["wp-counciloak"]],
+      ["C", "The Creeks had been forced to leave their homeland in the southeastern United States.", ["wp-counciloak"]],
+      ["C", "They lit a new ceremonial fire using coals they had carried on their journey.", ["wp-counciloak"]],
+      ["C", "The grounds were used for tribal ceremonies, feasts and games until 1896.", ["wp-counciloak"]],
+      ["A", "By 1960 it seemed that the tree would be destroyed to create a parking lot.", ["wp-counciloak"]],
+      ["A", "Instead, the Creek Nation and several individuals bought the site and donated it to the City of Tulsa.", ["wp-counciloak"]],
+      ["A", "The tree was returned to the Muscogee (Creek) Nation in a ceremony on November 9, 2024.", ["wp-counciloak"]],
+      ["A", "The Creeks still hold an annual celebration of their arrival at this site on October 20.", ["wp-counciloak"]]
+    ]},
+    {"place_id": "wd:Q4547986", "name": "11th Street Bridge", "claims": [
+      ["D", "The 11th Street Arkansas River Bridge is the first major multi-span concrete bridge in Oklahoma.", ["nps-11th"]],
+      ["D", "As the primary crossing over the Arkansas River, the bridge was a major factor in defining the path of Route 66 through Tulsa.", ["nps-11th"]],
+      ["C", "It was built by the Missouri Valley Bridge and Iron Company for $180,000, with 18 spans.", ["nps-11th"]],
+      ["C", "At 1,470 feet long, it was one of the longest concrete structures in the Midwest.", ["nps-11th"]],
+      ["C", "Tulsan Cyrus Avery was involved with construction of the bridge and became a strong proponent of a route from Chicago to Los Angeles through Tulsa.", ["nps-11th"]],
+      ["A", "A project in 1934 widened the bridge to 52 feet 8 inches, to accommodate four lanes of traffic.", ["nps-11th"]],
+      ["A", "The bridge remained in service until 1980, when it closed to traffic.", ["nps-11th"]],
+      ["A", "In 2004, the bridge received a new name, the Cyrus Avery Route 66 Memorial Bridge.", ["nps-11th"]],
+      ["A", "Engineers estimated that it would cost $15 million just to be made safe for pedestrians.", ["wp-11th"]],
+      ["A", "In 2008, the gates were locked to exclude all visitors.", ["wp-11th"]]
+    ]},
+    {"place_id": "wd:Q55757611", "name": "Cities Service Station No. 8", "claims": [
+      ["D", "Cities Service, later known as Citgo, built this station at 1648 SW Boulevard in 1940.", ["wp-cities8"]],
+      ["D", "It is in the Modern Movement style and was listed on the National Register of Historic Places in 2011.", ["wp-cities8"]]
+    ]},
+    {"place_id": "wd:Q7338618", "name": "Riverside Studio", "claims": [
+      ["D", "Riverside Studio was built in 1928 as a house with a studio wing for a music teacher named Patti Adams Shriner.", ["wp-riverside"]],
+      ["D", "It was designed by architect Bruce Goff in International Style.", ["wp-riverside"]],
+      ["C", "It has a large, circular front window.", ["wp-riverside"]],
+      ["C", "Since 1953, the Tulsa Spotlight Club has used the building to present the temperance melodrama The Drunkard.", ["wp-riverside"]],
+      ["C", "The company claims it is the longest-running stage production in America.", ["wp-riverside"]],
+      ["A", "Facing bankruptcy during the Great Depression, Shriner lost ownership of the building in 1933.", ["wp-riverside"]],
+      ["A", "Actor Richard Mansfield Dickinson bought it for $2,500 in 1941.", ["wp-riverside"]],
+      ["A", "Goff commissioned nine murals from Oklahoma artist Olinka Hrdy.", ["wp-riverside"]],
+      ["A", "It was listed on the National Register of Historic Places in 2001.", ["wp-riverside"]]
+    ]},
+    {"place_id": "wd:Q7978929", "name": "Webster High School", "claims": [
+      ["D", "Daniel Webster High School opened in 1938 in the West Tulsa section of the city.", ["wp-webster"]],
+      ["D", "It is housed in a PWA-style Art Deco building.", ["wp-webster"]],
+      ["C", "It was designed by architects Arthur M. Atkinson, John Duncan Forsyth, Raymond Kerr, and William H. Wolaver.", ["wp-webster"]],
+      ["C", "The singer Patti Page is among its notable alumni.", ["wp-webster"]],
+      ["C", "In 2021, the school was placed on the National Historic Registry.", ["wp-webster"]],
+      ["A", "The main building contains 15 classrooms, two cafeterias, and a 400-seat auditorium.", ["wp-webster"]],
+      ["A", "Both buildings have exterior walls of brick trimmed with stone.", ["wp-webster"]]
+    ]},
+    {"place_id": "wd:Q8003051", "name": "Will Rogers High School", "claims": [
+      ["D", "Will Rogers High School was built by Tulsa Public Schools in 1939 using WPA workers.", ["wp-willrogers"]],
+      ["D", "The National Park Service has stated that it is one of the best examples of Art Deco high school architecture in the United States.", ["wp-willrogers"]],
+      ["C", "It was named for the humorist Will Rogers, who died in 1935 along with Wiley Post in a plane crash.", ["wp-willrogers"]],
+      ["C", "Novelist S. E. Hinton wrote The Outsiders in her junior year at Rogers.", ["wp-willrogers"]],
+      ["C", "The building was added to the National Register of Historic Places on September 6, 2007.", ["wp-willrogers"]],
+      ["A", "It was designed by Joseph R. Koberling, Jr. and Leon B. Senter.", ["wp-willrogers"]],
+      ["A", "The school board received a grant from the federal Public Works Administration on October 22, 1936.", ["wp-willrogers"]],
+      ["A", "The students are known as the Ropers, and the school's symbol is based upon the branding iron used by the Rogers family.", ["wp-willrogers"]],
+      ["A", "The musician Leon Russell is among its alumni.", ["wp-willrogers"]]
+    ]},
+    {"place_id": "wd:Q125342099", "name": "Bridge No. 18 at Rock Creek", "claims": [
+      ["D", "Bridge 18 at Rock Creek is a Parker through truss bridge, and unusual for a steel truss bridge, it has brick decking.", ["nps-rockcreek"]],
+      ["D", "It became part of Route 66 in 1926.", ["nps-rockcreek"]],
+      ["C", "Constructed in 1924, it served as part of the old Ozark Trail.", ["nps-rockcreek"]],
+      ["C", "The bridge served Route 66 until the construction of a new alignment in 1952.", ["nps-rockcreek"]],
+      ["C", "The bridge was listed in the National Register of Historic Places in 1995.", ["nps-rockcreek"]],
+      ["A", "The structure is 18 feet wide and 120 feet in length.", ["wp-rockcreek"]],
+      ["A", "It was built by Creek County, although sources differ as to whether this was in 1921 or 1924.", ["wp-rockcreek"]],
+      ["A", "For the 2026 centennial of Route 66, the State provided a $2 million grant to rehabilitate the bridge for pedestrian use.", ["wp-rockcreek"]],
+      ["A", "It was closed completely to vehicles in 2023 and reopened to pedestrians in 2026.", ["wp-rockcreek"]],
+      ["A", "In 1850 Chief Sapulpa, a Creek Indian, established a trading post near the meeting of the Polecat and Rock Creeks.", ["nps-rockcreek"]]
+    ]}
+  ],
+  "reviewer_notes": {
+    "wd:Q4547986": "Sources disagree on the date: NPS says built 1916-1917 and completed 1917; Wikipedia says completed December 1915. The story avoids the year.",
+    "wd:Q5885411": "Wikipedia says the cathedral was the tallest building in Tulsa until the Mayo Hotel was built in 1923, but its own Mayo article says 1925. Left out.",
+    "wd:Q125342099": "NPS says constructed 1924; Wikipedia says sources differ (1921 or 1924). The Archive tier says so.",
+    "wd:Q55757611": "Only two facts found. Context and Archive repeat the Drive-By text.",
+    "wd:Q43189600": "The route line in the demo runs about 1.3 km from the theater, so a driver on 11th Street does not see it.",
+    "nps-greenbook:747": "The NPS Green Book layer gives a legacy status code D. Its meaning is undefined in the NPS pages read, so the story does not say if the building stands.",
+    "nps-greenbook:740": "Same status-code caveat (S). Two records share the name Meharry Drug Co. at 101 and 126 Greenwood.",
+    "wd:Q3116157": "OHS calls 1921 the worst racial violence in American history; the massacre entry says believed to be. Reviewer may want the hedge."
+  }
+}

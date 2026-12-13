@@ -12,6 +12,10 @@ SLOW_MS = 4.5          # ~10 mph: below this counts as slow / stopped in traffic
 PARKED_AFTER_S = 180   # stationary this long counts as parked
 LOOKAHEAD_M = 1200     # consider places up to this far ahead
 MAX_SIDE_ANGLE = 70    # degrees off the heading a place may be and still count as "ahead"
+# Route-based scheduling (used when the route is known, as on a planned drive):
+MAX_OFFSET_M = 6000    # places up to this far from the route line are still announced, marked as "off the road"
+BEHIND_M = 150         # a place this far behind the car's position along the route counts as passed
+MIN_GAP_S = 20         # silence between two stories, so dense downtowns do not play back to back
 
 DRIVE_BY, CONTEXT, ARCHIVE = "drive_by", "context", "archive"
 
@@ -58,6 +62,50 @@ class Scheduler:
     def mark_missed(self, place):
         if place["id"] not in self.played and place not in self.missed:
             self.missed.append(place)
+
+def _route_priority(p, along_m):
+    """Higher sorts first: visible from the road, then a written (cited) story over a catalog stub, then nearest ahead."""
+    near = p.get("off", 0) <= LOOKAHEAD_M
+    return (near, p.get("quality", 0), -(p["along"] - along_m))
+
+
+@dataclass
+class RouteScheduler:
+    """Picks the next place by position along a known route instead of straight-line distance.
+
+    Why: 64 of 250 Oklahoma places sit more than LOOKAHEAD_M from the route line, so the cone test in
+    Scheduler never fires for them. Here every place within MAX_OFFSET_M is announced when the car reaches
+    the point of the route closest to it. Places need "along" (m along the route) and "off" (m from it).
+    Spacing: no new story until MIN_GAP_S after the last one ended; among several candidates the one with
+    the highest _route_priority plays, the rest are left for later and land in `missed` once passed.
+    """
+    played: set = field(default_factory=set)
+    missed: list = field(default_factory=list)
+    last_end_s: float = float("-inf")
+
+    def candidates(self, along_m, places):
+        return [p for p in places if p["id"] not in self.played and p.get("off", 0) <= MAX_OFFSET_M
+                and -BEHIND_M <= p["along"] - along_m <= LOOKAHEAD_M]
+
+    def next_place(self, along_m, now_s, places):
+        if now_s - self.last_end_s < MIN_GAP_S:
+            return None
+        c = self.candidates(along_m, places)
+        return max(c, key=lambda p: _route_priority(p, along_m)) if c else None
+
+    def mark_played(self, place):
+        self.played.add(place["id"])
+
+    def story_ended(self, now_s):
+        self.last_end_s = now_s
+
+    def sweep_missed(self, along_m, places):
+        """Call each tick: unplayed places now behind the car go to the 'on this drive' list."""
+        for p in places:
+            if (p["id"] not in self.played and p.get("off", 0) <= MAX_OFFSET_M
+                    and p["along"] - along_m < -BEHIND_M and p not in self.missed):
+                self.missed.append(p)
+
 
 def script_for(place, tier):
     """Return the approved script for a tier, or None. Never falls back to an unreviewed tier."""
