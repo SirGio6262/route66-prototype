@@ -44,3 +44,32 @@ def test_unreviewed_script_never_plays():
     assert script_for(place, DRIVE_BY) is None
     place["scripts"]["drive_by"]["status"] = "approved"
     assert script_for(place, DRIVE_BY)["text"] == "x"
+
+# --- route-based scheduling (fixes unannounced far places and back-to-back stories) ---
+from tiers import RouteScheduler, MIN_GAP_S, LOOKAHEAD_M, BEHIND_M
+
+ROUTE_PLACES = [
+    {"id": "far", "along": 1000, "off": 1800, "quality": 2},    # >1.2 km off the road: Scheduler never announced these
+    {"id": "stub", "along": 900, "off": 50, "quality": 1},
+    {"id": "written", "along": 1100, "off": 80, "quality": 2},
+]
+
+def test_far_place_is_announced_on_route():
+    s = RouteScheduler()
+    assert s.next_place(500, 0, [ROUTE_PLACES[0]])["id"] == "far"
+
+def test_visible_written_story_wins_over_stub_and_far():
+    s = RouteScheduler()
+    assert s.next_place(500, 0, ROUTE_PLACES)["id"] == "written"
+
+def test_gap_between_stories():
+    s = RouteScheduler()
+    p = s.next_place(500, 0, ROUTE_PLACES); s.mark_played(p); s.story_ended(30)
+    assert s.next_place(500, 30 + MIN_GAP_S - 1, ROUTE_PLACES) is None
+    assert s.next_place(500, 30 + MIN_GAP_S, ROUTE_PLACES)["id"] == "stub"
+
+def test_not_yet_in_lookahead_and_passed_places():
+    s = RouteScheduler()
+    assert s.next_place(1100 - LOOKAHEAD_M - 1, 0, [ROUTE_PLACES[2]]) is None
+    s.sweep_missed(1100 + BEHIND_M + 1, ROUTE_PLACES)
+    assert {p["id"] for p in s.missed} == {"far", "stub", "written"}

@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Route 66 Drive Demo</title>
+<meta name="claude:search" content="A simulated car drive along Route 66 across Oklahoma with a moving map, speed controls and a panel that plays short history stories about places near the road. Stories carry numbered source citations and draft labels. Similar to an audio tour guide or a GPS travel narrator.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: map instrument on the left, driver panel on the right; stacks on phones. */
+:root{
+  --bg:#eef0ec; --panel:#ffffff; --ink:#1d2320; --muted:#5d6762; --line:#d4d9d4;
+  --road:#3a403d; --roadedge:#9aa29d; --land:#e3e7e0; --landgrid:#d6dcd4;
+  --amber:#d99a1c; --amber-ink:#7a5208;
+  --t-drive:#2f6fbd; --t-ctx:#8a4fb3; --t-arch:#1f8a6a;
+  --gb:#2c7a3f; --missed:#d0622b; --far:#b3bab5;
+  --draft-bg:#fff3d6; --draft-ink:#7a5208;
+  --f-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141816; --panel:#1c211f; --ink:#e7ebe8; --muted:#9aa49f; --line:#2e3532;
+  --road:#cfd5d1; --roadedge:#59615c; --land:#1a1f1d; --landgrid:#232a27;
+  --amber:#f0b440; --amber-ink:#f3c56a;
+  --t-drive:#6aa3ea; --t-ctx:#b98ae0; --t-arch:#4cc39d;
+  --gb:#5cbf72; --missed:#ef8a55; --far:#4a524e;
+  --draft-bg:#3a2e12; --draft-ink:#f3c56a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141816; --panel:#1c211f; --ink:#e7ebe8; --muted:#9aa49f; --line:#2e3532;
+  --road:#cfd5d1; --roadedge:#59615c; --land:#1a1f1d; --landgrid:#232a27;
+  --amber:#f0b440; --amber-ink:#f3c56a;
+  --t-drive:#6aa3ea; --t-ctx:#b98ae0; --t-arch:#4cc39d;
+  --gb:#5cbf72; --missed:#ef8a55; --far:#4a524e;
+  --draft-bg:#3a2e12; --draft-ink:#f3c56a; color-scheme:dark}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.45}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 400px;grid-template-rows:auto auto minmax(0,1fr);gap:12px;
+  padding-block:12px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  height:100%;box-sizing:border-box}
+header{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+h1{font-family:var(--f-display);font-weight:700;font-size:28px;letter-spacing:.01em;margin:0;text-wrap:balance}
+.sub{color:var(--muted);font-size:14px}
+.strip{grid-column:1/-1;position:relative}
+#strip{width:100%;height:46px;display:block;border-radius:6px;background:var(--panel);border:1px solid var(--line);cursor:pointer}
+.mapwrap{position:relative;min-height:0;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:var(--land)}
+#map{width:100%;height:100%;display:block;touch-action:none}
+.zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:4px}
+.zoom button{width:34px;height:34px;font-size:18px}
+.legend{position:absolute;left:10px;bottom:10px;background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--line);
+  border-radius:6px;padding:6px 9px;font-size:12px;display:flex;flex-wrap:wrap;gap:4px 12px;max-width:calc(100% - 70px)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.sw{width:10px;height:10px;border-radius:50%;display:inline-block}
+.sw.d{border-radius:1px;transform:rotate(45deg);width:9px;height:9px}
+.mapnote{position:absolute;left:10px;top:10px;font-family:var(--f-mono);font-size:12px;color:var(--muted);background:color-mix(in srgb,var(--panel) 85%,transparent);padding:3px 7px;border-radius:4px}
+aside{min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.label{font-family:var(--f-display);text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:600;color:var(--muted);margin:0 0 6px}
+.gauges{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:10px;align-items:end}
+.g .v{font-family:var(--f-display);font-size:34px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+.g .u{font-size:13px;color:var(--muted);margin-left:2px}
+.tier{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-display);font-weight:700;font-size:22px;letter-spacing:.03em;
+  padding:3px 10px;border-radius:5px;color:#fff;background:var(--t-drive)}
+.tier.context{background:var(--t-ctx)} .tier.archive{background:var(--t-arch)}
+.why{font-family:var(--f-mono);font-size:12px;color:var(--muted);margin-top:8px}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+button,select{font:inherit;font-size:14px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 11px;cursor:pointer}
+button:hover,select:hover{border-color:var(--muted)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+button.on{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+button.primary{background:var(--amber);border-color:var(--amber);color:#1d1a12;font-weight:600}
+.ctl{display:grid;gap:8px}
+.toggles{display:grid;gap:6px;font-size:14px}
+.toggles label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.toggles input{margin-top:3px}
+.toggles small{color:var(--muted);display:block}
+.now h2{font-family:var(--f-display);font-size:24px;font-weight:600;margin:4px 0 2px;line-height:1.15;text-wrap:balance}
+.meta{font-size:13px;color:var(--muted);font-family:var(--f-mono)}
+.draft{display:inline-block;background:var(--draft-bg);color:var(--draft-ink);font-family:var(--f-display);font-weight:700;letter-spacing:.06em;
+  text-transform:uppercase;font-size:13px;padding:2px 8px;border-radius:4px;border:1px solid color-mix(in srgb,var(--draft-ink) 40%,transparent)}
+.story{margin:10px 0 6px;font-size:16px;line-height:1.55}
+.story .c{border-radius:3px;transition:background .2s}
+.story .c.speaking{background:color-mix(in srgb,var(--amber) 30%,transparent)}
+.story sup{font-family:var(--f-mono);font-size:10px;color:var(--muted);margin-left:1px}
+ol.src{margin:6px 0 0;padding-left:20px;font-size:13px;color:var(--muted)}
+ol.src li{margin:2px 0}
+ol.src a{color:inherit}
+.ok{color:var(--t-arch);font-family:var(--f-mono);font-size:11px}
+table.rec{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+table.rec td{border-top:1px solid var(--line);padding:4px 6px 4px 0;vertical-align:top}
+table.rec td:first-child{color:var(--muted);white-space:nowrap;width:42%}
+.empty{color:var(--muted);font-size:14px}
+.log{display:grid;gap:4px;font-size:13px;max-height:240px;overflow-y:auto}
+.log div{display:flex;gap:8px;align-items:baseline}
+.log .k{font-family:var(--f-mono);font-size:11px;min-width:58px;color:var(--muted)}
+.log .m{color:var(--missed)} .log .p{color:var(--t-arch)} .log .s{color:var(--muted)}
+.log button{padding:1px 7px;font-size:12px;margin-left:auto}
+.stats{font-size:13px;color:var(--muted)}
+.stats b{color:var(--ink);font-variant-numeric:tabular-nums}
+.ring{font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+@media (max-width:860px){
+  .app{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 58vh auto;height:auto}
+  aside{overflow:visible}
+}
+@media (prefers-reduced-motion:reduce){.story .c{transition:none}}
+</style>
+
+<div class="app">
+  <header>
+    <h1>Route 66 · Oklahoma drive</h1>
+    <span class="sub">A simulated drive along the NPS Route 66 corridor, Kansas line to Texola. 27 Tulsa-area places have written drafts with cited sources; the rest have catalog stubs. No story has been reviewed by a person yet.</span>
+  </header>
+
+  <div class="strip"><canvas id="strip" aria-label="Trip progress. Click to jump."></canvas></div>
+
+  <div class="mapwrap">
+    <canvas id="map" aria-label="Map following the car"></canvas>
+    <div class="mapnote" id="mapnote">Loading route…</div>
+    <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button></div>
+    <div class="legend">
+      <span><i class="sw" style="background:var(--road)"></i>NRHP place</span>
+      <span><i class="sw d" style="background:var(--gb)"></i>Green Book site</span>
+      <span><i class="sw" style="background:var(--t-arch)"></i>played</span>
+      <span><i class="sw" style="border:2px solid var(--missed);box-sizing:border-box"></i>missed</span>
+      <span><i class="sw" style="background:var(--far)"></i>over 1.2 km off the road (announced as off the road)</span>
+    </div>
+  </div>
+
+  <aside>
+    <section class="card">
+      <div class="gauges">
+        <div class="g"><p class="label">Speed</p><span class="v" id="spd">0</span><span class="u">mph</span></div>
+        <div class="g"><p class="label">Stopped</p><span class="v" id="stat">0</span><span class="u">s</span></div>
+        <div><p class="label">Detail level</p><span class="tier" id="tier">Context</span></div>
+      </div>
+      <div class="why" id="why"></div>
+    </section>
+
+    <section class="card ctl">
+      <div class="row">
+        <button class="primary" id="go">Start the drive</button>
+        <select id="warp" aria-label="Time speed"><option value="1">Real time</option><option value="4" selected>4× time</option><option value="15">15× time</option><option value="60">60× time</option></select>
+        <select id="jump" aria-label="Jump to a town"><option value="">Jump to…</option></select>
+      </div>
+      <div class="row" role="group" aria-label="Driving">
+        <button data-v="26.8" class="on">Cruise 60 mph</button>
+        <button data-v="11.2">Town 25 mph</button>
+        <button data-v="3.1">Crawl 7 mph</button>
+        <button data-v="0">Stop / park</button>
+        <button id="walk">Walk</button>
+      </div>
+      <div class="toggles">
+        <label><input type="checkbox" id="voice" checked> Read stories aloud <small>Uses your browser's built-in voice.</small></label>
+        <label><input type="checkbox" id="pass"> Passenger mode <small>Context-level stories while moving.</small></label>
+        <label><input type="checkbox" id="gate"> Reviewed stories only <small>The production rule. Nothing is reviewed yet, so the drive goes silent.</small></label>
+      </div>
+    </section>
+
+    <section class="card now" id="now" aria-live="polite">
+      <p class="label">Now playing</p>
+      <p class="empty">Press Start, or jump to Tulsa. A story starts when the car is within 1.2 km of the point on the road closest to a place, with at least 20 s of silence between stories.</p>
+    </section>
+
+    <section class="card">
+      <p class="label">On this drive</p>
+      <div class="stats" id="stats"></div>
+      <div class="log" id="log"></div>
+    </section>
+  </aside>
+</div>
+
+<script>
+(() => {
+// ---------- tier logic, ported 1:1 from pipeline/tiers.py ----------
+let T = {SLOW_MS:4.5, PARKED_AFTER_S:180, LOOKAHEAD_M:1200, MAX_SIDE_ANGLE:70, MAX_OFFSET_M:6000, BEHIND_M:150, MIN_GAP_S:20};
+const DRIVE_BY='drive_by', CONTEXT='context', ARCHIVE='archive';
+function chooseTier(m){
+  if (m.walking || m.stationary_s >= T.PARKED_AFTER_S) return ARCHIVE;
+  if (m.passenger_mode || m.speed_ms < T.SLOW_MS) return CONTEXT;
+  return DRIVE_BY;
+}
+function bearingAndDistance(lat1,lon1,lat2,lon2){
+  const k=111320, dx=(lon2-lon1)*k*Math.cos(lat1*Math.PI/180), dy=(lat2-lat1)*k;
+  return [((Math.atan2(dx,dy)*180/Math.PI)+360)%360, Math.hypot(dx,dy)];
+}
+// RouteScheduler, ported 1:1 from pipeline/tiers.py: position along the known route, not straight-line distance.
+function routePriority(p, along){ return [p.off<=T.LOOKAHEAD_M?1:0, p.quality||0, -(p.along-along)]; }
+function cmpPri(a,b){ for(let i=0;i<a.length;i++){ if(a[i]!==b[i]) return a[i]-b[i]; } return 0; }
+class RouteScheduler{
+  constructor(){ this.played=new Set(); this.missed=[]; this.lastEnd=-Infinity; this.from=-Infinity; /* demo only: jumps skip the road behind */ }
+  candidates(along,places){ return places.filter(p=>!this.played.has(p.id) && p.off<=T.MAX_OFFSET_M && p.along-along>=-T.BEHIND_M && p.along-along<=T.LOOKAHEAD_M); }
+  nextPlace(along,now,places){
+    if(now-this.lastEnd<T.MIN_GAP_S) return null;
+    let best=null, bp=null;
+    for(const p of this.candidates(along,places)){ const pr=routePriority(p,along); if(!best||cmpPri(pr,bp)>0){best=p;bp=pr;} }
+    return best;
+  }
+  markPlayed(p){ this.played.add(p.id); }
+  storyEnded(now){ this.lastEnd=now; }
+  sweepMissed(along,places){
+    const out=[];
+    for(const p of places) if(!this.played.has(p.id) && p.off<=T.MAX_OFFSET_M && p.along-along<-T.BEHIND_M && p.along>=this.from && !this.missed.includes(p)){ this.missed.push(p); out.push(p); }
+    return out;
+  }
+}
+// script_for: only approved scripts play in production. The demo can show drafts, labelled.
+function scriptFor(p, tier, reviewedOnly){
+  const status=p.status[tier];
+  if (reviewedOnly && status!=='approved') return null;
+  const tags = tier===DRIVE_BY ? 'D' : tier===CONTEXT ? 'DC' : 'DCA';
+  const claims = p.claims.filter(c=>tags.includes(c.g));
+  return {claims, status, text: claims.map(c=>c.t).join(' ')};
+}
+
+// ---------- state ----------
+const $=id=>document.getElementById(id);
+const TIER_NAME={drive_by:'Drive-By',context:'Context',archive:'Archive'};
+let D=null, route=[], cum=[], placesById=new Map();
+const S={s:0,t:0,v:0,target:26.8,stationary:0,walking:false,passenger:false,reviewedOnly:false,running:false,warp:4,voice:true,
+  zoom:2.2 /*m per css px*/, tier:CONTEXT};
+const sched=new RouteScheduler();
+let playing=null;  // {place,tier,script,until,idx,utter}
+let viewPlace=null; // place opened by click
+const log=[];
+
+// ---------- geometry ----------
+const K=111320;
+function posAt(s){
+  s=Math.max(0,Math.min(cum[cum.length-1],s));
+  let lo=0,hi=cum.length-1;
+  while(hi-lo>1){const m=(lo+hi)>>1; if(cum[m]<=s) lo=m; else hi=m;}
+  const a=route[lo], b=route[hi], seg=cum[hi]-cum[lo]||1, t=(s-cum[lo])/seg;
+  const lon=a[0]+(b[0]-a[0])*t, lat=a[1]+(b[1]-a[1])*t;
+  // heading over ~60 m ahead for stability
+  const [h]=headingAt(s);
+  return {lon,lat,heading:h};
+}
+function headingAt(s){
+  const look=Math.min(cum[cum.length-1], s+60), back=Math.max(0,look-120);
+  const p1=rawPos(back), p2=rawPos(look);
+  return bearingAndDistance(p1[1],p1[0],p2[1],p2[0]);
+}
+function rawPos(s){
+  let lo=0,hi=cum.length-1;
+  while(hi-lo>1){const m=(lo+hi)>>1; if(cum[m]<=s) lo=m; else hi=m;}
+  const a=route[lo], b=route[hi], seg=cum[hi]-cum[lo]||1, t=Math.max(0,Math.min(1,(s-cum[lo])/seg));
+  return [a[0]+(b[0]-a[0])*t, a[1]+(b[1]-a[1])*t];
+}
+const fmtMi=m=>(m/1609.344).toFixed(m<16093?1:0);
+
+// ---------- speech ----------
+const synth=window.speechSynthesis||null;
+function speakClaims(claims, prefix, onSentence, onDone){
+  if(!synth||!S.voice){ onDone&&onDone(false); return; }
+  synth.cancel();
+  const parts=[prefix,...claims.map(c=>c.t)];
+  let i=0, done=false;
+  const next=()=>{
+    if(done) return;
+    if(i>=parts.length){ done=true; onDone&&onDone(true); return; }
+    const u=new SpeechSynthesisUtterance(parts[i]);
+    u.rate=1.02; const idx=i-1;
+    u.onstart=()=>onSentence&&onSentence(idx);
+    u.onend=()=>{ i++; next(); };
+    u.onerror=()=>{ i++; next(); };
+    synth.speak(u);
+  };
+  next();
+  return ()=>{done=true; synth.cancel();};
+}
+
+// ---------- narration control ----------
+function startStory(place, tier){
+  const sc=scriptFor(place,tier,S.reviewedOnly);
+  sched.markPlayed(place);
+  if(!sc){
+    addLog('s',place,'silent: no reviewed story');
+    renderNow({place,tier,script:null});
+    playing={place,tier,script:null,until:performance.now()+2500,real:true};
+    return;
+  }
+  const words=sc.text.split(/\s+/).length;
+  const est=(words/2.6+1.2)*1000; // ~155 wpm
+  playing={place,tier,script:sc,until:performance.now()+est,real:true,spoke:false};
+  addLog('p',place,TIER_NAME[tier]);
+  renderNow(playing);
+  if(S.voice&&synth){
+    playing.spoke=true;
+    const me=playing;
+    playing.cancel=speakClaims(sc.claims,offRoadPhrase(place)+'Draft story.',i=>highlight(i),()=>{ if(playing===me) me.until=performance.now()+600; });
+    playing.until=performance.now()+est*3+8000; // the speech end event finishes it
+  }
+}
+function sideOf(p){
+  const pos=posAt(p.along), [brg]=bearingAndDistance(pos.lat,pos.lon,p.lat,p.lon);
+  const rel=((brg-pos.heading+540)%360)-180; return rel>0?'right':'left';
+}
+function offRoadPhrase(p){ return p.off>T.LOOKAHEAD_M ? `Off the road, about ${(p.off/1609.344).toFixed(1)} miles to the ${sideOf(p)}. ` : ''; }
+function highlight(i){
+  document.querySelectorAll('.story .c').forEach((el,j)=>el.classList.toggle('speaking',j===i));
+}
+function stopStory(){ if(playing&&playing.cancel) playing.cancel(); playing=null; }
+
+// ---------- simulation ----------
+let last=performance.now();
+function tick(now){
+  const dtReal=Math.min(0.25,(now-last)/1000); last=now;
+  if(D && S.running){
+    const dt=dtReal*S.warp;
+    const target=S.walking?1.4:S.target;
+    const a=target>S.v?2.6:-4.5;
+    S.v = a>0? Math.min(target,S.v+a*dt) : Math.max(target,S.v+a*dt);
+    const prev=S.s;
+    S.s=Math.min(cum[cum.length-1],S.s+S.v*dt);
+    if(S.v<0.2 && !S.walking) S.stationary+=dt; else S.stationary=0;
+    if(S.s>=cum[cum.length-1]){ S.running=false; S.v=0; $('go').textContent='Drive again'; }
+    // places passed during continuous movement without being played -> missed
+    for(const p of sched.sweepMissed(S.s,D.places)) addLog('m',p,'missed');
+    const pos=posAt(S.s);
+    S.tier=chooseTier({speed_ms:S.v,stationary_s:S.stationary,walking:S.walking,passenger_mode:S.passenger});
+    S.t+=dt;
+    if(playing && now>playing.until){ playing=null; highlight(-1); sched.storyEnded(S.t); }
+    if(!playing){
+      const p=sched.nextPlace(S.s,S.t,D.places);
+      if(p) startStory(p,S.tier);
+    }
+  }
+  draw(); drawStrip(); gauges();
+  requestAnimationFrame(tick);
+}
+
+// ---------- rendering: panel ----------
+function gauges(){
+  $('spd').textContent=Math.round(S.v*2.23694);
+  $('stat').textContent=Math.round(S.stationary);
+  const t=$('tier'); t.textContent=TIER_NAME[S.tier]; t.className='tier '+(S.tier===DRIVE_BY?'':S.tier);
+  let why;
+  if(S.walking) why='walking → Archive';
+  else if(S.stationary>=T.PARKED_AFTER_S) why=`stopped ≥ ${T.PARKED_AFTER_S} s → parked → Archive`;
+  else if(S.passenger) why='passenger mode → Context';
+  else if(S.v<T.SLOW_MS) why=`speed ${S.v.toFixed(1)} m/s < ${T.SLOW_MS} → Context`+(S.v<0.2&&S.running?` · Archive in ${Math.max(0,Math.ceil(T.PARKED_AFTER_S-S.stationary))} s`:'');
+  else why=`speed ${S.v.toFixed(1)} m/s ≥ ${T.SLOW_MS} → Drive-By`;
+  $('why').textContent=why;
+}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function renderNow(pl, opened){
+  const el=$('now');
+  const p=pl.place, tier=pl.tier;
+  const pos=posAt(S.s);
+  const [brg,dist]=bearingAndDistance(pos.lat,pos.lon,p.lat,p.lon);
+  const rel=((brg-pos.heading+540)%360)-180;
+  const side=Math.abs(rel)<15?'straight ahead':rel>0?'on the right':'on the left';
+  let h=`<p class="label">${opened?'Place record':'Now playing'} · ${TIER_NAME[tier]}</p>`;
+  h+=`<h2>${esc(p.name)}</h2><div class="meta">${Math.round(dist)} m, ${side}${p.off>T.LOOKAHEAD_M?' · off the road':''}${p.gb?' · Green Book site':''}</div>`;
+  if(!pl.script){
+    h+=`<p class="story empty">Silent. This place has no story a person has approved, so the production rule plays nothing here. 0 of ${D.places.length} places are approved so far.</p>`;
+    el.innerHTML=h; return;
+  }
+  const st=pl.script.status;
+  h+=`<p style="margin:8px 0 0"><span class="draft">Draft · not reviewed</span> <span class="meta">${p.author==='written'?'written from cited sources':'catalog stub'} · ${st==='auto_checked'?'passed the automatic source check':'flagged by the source check'}</span></p>`;
+  const srcIds=[]; pl.script.claims.forEach(c=>c.s.forEach(s=>{if(!srcIds.includes(s)) srcIds.push(s);}));
+  h+='<p class="story">'+pl.script.claims.map((c,i)=>`<span class="c">${esc(c.t)}</span><sup>${c.s.map(s=>srcIds.indexOf(s)+1).join(',')}</sup>`).join(' ')+'</p>';
+  h+='<ol class="src">'+srcIds.map(id=>{const s=D.sources[id]; return `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.license)}</li>`;}).join('')+'</ol>';
+  if(tier===ARCHIVE||opened){
+    const f=p.fields, rows=[];
+    if(f.description) rows.push(['Catalog description',f.description]);
+    if(f.nrhp_ref) rows.push(['National Register ref.',f.nrhp_ref]);
+    if(f.address) rows.push(['Address',f.address+(f.city?', '+f.city:'')]);
+    if(f.dates_of_operation) rows.push(['Years of operation (NPS)',f.dates_of_operation]);
+    if(f.legacy_status) rows.push(['NPS legacy status code',f.legacy_status+' (meaning not yet confirmed)']);
+    rows.push(['Distance from corridor',p.corr+' m']);
+    rows.push(['Coordinates',p.lat.toFixed(5)+', '+p.lon.toFixed(5)]);
+    rows.push(['Per-claim check',pl.script.claims.map(c=>c.ok.length?'✓':'✗').join(' ')+' (word match against the cited source text)']);
+    if(p.note) rows.push(['Note for the reviewer',p.note]);
+    rows.push(['Reviewer','none yet']);
+    h+='<table class="rec">'+rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')+'</table>';
+  }
+  if(opened) h+=`<div class="row" style="margin-top:10px"><button id="playthis">Play ${TIER_NAME[tier]} story</button></div>`;
+  el.innerHTML=h;
+  if(opened) $('playthis').onclick=()=>{ stopStory(); sched.played.delete(p.id); startStory(p,tier); };
+}
+function addLog(kind,p,what){
+  log.unshift({kind,p,what,at:S.s});
+  if(log.length>200) log.pop();
+  renderLog();
+}
+function renderLog(){
+  const played=log.filter(l=>l.kind==='p').length, missed=sched.missed.filter(p=>!sched.played.has(p.id)).length;
+  const far=D.places.filter(p=>p.off>T.LOOKAHEAD_M).length, written=D.places.filter(p=>p.author==='written').length;
+  $('stats').innerHTML=`<b>${played}</b> played · <b>${missed}</b> skipped (tap Play to hear one) · ${written} places have written stories · ${far} of ${D.places.length} sit over 1.2 km from this route line and are announced as off the road.`;
+  $('log').innerHTML=log.slice(0,60).map((l,i)=>`<div><span class="k">mi ${fmtMi(l.at)}</span><span class="${l.kind}">${esc(l.p.name)}</span> <span class="k">${esc(l.what)}</span>${l.kind==='m'&&!sched.played.has(l.p.id)?`<button data-i="${i}">Play</button>`:''}</div>`).join('');
+  $('log').querySelectorAll('button').forEach(b=>b.onclick=()=>{const p=log[+b.dataset.i].p; stopStory(); startStory(p,S.tier===DRIVE_BY?CONTEXT:S.tier); renderLog();});
+}
+
+// ---------- rendering: map ----------
+const cv=$('map'), ctx=cv.getContext('2d');
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+let C={};
+function readColors(){ ['--road','--roadedge','--land','--landgrid','--amber','--t-drive','--t-ctx','--t-arch','--gb','--missed','--far','--ink','--muted','--panel'].forEach(k=>C[k]=css(k)); }
+function fit(c){
+  const r=c.getBoundingClientRect(), dpr=window.devicePixelRatio||1;
+  if(c.width!==Math.round(r.width*dpr)||c.height!==Math.round(r.height*dpr)){ c.width=Math.round(r.width*dpr); c.height=Math.round(r.height*dpr); }
+  return [r.width,r.height,dpr];
+}
+function draw(){
+  if(!D) return;
+  const [w,h,dpr]=fit(cv); ctx.setTransform(dpr,0,0,dpr,0,0);
+  const pos=posAt(S.s), kx=K*Math.cos(pos.lat*Math.PI/180), z=S.zoom;
+  const cx=w/2, cy=h*0.62;
+  // rotate so heading is up
+  const th=-pos.heading*Math.PI/180, ct=Math.cos(th), st=Math.sin(th);
+  const P=(lon,lat)=>{const x=(lon-pos.lon)*kx/z, y=-(lat-pos.lat)*K/z; return [cx+x*ct-y*st, cy+x*st+y*ct];};
+  ctx.fillStyle=C['--land']; ctx.fillRect(0,0,w,h);
+  // route
+  const span=Math.hypot(w,h)*z*0.75;
+  let i0=0; while(i0<cum.length-1 && cum[i0]<S.s-span) i0++;
+  let i1=i0; while(i1<cum.length-1 && cum[i1]<S.s+span) i1++;
+  const pts=[]; for(let i=Math.max(0,i0-1);i<=Math.min(cum.length-1,i1+1);i++) pts.push(P(route[i][0],route[i][1]));
+  const stroke=(col,wd,dash)=>{ctx.beginPath(); pts.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1])); ctx.strokeStyle=col; ctx.lineWidth=wd; ctx.lineJoin='round'; ctx.lineCap='round'; ctx.setLineDash(dash||[]); ctx.stroke(); ctx.setLineDash([]);};
+  stroke(C['--roadedge'],Math.max(5,18/z)); stroke(C['--road'],Math.max(3,13/z)); stroke(C['--amber'],1.2,[8,8]);
+  // lookahead: the stretch of road the scheduler is looking at
+  { const la=[]; for(let s2=Math.max(0,S.s-T.BEHIND_M); s2<=Math.min(cum[cum.length-1],S.s+T.LOOKAHEAD_M); s2+=40){ const r=rawPos(s2); la.push(P(r[0],r[1])); }
+    ctx.beginPath(); la.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1])); ctx.strokeStyle=C['--amber']+'66'; ctx.lineWidth=Math.max(8,22/z); ctx.lineCap='round'; ctx.stroke(); }
+  // towns
+  ctx.font='600 13px "Barlow Condensed", "Arial Narrow", sans-serif'; ctx.textAlign='center';
+  for(const t of D.towns){ if(Math.abs(t.along-S.s)>span*1.5) continue; const [x,y]=P(t.lon,t.lat); ctx.fillStyle=C['--muted']; ctx.fillText(t.name.toUpperCase(),x,y-14); }
+  // places
+  hits=[];
+  for(const p of D.places){
+    if(Math.abs(p.along-S.s)>span*1.6) continue;
+    const [x,y]=P(p.lon,p.lat); if(x<-20||y<-20||x>w+20||y>h+20) continue;
+    const played=sched.played.has(p.id), missed=!played&&sched.missed.includes(p), far=p.off>T.LOOKAHEAD_M;
+    const r=(playing&&playing.place===p)?8:5.5;
+    let fill=far?C['--far']:p.gb?C['--gb']:C['--road'];
+    if(played) fill=C['--t-arch'];
+    ctx.beginPath();
+    if(p.gb){ ctx.moveTo(x,y-r*1.2); ctx.lineTo(x+r*1.2,y); ctx.lineTo(x,y+r*1.2); ctx.lineTo(x-r*1.2,y); ctx.closePath(); }
+    else ctx.arc(x,y,r,0,Math.PI*2);
+    if(missed){ ctx.fillStyle=C['--panel']; ctx.fill(); ctx.strokeStyle=C['--missed']; ctx.lineWidth=2.5; ctx.stroke(); }
+    else { ctx.fillStyle=fill; ctx.fill(); ctx.strokeStyle=C['--panel']; ctx.lineWidth=1.5; ctx.stroke(); }
+    if(playing&&playing.place===p){ ctx.beginPath(); ctx.arc(x,y,14,0,Math.PI*2); ctx.strokeStyle=C['--amber']; ctx.lineWidth=2.5; ctx.stroke(); }
+    hits.push([x,y,p]);
+    if(z<2.6 || (playing&&playing.place===p)){ ctx.font='500 12px Barlow, system-ui, sans-serif'; ctx.textAlign='left'; ctx.fillStyle=C['--ink']; ctx.fillText(p.name.length>34?p.name.slice(0,32)+'…':p.name,x+10,y+4); }
+  }
+  if(playing){ const [x,y]=P(playing.place.lon,playing.place.lat); ctx.beginPath(); ctx.moveTo(cx,cy); ctx.lineTo(x,y); ctx.strokeStyle=C['--amber']; ctx.lineWidth=1.5; ctx.setLineDash([2,4]); ctx.stroke(); ctx.setLineDash([]); }
+  // car
+  ctx.beginPath(); ctx.moveTo(cx,cy-13); ctx.lineTo(cx+9,cy+10); ctx.lineTo(cx,cy+5); ctx.lineTo(cx-9,cy+10); ctx.closePath();
+  ctx.fillStyle=C['--amber']; ctx.fill(); ctx.strokeStyle=C['--ink']; ctx.lineWidth=1.5; ctx.stroke();
+  // scale bar
+  const sb=500/z; ctx.fillStyle=C['--ink']; ctx.fillRect(12,50,sb,2); ctx.fillRect(12,45,1.5,7); ctx.fillRect(12+sb-1.5,45,1.5,7); ctx.font='11px "IBM Plex Mono", monospace'; ctx.textAlign='left'; ctx.fillText('500 m',16,66);
+  $('mapnote').textContent=`mile ${fmtMi(S.s)} of ${fmtMi(cum[cum.length-1])} · heading ${Math.round(pos.heading)}°`;
+}
+let hits=[];
+cv.addEventListener('click',e=>{
+  const r=cv.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top;
+  let best=null; for(const [hx,hy,p] of hits){const d=Math.hypot(hx-x,hy-y); if(d<16&&(!best||d<best[0])) best=[d,p];}
+  if(best){ viewPlace=best[1]; renderNow({place:best[1],tier:ARCHIVE,script:scriptFor(best[1],ARCHIVE,S.reviewedOnly)},true); }
+});
+$('zin').onclick=()=>S.zoom=Math.max(0.6,S.zoom/1.5);
+$('zout').onclick=()=>S.zoom=Math.min(40,S.zoom*1.5);
+cv.addEventListener('wheel',e=>{e.preventDefault(); S.zoom=Math.max(0.6,Math.min(40,S.zoom*(e.deltaY>0?1.15:1/1.15)));},{passive:false});
+
+// ---------- rendering: trip strip ----------
+const sc=$('strip'), sx=sc.getContext('2d');
+function drawStrip(){
+  if(!D) return;
+  const [w,h,dpr]=fit(sc); sx.setTransform(dpr,0,0,dpr,0,0); sx.clearRect(0,0,w,h);
+  const L=cum[cum.length-1], pad=10, X=s=>pad+(w-2*pad)*s/L;
+  sx.fillStyle=C['--road']; sx.fillRect(pad,22,w-2*pad,4);
+  for(const p of D.places){
+    const played=sched.played.has(p.id), missed=!played&&sched.missed.includes(p);
+    sx.fillStyle=played?C['--t-arch']:missed?C['--missed']:p.gb?C['--gb']:C['--muted'];
+    sx.fillRect(X(p.along)-0.75,played||missed?14:17,1.5,played||missed?8:5);
+  }
+  sx.font='600 11px "Barlow Condensed", "Arial Narrow", sans-serif'; sx.textAlign='center'; sx.fillStyle=C['--muted'];
+  let lastX=-99;
+  for(const t of D.towns){ const x=X(t.along); if(x-lastX<54) continue; sx.fillText(t.name.toUpperCase(),x,41); sx.fillRect(x-0.5,26,1,4); lastX=x; }
+  const cx=X(S.s); sx.fillStyle=C['--amber']; sx.beginPath(); sx.moveTo(cx,30); sx.lineTo(cx-6,8); sx.lineTo(cx+6,8); sx.closePath(); sx.fill();
+}
+sc.addEventListener('click',e=>{ const r=sc.getBoundingClientRect(); jumpTo((e.clientX-r.left-10)/(r.width-20)*cum[cum.length-1]); });
+function jumpTo(s){ stopStory(); S.s=Math.max(0,Math.min(cum[cum.length-1]-10,s)); S.stationary=0; sched.lastEnd=-Infinity; sched.from=S.s-T.BEHIND_M;
+  for(const p of D.places) if(p.along>=S.s-T.BEHIND_M){ sched.played.delete(p.id); const i=sched.missed.indexOf(p); if(i>=0) sched.missed.splice(i,1); } }
+
+// ---------- controls ----------
+function setBtn(){ document.querySelectorAll('[data-v]').forEach(b=>b.classList.toggle('on',!S.walking&&+b.dataset.v===S.target)); $('walk').classList.toggle('on',S.walking); }
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{ S.target=+b.dataset.v; S.walking=false; setBtn(); });
+$('walk').onclick=()=>{ S.walking=!S.walking; setBtn(); };
+$('go').onclick=()=>{
+  if(!D) return;
+  if(S.s>=cum[cum.length-1]-1){ S.s=0; sched.played.clear(); sched.missed.length=0; sched.lastEnd=-Infinity; sched.from=-Infinity; log.length=0; renderLog(); }
+  S.running=!S.running;
+  $('go').textContent=S.running?'Pause':'Resume';
+  if(!S.running){ stopStory(); }
+  else if(synth&&S.voice){ synth.cancel(); }
+};
+$('warp').onchange=e=>S.warp=+e.target.value;
+$('voice').onchange=e=>{ S.voice=e.target.checked; if(!S.voice&&synth) synth.cancel(); };
+$('pass').onchange=e=>S.passenger=e.target.checked;
+$('gate').onchange=e=>S.reviewedOnly=e.target.checked;
+$('jump').onchange=e=>{ if(e.target.value!=='') jumpTo(+e.target.value-1500); e.target.value=''; };
+if(!synth){ $('voice').checked=false; $('voice').disabled=true; S.voice=false; }
+const mq=matchMedia('(prefers-color-scheme: dark)'); mq.addEventListener&&mq.addEventListener('change',readColors);
+new MutationObserver(readColors).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+
+// ---------- load ----------
+readColors();
+fetch('data.json').then(r=>r.json()).then(d=>{
+  D=d; T=d.thresholds||T; route=d.route; cum=[0];
+  for(let i=1;i<route.length;i++){ const a=route[i-1],b=route[i]; cum.push(cum[i-1]+bearingAndDistance(a[1],a[0],b[1],b[0])[1]); }
+  D.places.forEach(p=>placesById.set(p.id,p));
+  const j=$('jump'); D.towns.forEach(t=>{const o=document.createElement('option'); o.value=t.along; o.textContent=t.name; j.appendChild(o);});
+  // start just before Miami so the first stories come quickly
+  S.s=Math.max(0,D.towns[0].along-3000);
+  renderLog();
+}).catch(err=>{ $('mapnote').textContent='Could not load the route data: '+err.message; });
+requestAnimationFrame(tick);
+})();
+</script>
