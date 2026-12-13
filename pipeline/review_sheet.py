@@ -90,16 +90,40 @@ def build_sheet(checked, path):
     for c in ws["I"][1:]:
         c.fill = PatternFill("solid", fgColor="FFF3D6")
     ws.freeze_panes = "C2"
+
+    src = wb.create_sheet("Sources")
+    src.append(["Source id", "Publisher", "Title", "Link (click to open)", "License"])
+    for c in src[1]:
+        c.font = Font(bold=True)
+    for x in checked["sources"]:
+        src.append([x["id"], x["publisher"], x["title"], x["url"], x["license"]])
+        cell = src.cell(row=src.max_row, column=4)
+        cell.hyperlink = x["url"]
+        cell.font = Font(color="1155CC", underline="single")
+    for col, w in zip("ABCDE", (18, 40, 40, 70, 30)):
+        src.column_dimensions[col].width = w
     wb.save(path)
+
+
+def _rows(path):
+    """Rows of the Stories tab from an .xlsx (also a Google Sheets 'Download as .xlsx') or a .csv export of that tab."""
+    if str(path).lower().endswith(".csv"):
+        import csv
+        with open(path, newline="", encoding="utf-8-sig") as f:
+            return list(csv.reader(f))
+    ws = load_workbook(path)["Stories"]
+    return [[c for c in r] for r in ws.iter_rows(values_only=True)]
 
 
 def import_sheet(path):
     """Returns {place_id: {"decision": approved|rejected|needs_fix, "reviewer": str, "note": str}}."""
-    ws = load_workbook(path)["Stories"]
-    head = [c.value for c in ws[1]]
+    rows = _rows(path)
+    head = [h for h in rows[0]]
     col = {name: head.index(name) for name in ("Decision", "Your name", "What to fix / why", "place_id (do not edit)")}
     out = {}
-    for row in ws.iter_rows(min_row=2, values_only=True):
+    for row in rows[1:]:
+        if len(row) <= col["place_id (do not edit)"]:
+            continue
         d = (row[col["Decision"]] or "").strip().lower()
         who = (row[col["Your name"]] or "").strip()
         if d in DECISIONS and who:

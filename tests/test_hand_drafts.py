@@ -38,3 +38,13 @@ def test_review_sheet_round_trip(tmp_path):
     ids = [r["place_id"] for r in checked["results"]]
     assert got == {ids[0]: {"decision": "approved", "reviewer": "Keith", "note": ""},
                    ids[1]: {"decision": "needs_fix", "reviewer": "Keith", "note": "wrong year"}}
+
+def test_review_sheet_reads_csv_export(tmp_path):
+    from pipeline.review_sheet import import_sheet, COLS
+    f = tmp_path / "Stories.csv"
+    import csv
+    with open(f, "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(COLS + ["place_id (do not edit)"])
+        w.writerow(["1", "X"] + [""] * 6 + ["Reject", "Keith", "weak sources", "wd:Q1"])
+    assert import_sheet(f) == {"wd:Q1": {"decision": "rejected", "reviewer": "Keith", "note": "weak sources"}}
