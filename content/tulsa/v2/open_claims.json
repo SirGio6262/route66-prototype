@@ -1,5 +1,5 @@
 {
- "_note": "Claims from the 2026-12-13 drafts that no primary source supports yet. action: what to do next.",
+ "_note": "Claims from the 2026-12-13 drafts that no primary source supports yet. action: what to do next. result: what was done on 2026-12-18 after Keith's OK.",
  "claims": [
   {
    "place": "Casa Loma Hotel",
@@ -12,7 +12,8 @@
     "wp-casaloma"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten from nomination"
   },
   {
    "place": "Casa Loma Hotel",
@@ -25,7 +26,8 @@
     "wp-casaloma"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten; nomination says Route 66 moved to 11th St in 1933, not 1932, and does not say 'first full-service hotel'"
   },
   {
    "place": "Casa Loma Hotel",
@@ -38,7 +40,8 @@
     "wp-casaloma"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "replaced; nomination gives architect/builder as unknown, so Max Campbell as builder is unconfirmed"
   },
   {
    "place": "Casa Loma Hotel",
@@ -51,7 +54,8 @@
     "wp-casaloma"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
   },
   {
    "place": "Casa Loma Hotel",
@@ -64,7 +68,8 @@
     "wp-casaloma"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
   },
   {
    "place": "Casa Loma Hotel",
@@ -77,7 +82,8 @@
     "wp-casaloma"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "cut"
   },
   {
    "place": "Circle Cinema Theatre",
@@ -90,7 +96,8 @@
     "wp-circle"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "replaced (nomination: only pre-Vietnam-era movie house left)"
   },
   {
    "place": "Circle Cinema Theatre",
@@ -103,7 +110,8 @@
     "wp-circle"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "cut (no source found)"
   },
   {
    "place": "Circle Cinema Theatre",
@@ -116,7 +124,8 @@
     "wp-circle"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "cut (no source checked)"
   },
   {
    "place": "Circle Cinema Theatre",
@@ -129,7 +138,8 @@
     "wp-circle"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Circle Cinema Theatre",
@@ -142,7 +152,8 @@
     "wp-circle"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Circle Cinema Theatre",
@@ -155,7 +166,8 @@
     "wp-circle"
    ],
    "why": "after 2002 form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Circle Cinema Theatre",
@@ -168,7 +180,8 @@
     "wp-circle"
    ],
    "why": "after form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Circle Cinema Theatre",
@@ -181,7 +194,8 @@
     "wp-circle"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Tulsa Fire Alarm Building",
@@ -194,7 +208,8 @@
     "wp-firealarm"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Tulsa Fire Alarm Building",
@@ -207,7 +222,8 @@
     "wp-firealarm"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Blue Dome Historic District",
@@ -220,7 +236,8 @@
     "wp-bluedome"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten; Gulf and 318 E. 2nd not confirmed in pages read"
   },
   {
    "place": "Blue Dome Historic District",
@@ -233,7 +250,8 @@
     "wp-bluedome"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
   },
   {
    "place": "Blue Dome Historic District",
@@ -246,7 +264,8 @@
     "wp-bluedome"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "CORRECTED: nomination dated 12/13/2011, not 2016"
   },
   {
    "place": "Blue Dome Historic District",
@@ -259,7 +278,8 @@
     "wp-bluedome"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
   },
   {
    "place": "Blue Dome Historic District",
@@ -272,7 +292,8 @@
     "wp-bluedome"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
   },
   {
    "place": "Blue Dome Historic District",
@@ -285,7 +306,8 @@
     "wp-bluedome"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
   },
   {
    "place": "Blue Dome Historic District",
@@ -298,7 +320,8 @@
     "wp-bluedome"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
   },
   {
    "place": "Blue Dome Historic District",
@@ -311,7 +334,8 @@
     "wp-bluedome"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
   },
   {
    "place": "Greenwood District",
@@ -324,7 +348,8 @@
     "ohs-greenwood"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Greenwood District",
@@ -337,7 +362,8 @@
     "ohs-massacre"
    ],
    "why": "DOJ's 10,000 figure is white attackers",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Greenwood District",
@@ -350,7 +376,8 @@
     "ohs-massacre"
    ],
    "why": "DOJ gives 2001 report, not 1997 founding",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Greenwood District",
@@ -363,7 +390,8 @@
     "ohs-greenwood"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Greenwood District",
@@ -376,7 +404,8 @@
     "ohs-greenwood"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Mount Zion Baptist Church",
@@ -389,7 +418,8 @@
     "wp-mtzion"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "cut"
   },
   {
    "place": "Cain's Ballroom",
@@ -402,7 +432,8 @@
     "wp-cains"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "sourced (Oklahoma 100)"
   },
   {
    "place": "Cain's Ballroom",
@@ -415,7 +446,8 @@
     "wp-cains"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Cain's Ballroom",
@@ -428,7 +460,8 @@
     "wp-cains"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Tulsa Theater",
@@ -441,7 +474,8 @@
     "wp-tulsatheater"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "cut (Carmen/Mary Garden not confirmed)"
   },
   {
    "place": "Tulsa Theater",
@@ -454,7 +488,8 @@
     "wp-tulsatheater"
    ],
    "why": "after form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Tulsa Theater",
@@ -467,7 +502,8 @@
     "wp-tulsatheater"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Boston Avenue Methodist Church",
@@ -480,7 +516,8 @@
     "wp-boston"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "replaced (nomination: Robinson credited at least with the iconography)"
   },
   {
    "place": "Philtower Building",
@@ -493,7 +530,8 @@
     "wp-philtower"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "sourced (Oklahoma Magazine); floor number dropped"
   },
   {
    "place": "Philtower Building",
@@ -506,7 +544,8 @@
     "wp-philtower"
    ],
    "why": "lobby fan vaults in travertine described; rosettes from Italy not",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Philtower Building",
@@ -519,7 +558,8 @@
     "wp-philtower"
    ],
    "why": "after form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Philtower Building",
@@ -532,7 +572,8 @@
     "wp-philtower"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Philcade Building",
@@ -545,7 +586,8 @@
     "wp-philcade"
    ],
    "why": "Stanolind not found in text layer",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Mid-Continent Tower",
@@ -558,7 +600,8 @@
     "wp-midcon"
    ],
    "why": "after form",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "sourced (Dewberry)"
   },
   {
    "place": "Mid-Continent Tower",
@@ -571,7 +614,8 @@
     "wp-midcon"
    ],
    "why": "after form",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "merged into the Dewberry line"
   },
   {
    "place": "Mid-Continent Tower",
@@ -584,7 +628,8 @@
     "wp-midcon"
    ],
    "why": "after form",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "cut (opinion)"
   },
   {
    "place": "Mid-Continent Tower",
@@ -597,7 +642,8 @@
     "wp-midcon"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Mid-Continent Tower",
@@ -610,7 +656,8 @@
     "wp-midcon"
    ],
    "why": "after form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Atlas Life Building",
@@ -623,7 +670,8 @@
     "wp-atlas"
    ],
    "why": "after form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Pythian Building",
@@ -636,7 +684,8 @@
     "wp-pythian"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten; nomination does not name two oilmen or a hotel"
   },
   {
    "place": "Pythian Building",
@@ -649,7 +698,8 @@
     "wp-pythian"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "replaced; sale to Knights of Pythias not in nomination"
   },
   {
    "place": "Pythian Building",
@@ -662,7 +712,8 @@
     "wp-pythian"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
   },
   {
    "place": "Pythian Building",
@@ -675,7 +726,8 @@
     "wp-pythian"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "cut (diamonds not in nomination)"
   },
   {
    "place": "Pythian Building",
@@ -688,7 +740,8 @@
     "wp-pythian"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "cut (colors not in nomination)"
   },
   {
    "place": "Pythian Building",
@@ -701,7 +754,8 @@
     "wp-pythian"
    ],
    "why": "etched 'skylight' glass mentioned; rest needs manual read",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Pythian Building",
@@ -714,7 +768,8 @@
     "wp-pythian"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "cut (opinion)"
   },
   {
    "place": "Mayo Hotel",
@@ -727,7 +782,8 @@
     "wp-mayo"
    ],
    "why": "after form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Mayo Hotel",
@@ -740,7 +796,8 @@
     "wp-mayo"
    ],
    "why": "after form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Mayo Hotel",
@@ -753,7 +810,8 @@
     "wp-mayo"
    ],
    "why": "after form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Holy Family Cathedral",
@@ -766,7 +824,8 @@
     "wp-holyfamily"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
   },
   {
    "place": "Holy Family Cathedral",
@@ -779,7 +838,8 @@
     "wp-holyfamily"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten (form spells it Curtain)"
   },
   {
    "place": "Holy Family Cathedral",
@@ -792,7 +852,8 @@
     "wp-holyfamily"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "replaced; Franz Meyer windows not in nomination"
   },
   {
    "place": "Holy Family Cathedral",
@@ -805,7 +866,8 @@
     "wp-holyfamily"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "cut (not in nomination)"
   },
   {
    "place": "Holy Family Cathedral",
@@ -818,7 +880,8 @@
     "wp-holyfamily"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
   },
   {
    "place": "Holy Family Cathedral",
@@ -831,7 +894,8 @@
     "wp-holyfamily"
    ],
    "why": "not in the replacement source",
-   "action": "OCR the nomination scan, then re-check"
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
   },
   {
    "place": "Creek Council Oak Tree",
@@ -844,7 +908,8 @@
     "wp-counciloak"
    ],
    "why": "1975 form calls it a 'voluntary migration' from Alabama; claim (forced removal) needs a different source, e.g. NPS Trail of Tears",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "sourced (NPS Ocmulgee page)"
   },
   {
    "place": "Creek Council Oak Tree",
@@ -857,7 +922,8 @@
     "wp-counciloak"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Creek Council Oak Tree",
@@ -870,7 +936,8 @@
     "wp-counciloak"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Creek Council Oak Tree",
@@ -883,7 +950,8 @@
     "wp-counciloak"
    ],
    "why": "after form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Creek Council Oak Tree",
@@ -896,7 +964,8 @@
     "wp-counciloak"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "11th Street Bridge",
@@ -909,7 +978,8 @@
     "wp-11th"
    ],
    "why": "after 1996 form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "11th Street Bridge",
@@ -922,7 +992,8 @@
     "wp-11th"
    ],
    "why": "after form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Riverside Studio",
@@ -935,7 +1006,8 @@
     "wp-riverside"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "sourced (News On 6)"
   },
   {
    "place": "Riverside Studio",
@@ -948,7 +1020,8 @@
     "wp-riverside"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Riverside Studio",
@@ -961,7 +1034,8 @@
     "wp-riverside"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Webster High School",
@@ -974,7 +1048,8 @@
     "wp-webster"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "sourced (Living New Deal)"
   },
   {
    "place": "Webster High School",
@@ -987,7 +1062,8 @@
     "wp-webster"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "sourced (Living New Deal)"
   },
   {
    "place": "Webster High School",
@@ -1000,7 +1076,8 @@
     "wp-webster"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "sourced (Living New Deal)"
   },
   {
    "place": "Webster High School",
@@ -1013,7 +1090,8 @@
     "wp-webster"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "cut"
   },
   {
    "place": "Webster High School",
@@ -1026,7 +1104,8 @@
     "wp-webster"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Webster High School",
@@ -1039,7 +1118,8 @@
     "wp-webster"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Will Rogers High School",
@@ -1052,7 +1132,8 @@
     "wp-willrogers"
    ],
    "why": "not in the replacement source",
-   "action": "find another source or cut"
+   "action": "find another source or cut",
+   "result": "sourced (Smithsonian); 'junior year' dropped"
   },
   {
    "place": "Will Rogers High School",
@@ -1065,7 +1146,8 @@
     "wp-willrogers"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Will Rogers High School",
@@ -1078,7 +1160,8 @@
     "wp-willrogers"
    ],
    "why": "not in the replacement source",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Bridge No. 18 at Rock Creek",
@@ -1091,7 +1174,8 @@
     "wp-rockcreek"
    ],
    "why": "after form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   },
   {
    "place": "Bridge No. 18 at Rock Creek",
@@ -1104,7 +1188,8 @@
     "wp-rockcreek"
    ],
    "why": "after form",
-   "action": "cut (archive detail with no primary source yet)"
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
   }
  ]
 }

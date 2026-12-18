@@ -27,6 +27,15 @@
    "excerpt": "The Green Book, also known as the Negro Motorist Green Book and the Negro Travelers' Green Book, was an annual travel guide published from 1936 to 1964 by Victor H. Green. It was intended to provide Black travelers with lodging, dining, and other information necessary to stay safe and comfortable during the era of segregation prior to the Civil Rights Act of 1964. The Green Book boosted Black-owned business in communities along the road and provided opportunities for business owners and travelers alike. After the Civil Rights Act, the Green Book was no longer printed as Black travelers were legally supported to patronize all businesses. One impact was that many of these locations closed as patronage diversified. In 2014, research of Green Books was conducted to compile a list of Green Book sites in Route 66 communities, including information about whether they were still standing (approximately 30% remain standing in 2014)."
   },
   {
+   "id": "nps-ocmu-creek",
+   "publisher": "National Park Service, Ocmulgee Mounds",
+   "title": "The Muscogee Nation",
+   "url": "https://www.nps.gov/ocmu/learn/historyculture/the-muscogee-nation.htm",
+   "license": "Public domain (U.S. government work)",
+   "kind": "government",
+   "excerpt": "forced removal to Indian Territory"
+  },
+  {
    "id": "nps-rockcreek",
    "publisher": "National Park Service",
    "title": "Oklahoma: Bridge #18 at Rock Creek",
@@ -108,6 +117,24 @@
    "kind": "nomination"
   },
   {
+   "id": "nrhp-10000805",
+   "publisher": "National Park Service, NPGallery",
+   "title": "National Register nomination form 10000805 (Casa Loma Hotel)",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/10000805_text",
+   "license": "Facts only. Wording by a non-federal preparer; do not quote.",
+   "prepared_by": "Non-federal preparer, 2010; scanned, read from page images",
+   "kind": "nomination"
+  },
+  {
+   "id": "nrhp-11000895",
+   "publisher": "National Park Service, NPGallery",
+   "title": "National Register nomination form 11000895 (Blue Dome Historic District)",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/11000895_text",
+   "license": "Facts only. Wording by a non-federal preparer; do not quote.",
+   "prepared_by": "Non-federal preparer, 2011; scanned, read from page images",
+   "kind": "nomination"
+  },
+  {
    "id": "nrhp-76001576",
    "publisher": "National Park Service, NPGallery",
    "title": "National Register nomination form 76001576",
@@ -162,12 +189,21 @@
    "kind": "nomination"
   },
   {
+   "id": "nrhp-82003703",
+   "publisher": "National Park Service, NPGallery",
+   "title": "National Register nomination form 82003703 (Pythian Building)",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82003703_text",
+   "license": "Facts only. Wording by a non-federal preparer; do not quote.",
+   "prepared_by": "Non-federal preparer, 1982; scanned, read from page images",
+   "kind": "nomination"
+  },
+  {
    "id": "nrhp-82003704",
    "publisher": "National Park Service, NPGallery",
    "title": "National Register nomination form 82003704",
    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82003704_text",
    "license": "Facts only. Wording by a non-federal preparer; do not quote.",
-   "prepared_by": "Michael Stewart and staff, Tulsa Historic Preservation (city), 1980; text layer partly unreadable",
+   "prepared_by": "Michael Stewart and staff, Tulsa Historic Preservation (city), 1980",
    "kind": "nomination"
   },
   {
@@ -340,6 +376,54 @@
    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/96001486",
    "license": "Federal record data (public domain)",
    "kind": "record"
+  },
+  {
+   "id": "web-dewberry-midcon",
+   "publisher": "Dewberry",
+   "title": "Mid-Continent Tower Wins 25-Year Award (2012)",
+   "url": "https://www.dewberry.com/insights-news/article/2012/01/17/Mid-Continent-Tower-Wins-25-Year-Award",
+   "license": "Copyrighted. Facts only, in our own words; do not quote.",
+   "kind": "web"
+  },
+  {
+   "id": "web-livingnewdeal-webster",
+   "publisher": "Living New Deal",
+   "title": "Daniel Webster High School - Tulsa OK",
+   "url": "https://livingnewdeal.org/projects/daniel-webster-high-school-tulsa-ok/",
+   "license": "Copyrighted. Facts only, in our own words; do not quote.",
+   "kind": "web"
+  },
+  {
+   "id": "web-newson6-drunkard",
+   "publisher": "News On 6",
+   "title": "Tulsa community theater making history with longest-running play in the US (May 2024)",
+   "url": "https://newson6.com/story/664c987b163f2164eb485523/tulsa-community-theater-making-history-with-longest-running-play-in-the-us",
+   "license": "Copyrighted. Facts only, in our own words; do not quote.",
+   "kind": "web"
+  },
+  {
+   "id": "web-ok100-cains",
+   "publisher": "The Oklahoma 100",
+   "title": "Cain's Ballroom: a unique success story (2016)",
+   "url": "https://theoklahoma100.com/history/2016/03/15/cains-ballroom-a-unique-success-story/10936",
+   "license": "Copyrighted. Facts only, in our own words; do not quote.",
+   "kind": "web"
+  },
+  {
+   "id": "web-okmag-philtower",
+   "publisher": "Oklahoma Magazine",
+   "title": "Philtower article",
+   "url": "https://okmag.com/?p=9158",
+   "license": "Copyrighted. Facts only, in our own words; do not quote.",
+   "kind": "web"
+  },
+  {
+   "id": "web-smithsonian-outsiders",
+   "publisher": "Smithsonian Magazine",
+   "title": "The Enduring Resonance of The Outsiders",
+   "url": "https://www.smithsonianmag.com/arts-culture/the-enduring-resonance-of-the-outsiders-180981527/",
+   "license": "Copyrighted. Facts only, in our own words; do not quote.",
+   "kind": "web"
   }
  ]
 }

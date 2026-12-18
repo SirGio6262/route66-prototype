@@ -68,10 +68,66 @@
    "name": "Casa Loma Hotel",
    "claims": [
     [
+     "D",
+     "Built in 1927, the Casa Loma stands at 2626-2648 East Eleventh Street.",
+     [
+      "nrhp-10000805"
+     ],
+     ""
+    ],
+    [
+     "D",
+     "Drivers used Eleventh Street before Route 66 officially moved onto it in 1933.",
+     [
+      "nrhp-10000805"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "Its nomination names no other Tulsa hotel along the highway built in this Spanish Mission style.",
+     [
+      "nrhp-10000805"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "Shops filled the ground floor, and the guest rooms upstairs had their own baths.",
+     [
+      "nrhp-10000805"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "It is also called the Max W. Campbell Building.",
+     [
+      "nrhp-10000805"
+     ],
+     ""
+    ],
+    [
      "A",
      "It joined the National Register in 2010.",
      [
       "nris-10000805"
+     ],
+     ""
+    ],
+    [
+     "A",
+     "For years it was the only hotel near the edge of Tulsa.",
+     [
+      "nrhp-10000805"
+     ],
+     ""
+    ],
+    [
+     "A",
+     "When Route 66 moved to I-44 in 1959, the hotel closed within a year.",
+     [
+      "nrhp-10000805"
      ],
      ""
     ]
@@ -96,6 +152,14 @@
       "nrhp-03000098"
      ],
      "check with Keith"
+    ],
+    [
+     "C",
+     "When it was listed in 2003, it was the only movie house in Tulsa still standing from before the Vietnam War.",
+     [
+      "nrhp-03000098"
+     ],
+     ""
     ],
     [
      "A",
@@ -290,7 +354,72 @@
   {
    "place_id": "wd:Q117455403",
    "name": "Blue Dome Historic District",
-   "claims": []
+   "claims": [
+    [
+     "D",
+     "The district takes its name from the Blue Dome, a gas station from the first years of Route 66.",
+     [
+      "nrhp-11000895"
+     ],
+     ""
+    ],
+    [
+     "D",
+     "From 1926 to 1933 Route 66 ran through here on East Second Street.",
+     [
+      "nrhp-11000895"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "It joined the National Register in December 2011.",
+     [
+      "nrhp-11000895"
+     ],
+     "check with Keith"
+    ],
+    [
+     "C",
+     "The district covers seventeen blocks just east of downtown.",
+     [
+      "nrhp-11000895"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "Around 1918 the Santa Fe built a freight depot and rail yard here that filled two city blocks.",
+     [
+      "nrhp-11000895"
+     ],
+     ""
+    ],
+    [
+     "A",
+     "Once Route 66 came through, gas stations and repair shops opened among the warehouses.",
+     [
+      "nrhp-11000895"
+     ],
+     ""
+    ],
+    [
+     "A",
+     "Wholesale trade here did well through World War II, then faded as freight moved from rail to trucks.",
+     [
+      "nrhp-11000895"
+     ],
+     ""
+    ],
+    [
+     "A",
+     "The listing counts 73 resources; 48 of them add to its historic character.",
+     [
+      "nrhp-11000895"
+     ],
+     ""
+    ]
+   ]
   },
   {
    "place_id": "wd:Q3116157",
@@ -424,7 +553,7 @@
     ],
     [
      "A",
-     "Under Rev. J. H. Dotson, who arrived in 1937, the members set out to clear the debt.",
+     "In 1937 members put a roof over the walls that survived and worshipped inside on boards laid across sawhorses.",
      [
       "nrhp-08000847"
      ],
@@ -432,7 +561,7 @@
     ],
     [
      "A",
-     "They paid off the last of it on November 23, 1942.",
+     "Rev. J. H. Dotson led a drive that paid off the old $50,000 debt.",
      [
       "nrhp-08000847"
      ],
@@ -440,7 +569,7 @@
     ],
     [
      "A",
-     "A new church went up on the same spot in 1952.",
+     "Between 1948 and 1952 they built a new church on top of the old first floor.",
      [
       "nrhp-08000847"
      ],
@@ -578,7 +707,7 @@
    "claims": [
     [
      "D",
-     "Tate Brady put this building up in 1924 as a garage.",
+     "Tate Brady put this building up in 1924, and it has been a dance hall from the start.",
      [
       "nrhp-03000874"
      ],
@@ -594,7 +723,7 @@
     ],
     [
      "C",
-     "Madison Cain bought it in 1930 and turned it into a dance academy.",
+     "Madison Cain's dance academy moved in between May 1932 and January 1933.",
      [
       "nrhp-03000874"
      ],
@@ -602,9 +731,17 @@
     ],
     [
      "C",
-     "Wills played his first dance here on New Year's night, 1935, and made it his base until 1943.",
+     "Wills played his first dance here on New Year's night, 1935, and played twice-weekly dances here through 1942.",
      [
       "nrhp-03000874"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "Madison Cain charged ten cents a dance lesson.",
+     [
+      "web-ok100-cains"
      ],
      ""
     ],
@@ -694,7 +831,7 @@
     ],
     [
      "D",
-     "Art teacher Adah Robinson and architect Bruce Goff designed it together.",
+     "Art teacher Adah Robinson had the firm bring in her former student Bruce Goff to help carry out her ideas.",
      [
       "nrhp-78002270"
      ],
@@ -702,7 +839,7 @@
     ],
     [
      "C",
-     "A sculpture of praying hands caps the tower.",
+     "Sixty-two praying hands line the top of its walls.",
      [
       "nrhp-78002270"
      ],
@@ -710,7 +847,7 @@
     ],
     [
      "C",
-     "Mounted circuit riders, the preachers of early Methodism, ride above the south door.",
+     "Three circuit-riding Methodist preachers, Francis Asbury among them, appear over the south door.",
      [
       "nrhp-78002270"
      ],
@@ -726,7 +863,7 @@
     ],
     [
      "A",
-     "Its ornament is built on the tritoma, a spiky Oklahoma flower.",
+     "Two Oklahoma flowers, the tritoma and the coreopsis, recur in stylized form in its ornament.",
      [
       "nrhp-78002270"
      ],
@@ -742,7 +879,7 @@
     ],
     [
      "A",
-     "W. S. Bellows built it.",
+     "Bellows Construction Company of Oklahoma City built it, starting in May 1927.",
      [
       "nrhp-78002270"
      ],
@@ -753,6 +890,14 @@
      "It joined the National Register in 1978.",
      [
       "nris-78002270"
+     ],
+     ""
+    ],
+    [
+     "A",
+     "At the least, Robinson chose the figures that make up its Methodist imagery.",
+     [
+      "nrhp-78002270"
      ],
      ""
     ]
@@ -801,6 +946,14 @@
       "nris-79002032"
      ],
      ""
+    ],
+    [
+     "A",
+     "Phillips's own office has been restored, down to tile matched from a piece found under a radiator.",
+     [
+      "web-okmag-philtower"
+     ],
+     ""
     ]
    ]
   },
@@ -818,7 +971,7 @@
     ],
     [
      "D",
-     "Its Art Deco ornament is all zigzags.",
+     "Zigzag patterns with wings decorate the glass and bronze over its entrances.",
      [
       "nrhp-86002196"
      ],
@@ -879,6 +1032,14 @@
      ""
     ],
     [
+     "C",
+     "The 1984 addition rises 36 stories; its upper 20 floors reach out over the old building on five steel trusses.",
+     [
+      "web-dewberry-midcon"
+     ],
+     ""
+    ],
+    [
      "A",
      "A Kansas City firm designed it.",
      [
@@ -891,6 +1052,14 @@
      "The Cosden Building joined the National Register in 1979.",
      [
       "nris-79002029"
+     ],
+     ""
+    ],
+    [
+     "A",
+     "The addition is faced with about 85,000 pieces of terra cotta made by Gladding, McBean.",
+     [
+      "web-dewberry-midcon"
      ],
      ""
     ]
@@ -910,7 +1079,7 @@
     ],
     [
      "D",
-     "A figure of Atlas sits at the top.",
+     "A heavy terra cotta cornice runs along its roofline.",
      [
       "nrhp-09000358"
      ],
@@ -926,7 +1095,7 @@
     ],
     [
      "C",
-     "Its emblem was the Titan Atlas holding up the globe.",
+     "Figures of Atlas appear on its original door and lock plates.",
      [
       "nrhp-09000358"
      ],
@@ -971,10 +1140,58 @@
    "name": "Pythian Building",
    "claims": [
     [
+     "D",
+     "Built in 1929-1930, these three floors were meant as the base of a thirteen-story office building.",
+     [
+      "nrhp-82003703"
+     ],
+     ""
+    ],
+    [
+     "D",
+     "The ten upper floors were never built.",
+     [
+      "nrhp-82003703"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "Strong vertical zigzags run up its cream terra cotta walls, an early form of Art Deco.",
+     [
+      "nrhp-82003703"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "Edward W. Saunders designed it.",
+     [
+      "nrhp-82003703"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "The lobby keeps its colorful tile, molded plaster ceilings, cast iron railings and etched glass.",
+     [
+      "nrhp-82003703"
+     ],
+     ""
+    ],
+    [
      "A",
      "It joined the National Register on January 21, 1982.",
      [
       "nris-82003703"
+     ],
+     ""
+    ],
+    [
+     "A",
+     "Column stubs on the roof were left ready for the floors that never came.",
+     [
+      "nrhp-82003703"
      ],
      ""
     ]
@@ -1018,7 +1235,7 @@
     ],
     [
      "C",
-     "Charlie Chaplin, Charles Lindbergh, Babe Ruth and John F. Kennedy all stayed here.",
+     "Charlie Chaplin, Charles Lindbergh, Babe Ruth and John F. Kennedy were among its famous visitors.",
      [
       "nrhp-80003303"
      ],
@@ -1063,10 +1280,50 @@
      ""
     ],
     [
+     "D",
+     "Since December 19, 1972, it has been the cathedral of the Diocese of Tulsa.",
+     [
+      "nrhp-82003704"
+     ],
+     ""
+    ],
+    [
      "C",
      "The cathedral block joined the National Register on February 11, 1982.",
      [
       "nris-82003704"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "J. P. Curtin was its architect.",
+     [
+      "nrhp-82003704"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "Its three spires stand for the three members of the Holy Family; the main one is 251 feet tall and has four clocks.",
+     [
+      "nrhp-82003704"
+     ],
+     ""
+    ],
+    [
+     "A",
+     "The first Holy Family Church went up in 1899 and was doubled in size in 1908.",
+     [
+      "nrhp-82003704"
+     ],
+     ""
+    ],
+    [
+     "A",
+     "In 1899 heiress Katharine Drexel paid for a school for Native American and Black children in Indian Territory; it became Holy Family School.",
+     [
+      "nrhp-82003704"
      ],
      ""
     ]
@@ -1102,9 +1359,17 @@
     ],
     [
      "C",
-     "The ground served for ceremonies and games until 1896.",
+     "As late as 1896 the Creeks still gathered here for ceremonies, feasts and games.",
      [
       "nrhp-76001576"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "The Creeks came here because the federal government forced them out of their homeland in the Southeast.",
+     [
+      "nps-ocmu-creek"
      ],
      ""
     ]
@@ -1216,7 +1481,7 @@
     ],
     [
      "D",
-     "Goff gave it an International Style design.",
+     "Goff mixed Art Deco and International Style ideas in the design.",
      [
       "nrhp-01000656"
      ],
@@ -1235,6 +1500,14 @@
      "Today it is home to the Tulsa Spotlight Club.",
      [
       "nrhp-01000656"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "The melodrama The Drunkard has played here since 1953 and is billed as the longest-running play in the United States.",
+     [
+      "web-newson6-drunkard"
      ],
      ""
     ],
@@ -1261,10 +1534,34 @@
    "name": "Webster High School",
    "claims": [
     [
+     "D",
+     "Daniel Webster High opened in West Tulsa in 1938, in a building paid for in part by the New Deal's PWA.",
+     [
+      "web-livingnewdeal-webster"
+     ],
+     ""
+    ],
+    [
+     "D",
+     "Its style is Art Deco.",
+     [
+      "web-livingnewdeal-webster"
+     ],
+     ""
+    ],
+    [
      "C",
      "It joined the National Register in 2021.",
      [
       "nris-100006632"
+     ],
+     ""
+    ],
+    [
+     "C",
+     "Its architects were Raymond Kerr, William Wolaver, Arthur Atkinson and John Duncan Forsyth.",
+     [
+      "web-livingnewdeal-webster"
      ],
      ""
     ]
@@ -1292,7 +1589,7 @@
     ],
     [
      "C",
-     "It is named for Oklahoma humorist Will Rogers, killed in 1935.",
+     "It is named for Oklahoma humorist Will Rogers.",
      [
       "nrhp-07000918"
      ],
@@ -1307,8 +1604,16 @@
      ""
     ],
     [
+     "C",
+     "S. E. Hinton wrote The Outsiders while a student here; she got a D in creative writing.",
+     [
+      "web-smithsonian-outsiders"
+     ],
+     ""
+    ],
+    [
      "A",
-     "Joseph Koberling Jr. and Leon Senter were the architects.",
+     "Leon B. Senter and Joseph R. Koberling were the architects.",
      [
       "nrhp-07000918"
      ],
@@ -1316,7 +1621,7 @@
     ],
     [
      "A",
-     "The federal grant came through on October 22, 1936.",
+     "Tulsa held no school bond vote between 1928 and 1936.",
      [
       "nrhp-07000918"
      ],
@@ -1378,7 +1683,7 @@
     ],
     [
      "A",
-     "Creek County built it.",
+     "It was built as a state federal-aid highway project in Creek County.",
      [
       "nrhp-95000031"
      ],
