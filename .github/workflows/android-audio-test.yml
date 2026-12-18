@@ -1,0 +1,29 @@
+name: Android audio test APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-6td6lj]
+    paths: ['audio-test/app/**', '.github/workflows/android-audio-test.yml']
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: audio-test/app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - run: npm ci
+      - run: npx expo prebuild --platform android --no-install
+        env: { EXPO_OFFLINE: '1', CI: '1' }
+      - name: Gradle release build (debug-signed, for sideloading)
+        working-directory: audio-test/app/android
+        run: ./gradlew assembleRelease --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: route66-audio-test-apk
+          path: audio-test/app/android/app/build/outputs/apk/release/*.apk
