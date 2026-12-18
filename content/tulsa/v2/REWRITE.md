@@ -2,7 +2,7 @@
 
 Each place shows the new script by tier (D = Drive-By, C = Context, A = Archive) with its sources, then the earlier lines that were dropped and why. "check with Keith" marks a line that depends on a fact the nomination and the earlier draft disagree on.
 
-Update 2026-12-18 (after Keith's OK): the 41 minor Archive lines are cut; the lines that waited on scanned nominations (Casa Loma, Blue Dome, Pythian, Holy Family) are rewritten from the page images; 13 open lines got a source or a replacement, 11 more were cut. Lines first checked only by key words were re-read sentence by sentence and 22 were corrected. Sources marked web- are copyrighted articles used for facts only.
+Update 2026-12-18 (after Keith's OK): the 41 minor Archive lines are cut; the lines that waited on scanned nominations (Casa Loma, Blue Dome, Pythian, Holy Family) are rewritten from the page images; 13 open lines got a source or a replacement, 11 more were cut. Lines first checked only by key words were re-read sentence by sentence and 21 were corrected. Sources marked web- are copyrighted articles used for facts only.
 
 ## Sinclair Service Station
 
