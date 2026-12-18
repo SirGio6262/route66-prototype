@@ -10,7 +10,15 @@ which rewards copying. This one checks the opposite things:
    as "needs_evidence" so a reviewer knows they were checked by hand, not by this script.
 3. Citations: every source id must exist in v2/sources.json (or be "record").
 
+Nomination forms have no stored excerpt, because their wording belongs to non-federal preparers.
+If `pipeline.fetch_sources` has put their text in <area>/.cache/<source id>.txt (not committed),
+that text is used for check 2 and is also protected for check 1. Without the cache those claims
+are reported as "needs_evidence", as before.
+
+An area keeps its files in <area>/v2/ (Tulsa, which has an older draft set) or directly in <area>/.
+
     python3 -m pipeline.fact_check content/tulsa
+    python3 -m pipeline.fact_check content/okc-clinton
 """
 import json, re, sys
 from pathlib import Path
@@ -52,7 +60,8 @@ def is_public_domain(source):
     return "public domain" in source.get("license", "").lower()
 
 
-def check_claim(text, source_ids, sources, protected):
+def check_claim(text, source_ids, sources, protected, cached=None):
+    cached = cached or {}
     problems, notes = [], []
     for sid in source_ids:
         if sid != "record" and sid not in sources:
@@ -61,7 +70,8 @@ def check_claim(text, source_ids, sources, protected):
         run = longest_shared_run(text, excerpt)
         if run >= COPY_RUN:
             problems.append(f"copies {run} words in a row from {pid}")
-    excerpts = [sources[s].get("excerpt", "") for s in source_ids if s in sources and sources[s].get("excerpt")]
+    excerpts = [sources[s].get("excerpt") or cached.get(s, "") for s in source_ids if s in sources]
+    excerpts = [e for e in excerpts if e]
     if excerpts:
         missing = numbers(text) - set().union(*(numbers(e) for e in excerpts))
         if missing:
@@ -71,18 +81,29 @@ def check_claim(text, source_ids, sources, protected):
     return problems, notes
 
 
+def load_cache(area_dir, sources):
+    """Text of non-public-domain sources fetched by pipeline.fetch_sources, keyed by source id."""
+    cache = Path(area_dir) / ".cache"
+    return {sid: (cache / f"{sid}.txt").read_text() for sid in sources
+            if (cache / f"{sid}.txt").exists()}
+
+
 def check_area(area_dir):
     area_dir = Path(area_dir)
-    v2 = area_dir / "v2"
+    v2 = area_dir / "v2" if (area_dir / "v2").is_dir() else area_dir
     sources = {s["id"]: s for s in json.loads((v2 / "sources.json").read_text())["sources"]}
-    old = {s["id"]: s for s in json.loads((area_dir / "sources.json").read_text())["sources"]}
+    old_path = area_dir / "sources.json"
+    old = {} if v2 == area_dir or not old_path.exists() else \
+        {s["id"]: s for s in json.loads(old_path.read_text())["sources"]}
     protected = {sid: s["excerpt"] for sid, s in old.items() if not is_public_domain(s) and s.get("excerpt")}
+    cached = {sid: t for sid, t in load_cache(area_dir, sources).items() if not is_public_domain(sources[sid])}
+    protected.update(cached)
     stories = json.loads((v2 / "stories.json").read_text())["stories"]
     out = []
     for st in stories:
         for i, (tier, text, ids, flag) in enumerate(st["claims"]):
             kept = flag.startswith("kept")
-            problems, notes = check_claim(text, ids, sources, {} if kept else protected)
+            problems, notes = check_claim(text, ids, sources, {} if kept else protected, cached)
             out.append({"place": st["name"], "claim": i, "tier": tier, "text": text,
                         "problems": problems, "notes": notes + ([flag] if flag else [])})
     return out
