@@ -1,0 +1,3391 @@
+{
+ "_note": "Re-sourcing map for Tulsa claims that cite Wikipedia (CC BY-SA) or the Oklahoma Historical Society encyclopedia (all rights reserved). Built 2026-12-18 by reading NRHP nomination text layers on NPGallery and the 2025 DOJ Tulsa Race Massacre report. Does not change stories.json or the review sheet.",
+ "legend": {
+  "Y": "replacement source states the claim",
+  "E": "replacement supports the claim after a small edit (see note)",
+  "X": "replacement contradicts the claim; Keith should check",
+  "N": "not in the replacement source (often an event after the nomination date); needs another source or cut",
+  "U": "nomination scan has no usable text layer; needs OCR or a manual read"
+ },
+ "preparers": {
+  "96001486": "Lisa Bradley & Susan Roth, grad assistants, Univ. of Oklahoma College of Architecture, for Oklahoma SHPO, 1992 (Route 66 MPS)",
+  "03000098": "Cynthia Savage, Savage Consulting, for the Circle Cinema Foundation, July 2002",
+  "03000879": "Elizabeth Markes, grad student, Oklahoma State Univ., consultant for American Lung Association Oklahoma Branch, April 2003",
+  "08000847": "Cathy Ambler, Ph.D., preservation consultant, April 2008",
+  "03000874": "Cynthia Savage, Savage Consulting, for Dr. Jim Rodgers (owner), March 2003",
+  "79002028": "Jan Jennings and staff, Tulsa Historic Preservation (city), edited by Kent Ruth, June 1978; scan text layer is poor",
+  "78002270": "Dianna Everett, Oklahoma SHPO, 1998; edited by Carolyn Pitts, NPS National Historic Landmarks Survey",
+  "79002029": "Jan Jennings Sparks and staff, Tulsa Historic Preservation Office (city), 30 June 1978",
+  "79002032": "Jan Jennings and staff, Tulsa Historic Preservation (city), edited by Kent Ruth, 1978",
+  "86002196": "Bert R. Danielson, AMOCO Properties Inc. (owner), January 1986",
+  "09000358": "Cathy Ambler, Ph.D., and Michael Cassity, Ph.D., consultants, 2009",
+  "82003703": "James R. Witte, consulting architect; ed. Bill E. Peavler, AIA, Oct 1980; text layer mostly unreadable",
+  "80003303": "Tulsa Historic Preservation Office (city) staff, 1980",
+  "82003704": "Michael Stewart and staff, Tulsa Historic Preservation (city), 1980; text layer partly unreadable",
+  "76001576": "Kent Ruth, Oklahoma Historical Society, Sept 1975",
+  "greenwood": "replacement: DOJ 2025 report (federal, public domain) + Mount Zion NRHP nomination 2008",
+  "meharry": "replacement for 2 OHS claims",
+  "11000080": "NRIS metadata only (nomination scan has no usable text layer)",
+  "96001488": "NPS place page already covers 8 claims",
+  "01000656": "Prof. Arn Henderson, FAIA, Architecture Dept., University of Oklahoma, Jan 1999",
+  "07000918": "Cathy Ambler, Ph.D., preservation consultant, March 2007",
+  "100006632": "No text asset on NPGallery (2021 electronic listing)",
+  "95000031": "Lisa Bradley & Susan Roth, Univ. of Oklahoma, for Oklahoma SHPO, 1992-95 (Route 66 MPS); NPS page covers 6 claims",
+  "10000805": "Nomination scan has no usable text layer; needs OCR or a manual read",
+  "11000895": "Nomination text layer is garbled; needs OCR or a manual read"
+ },
+ "claims": [
+  {
+   "place": "Sinclair Service Station",
+   "nrhp": "96001486",
+   "claim": 0,
+   "tier": "D",
+   "text": "The Sinclair Service Station at 3501 E. 11th St. was built in 1929.",
+   "old": [
+    "wp-sinclair"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-96001486",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/96001486_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Sinclair Service Station",
+   "nrhp": "96001486",
+   "claim": 1,
+   "tier": "D",
+   "text": "The station is located on the original U.S. Route 66.",
+   "old": [
+    "wp-sinclair"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-96001486",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/96001486_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Sinclair Service Station",
+   "nrhp": "96001486",
+   "claim": 2,
+   "tier": "C",
+   "text": "Its NRHP nomination calls it an excellent example of a Spanish Eclectic service station.",
+   "old": [
+    "wp-sinclair"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-96001486",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/96001486_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Sinclair Service Station",
+   "nrhp": "96001486",
+   "claim": 3,
+   "tier": "C",
+   "text": "The station consists of three parts: the office, the covered gas pump area, and an attached double-bay service garage.",
+   "old": [
+    "wp-sinclair"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-96001486",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/96001486_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Sinclair Service Station",
+   "nrhp": "96001486",
+   "claim": 4,
+   "tier": "C",
+   "text": "It was listed on the National Register of Historic Places in 1996.",
+   "old": [
+    "wp-sinclair"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-96001486",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/96001486_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Sinclair Service Station",
+   "nrhp": "96001486",
+   "claim": 5,
+   "tier": "A",
+   "text": "A stucco exterior, a triangular parapet, and the Ludowici-tiled visor roof are characteristics commonly associated with the style.",
+   "old": [
+    "wp-sinclair"
+   ],
+   "status": "E",
+   "note": "nomination says 'tile, visor roof'; drop 'Ludowici'",
+   "new_sources": [
+    {
+     "id": "nrhp-96001486",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/96001486_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Sinclair Service Station",
+   "nrhp": "96001486",
+   "claim": 6,
+   "tier": "A",
+   "text": "Its listing was consistent with a study of historic resources on Route 66 in Oklahoma.",
+   "old": [
+    "wp-sinclair"
+   ],
+   "status": "E",
+   "note": "nomination is part of 'Route 66 and Associated Historic Resources in Oklahoma' MPS; reword",
+   "new_sources": [
+    {
+     "id": "nrhp-96001486",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/96001486_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Casa Loma Hotel",
+   "nrhp": "10000805",
+   "claim": 0,
+   "tier": "D",
+   "text": "The Casa Loma Hotel at 2630 E. Eleventh St. was built in 1927.",
+   "old": [
+    "wp-casaloma"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Casa Loma Hotel",
+   "nrhp": "10000805",
+   "claim": 1,
+   "tier": "D",
+   "text": "It became the first full-service hotel on Route 66 in Tulsa when Route 66 was realigned to run along 11th Street in 1932.",
+   "old": [
+    "wp-casaloma"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Casa Loma Hotel",
+   "nrhp": "10000805",
+   "claim": 2,
+   "tier": "C",
+   "text": "It was built by Max Campbell in Spanish Mission style.",
+   "old": [
+    "wp-casaloma"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Casa Loma Hotel",
+   "nrhp": "10000805",
+   "claim": 3,
+   "tier": "C",
+   "text": "It had retail spaces on the first floor and hotel rooms with in-room baths on the second.",
+   "old": [
+    "wp-casaloma"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Casa Loma Hotel",
+   "nrhp": "10000805",
+   "claim": 4,
+   "tier": "C",
+   "text": "It is also known as the Max W. Campbell Building or the Campbell Hotel.",
+   "old": [
+    "wp-casaloma"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Casa Loma Hotel",
+   "nrhp": "10000805",
+   "claim": 5,
+   "tier": "A",
+   "text": "It was listed on the National Register of Historic Places in 2010.",
+   "old": [
+    "wp-casaloma"
+   ],
+   "status": "Y",
+   "note": "NRIS record",
+   "new_sources": [
+    {
+     "id": "nris-10000805",
+     "url": "https://npgallery.nps.gov/AssetDetail/NRIS/10000805",
+     "license": "NRIS record data (federal)"
+    }
+   ]
+  },
+  {
+   "place": "Casa Loma Hotel",
+   "nrhp": "10000805",
+   "claim": 6,
+   "tier": "A",
+   "text": "Its listing was consistent with two studies, in 1994 and 2003, which evaluated historic resources on Route 66 in Oklahoma.",
+   "old": [
+    "wp-casaloma"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "nrhp": "03000098",
+   "claim": 0,
+   "tier": "D",
+   "text": "Circle Cinema opened as The Circle Theatre on July 15, 1928, as a single-screen silent picture house.",
+   "old": [
+    "wp-circle"
+   ],
+   "status": "E",
+   "note": "opened 15 July 1928; 'silent' not stated",
+   "new_sources": [
+    {
+     "id": "nrhp-03000098",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000098_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "nrhp": "03000098",
+   "claim": 1,
+   "tier": "D",
+   "text": "It is the city's oldest movie theater.",
+   "old": [
+    "wp-circle"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "nrhp": "03000098",
+   "claim": 2,
+   "tier": "C",
+   "text": "The cinema was built on the 1926-1932 alignment of U.S. Route 66.",
+   "old": [
+    "wp-circle"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "nrhp": "03000098",
+   "claim": 3,
+   "tier": "C",
+   "text": "Its opening night show was the Warner Bros. film Across the Pacific.",
+   "old": [
+    "wp-circle"
+   ],
+   "status": "X",
+   "note": "nomination says premiere film was 'Across the Atlantic', not 'Across the Pacific'",
+   "new_sources": [
+    {
+     "id": "nrhp-03000098",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000098_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "nrhp": "03000098",
+   "claim": 4,
+   "tier": "C",
+   "text": "The building was featured in the opening scene of the 1983 Francis Ford Coppola film The Outsiders.",
+   "old": [
+    "wp-circle"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "nrhp": "03000098",
+   "claim": 5,
+   "tier": "A",
+   "text": "In 1978, due to a decline in business in the neighborhood, the cinema converted to an adult movie theater.",
+   "old": [
+    "wp-circle"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "nrhp": "03000098",
+   "claim": 6,
+   "tier": "A",
+   "text": "In the late 1980s, the theater reopened as Cine Centro with a focus on Hispanic-language films.",
+   "old": [
+    "wp-circle"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "nrhp": "03000098",
+   "claim": 7,
+   "tier": "A",
+   "text": "It closed in the mid-1990s and was reopened in October 2004 as Circle Cinema by the non-profit Circle Cinema Foundation.",
+   "old": [
+    "wp-circle"
+   ],
+   "status": "N",
+   "note": "after 2002 form",
+   "new_sources": []
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "nrhp": "03000098",
+   "claim": 8,
+   "tier": "A",
+   "text": "The restoration project was completed with a grand re-opening on July 15, 2013, its 85th anniversary.",
+   "old": [
+    "wp-circle"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "nrhp": "03000098",
+   "claim": 9,
+   "tier": "A",
+   "text": "On the front sidewalk is an Oklahoma Walk of Fame.",
+   "old": [
+    "wp-circle"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "nrhp": "03000098",
+   "claim": 10,
+   "tier": "A",
+   "text": "It is listed on the National Register of Historic Places.",
+   "old": [
+    "wp-circle"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000098",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000098_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "nrhp": "03000879",
+   "claim": 0,
+   "tier": "D",
+   "text": "The Tulsa Fire Alarm Building was built in 1931 and served as the central reporting station for the Tulsa Fire Department.",
+   "old": [
+    "wp-firealarm"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000879",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000879_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "nrhp": "03000879",
+   "claim": 1,
+   "tier": "D",
+   "text": "It was designed by architect Frederick V. Kershner and inspired by Mayan temple design.",
+   "old": [
+    "wp-firealarm"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000879",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000879_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "nrhp": "03000879",
+   "claim": 2,
+   "tier": "C",
+   "text": "Fires were reported from alarm boxes spread around town to this building.",
+   "old": [
+    "wp-firealarm"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000879",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000879_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "nrhp": "03000879",
+   "claim": 3,
+   "tier": "C",
+   "text": "The firemen in this building would alert the fire station closest to the fire.",
+   "old": [
+    "wp-firealarm"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000879",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000879_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "nrhp": "03000879",
+   "claim": 4,
+   "tier": "C",
+   "text": "A recurring theme on the front facade is a double-headed dragon.",
+   "old": [
+    "wp-firealarm"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000879",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000879_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "nrhp": "03000879",
+   "claim": 5,
+   "tier": "C",
+   "text": "The frieze over the front door depicts a half-naked male figure holding Gamewell alarm tape, flanked by two helmeted firefighters.",
+   "old": [
+    "wp-firealarm"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000879",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000879_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "nrhp": "03000879",
+   "claim": 6,
+   "tier": "A",
+   "text": "Although the building was completed in 1931, the system went into service in 1934.",
+   "old": [
+    "wp-firealarm"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000879",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000879_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "nrhp": "03000879",
+   "claim": 7,
+   "tier": "A",
+   "text": "Advances in alarm technology made the Gamewell obsolete by 1958, although Tulsa maintained its system as a backup until 1966.",
+   "old": [
+    "wp-firealarm"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "nrhp": "03000879",
+   "claim": 8,
+   "tier": "A",
+   "text": "The building was used by the Fire department until 1984, then left vacant, and it fell into disrepair.",
+   "old": [
+    "wp-firealarm"
+   ],
+   "status": "E",
+   "note": "vacant from 1984 stated; 'disrepair' not",
+   "new_sources": [
+    {
+     "id": "nrhp-03000879",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000879_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "nrhp": "03000879",
+   "claim": 9,
+   "tier": "A",
+   "text": "The American Lung Association of Oklahoma spent more than five years raising $3.2 million and rebuilding the facility.",
+   "old": [
+    "wp-firealarm"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "nrhp": "03000879",
+   "claim": 10,
+   "tier": "A",
+   "text": "The building was listed on the National Register of Historic Places in 2003.",
+   "old": [
+    "wp-firealarm"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000879",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000879_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "nrhp": "11000895",
+   "claim": 0,
+   "tier": "D",
+   "text": "The district is named for the Art Deco-style Blue Dome Building at 318 E. 2nd Street, a former Gulf Oil gas station and auto garage.",
+   "old": [
+    "wp-bluedome"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "nrhp": "11000895",
+   "claim": 1,
+   "tier": "D",
+   "text": "East Second Street was designated in 1926 to be the official route of Route 66.",
+   "old": [
+    "wp-bluedome"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "nrhp": "11000895",
+   "claim": 2,
+   "tier": "C",
+   "text": "The district was listed on the National Register of Historic Places in 2016.",
+   "old": [
+    "wp-bluedome"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "nrhp": "11000895",
+   "claim": 3,
+   "tier": "C",
+   "text": "It is a seventeen block area of commercial, industrial, and mixed-use buildings just east of the downtown business area.",
+   "old": [
+    "wp-bluedome"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "nrhp": "11000895",
+   "claim": 4,
+   "tier": "C",
+   "text": "The Santa Fe built a large freight depot and rail yard in the district in 1918.",
+   "old": [
+    "wp-bluedome"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "nrhp": "11000895",
+   "claim": 5,
+   "tier": "A",
+   "text": "The Route 66 designation significantly increased traffic and then auto-related services.",
+   "old": [
+    "wp-bluedome"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "nrhp": "11000895",
+   "claim": 6,
+   "tier": "A",
+   "text": "Trade in the wholesale businesses using the warehouses prospered through World War II, and then declined as transportation shifted from railroads to trucking.",
+   "old": [
+    "wp-bluedome"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "nrhp": "11000895",
+   "claim": 7,
+   "tier": "A",
+   "text": "The listing included 73 resources, including 45 contributing buildings and three contributing structures, on 59 acres.",
+   "old": [
+    "wp-bluedome"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 0,
+   "tier": "D",
+   "text": "Greenwood Avenue, the heart of the Greenwood District, was called Black Wall Street.",
+   "old": [
+    "ohs-greenwood"
+   ],
+   "status": "Y",
+   "note": "DOJ p.1",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 1,
+   "tier": "D",
+   "text": "In 1921 the Greenwood District lay in ruins after the worst racial violence in American history.",
+   "old": [
+    "ohs-greenwood"
+   ],
+   "status": "E",
+   "note": "DOJ describes destruction; 'worst racial violence in American history' needs its own source or cut",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 2,
+   "tier": "C",
+   "text": "Black Wall Street had nightclubs, hotels, cafés, newspapers, movie theaters, doctors' and lawyers' offices, and grocery stores.",
+   "old": [
+    "ohs-greenwood"
+   ],
+   "status": "E",
+   "note": "DOJ pp.10-11, 28 (newspaper, churches, drug stores, hotels, Dreamland Theater, doctors, lawyers)",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 3,
+   "tier": "C",
+   "text": "During eighteen hours on May 31 and June 1, 1921, more than one thousand homes and businesses were destroyed.",
+   "old": [
+    "ohs-massacre"
+   ],
+   "status": "E",
+   "note": "DOJ p.28 'more than a thousand homes'; 'eighteen hours' not stated",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 4,
+   "tier": "C",
+   "text": "Credible estimates of deaths range from fifty to three hundred.",
+   "old": [
+    "ohs-massacre"
+   ],
+   "status": "E",
+   "note": "DOJ p.52 'as many as 300'; lower bound fifty not stated",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 5,
+   "tier": "C",
+   "text": "Tulsa's African Americans rebuilt the district, which by 1942 had 242 Black-owned and Black-operated business establishments.",
+   "old": [
+    "ohs-greenwood"
+   ],
+   "status": "Y",
+   "note": "Mount Zion nomination (242 businesses in 1942)",
+   "new_sources": [
+    {
+     "id": "nrhp-08000847",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/08000847_text",
+     "license": "Facts only; text authored by private consultant (copyright status unclear)"
+    }
+   ]
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 6,
+   "tier": "A",
+   "text": "As the Greenwood District began to emerge in the early 1900s, rigid segregation held sway.",
+   "old": [
+    "ohs-greenwood"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 7,
+   "tier": "A",
+   "text": "Most of the city's ten thousand African American residents lived in the Greenwood District.",
+   "old": [
+    "ohs-massacre"
+   ],
+   "status": "N",
+   "note": "DOJ's 10,000 figure is white attackers",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 8,
+   "tier": "A",
+   "text": "It was home to two newspapers, several churches, a library branch, and scores of Black-owned businesses.",
+   "old": [
+    "ohs-massacre"
+   ],
+   "status": "E",
+   "note": "DOJ (Tulsa Star, churches, Black public library)",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 9,
+   "tier": "A",
+   "text": "When daybreak came on June 1, armed whites poured into the district, looting homes and businesses and setting them on fire.",
+   "old": [
+    "ohs-massacre"
+   ],
+   "status": "Y",
+   "note": "DOJ p.26-31",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 10,
+   "tier": "A",
+   "text": "Despite overwhelming evidence, no whites were ever sent to prison for the murders and arson.",
+   "old": [
+    "ohs-massacre"
+   ],
+   "status": "E",
+   "note": "DOJ p.53 'none were ever sent to prison' (looting); police chief was convicted and removed",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 11,
+   "tier": "A",
+   "text": "Thousands were forced to spend the winter of 1921-22 living in tents.",
+   "old": [
+    "ohs-massacre"
+   ],
+   "status": "E",
+   "note": "DOJ p.51 tents for more than a year; winter not stated",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 12,
+   "tier": "A",
+   "text": "A state commission was formed in 1997 to investigate.",
+   "old": [
+    "ohs-massacre"
+   ],
+   "status": "N",
+   "note": "DOJ gives 2001 report, not 1997 founding",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 13,
+   "tier": "A",
+   "text": "Integration, urban renewal, and a new business climate caused the community to decline, beginning in the 1960s.",
+   "old": [
+    "ohs-greenwood"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Greenwood District",
+   "nrhp": "100008199",
+   "claim": 14,
+   "tier": "A",
+   "text": "The Greenwood Cultural Center, constructed in the 1980s, anchors the modern-day Greenwood District.",
+   "old": [
+    "ohs-greenwood"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Mount Zion Baptist Church",
+   "nrhp": "08000847",
+   "claim": 0,
+   "tier": "D",
+   "text": "The first service in the new Mount Zion Baptist Church building was held on April 4, 1921.",
+   "old": [
+    "wp-mtzion"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-08000847",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/08000847_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mount Zion Baptist Church",
+   "nrhp": "08000847",
+   "claim": 1,
+   "tier": "D",
+   "text": "During the Tulsa Race Massacre, the new church was deliberately burned by a mob of white men.",
+   "old": [
+    "wp-mtzion"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-08000847",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/08000847_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mount Zion Baptist Church",
+   "nrhp": "08000847",
+   "claim": 2,
+   "tier": "C",
+   "text": "Reverend R. A. Whitaker led a campaign that raised $42,000, and a local Jewish contractor offered an unsecured loan of $50,000.",
+   "old": [
+    "wp-mtzion"
+   ],
+   "status": "E",
+   "note": "$42,000 raised and $50,000 loan 'from an individual'; 'Jewish contractor', 'unsecured' and Whitaker campaign not stated; nomination spells 'Whittaker'",
+   "new_sources": [
+    {
+     "id": "nrhp-08000847",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/08000847_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mount Zion Baptist Church",
+   "nrhp": "08000847",
+   "claim": 3,
+   "tier": "C",
+   "text": "The mob had heard a rumor that the building was used to store rifles.",
+   "old": [
+    "wp-mtzion"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-08000847",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/08000847_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mount Zion Baptist Church",
+   "nrhp": "08000847",
+   "claim": 4,
+   "tier": "C",
+   "text": "No evidence of such storage ever surfaced.",
+   "old": [
+    "wp-mtzion"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Mount Zion Baptist Church",
+   "nrhp": "08000847",
+   "claim": 5,
+   "tier": "C",
+   "text": "The building was a total loss, and the insurance policy eliminated coverage for damages due to riot.",
+   "old": [
+    "wp-mtzion"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-08000847",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/08000847_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mount Zion Baptist Church",
+   "nrhp": "08000847",
+   "claim": 6,
+   "tier": "A",
+   "text": "Reverend J. H. Dotson became pastor in 1937.",
+   "old": [
+    "wp-mtzion"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-08000847",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/08000847_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mount Zion Baptist Church",
+   "nrhp": "08000847",
+   "claim": 7,
+   "tier": "A",
+   "text": "The congregation completed full repayment of the old mortgage on November 23, 1942.",
+   "old": [
+    "wp-mtzion"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-08000847",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/08000847_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mount Zion Baptist Church",
+   "nrhp": "08000847",
+   "claim": 8,
+   "tier": "A",
+   "text": "The church building was rebuilt in 1952 on its original site.",
+   "old": [
+    "wp-mtzion"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-08000847",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/08000847_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mount Zion Baptist Church",
+   "nrhp": "08000847",
+   "claim": 9,
+   "tier": "A",
+   "text": "It was listed on the National Register of Historic Places on September 5, 2008.",
+   "old": [
+    "wp-mtzion"
+   ],
+   "status": "Y",
+   "note": "NPGallery listing record",
+   "new_sources": [
+    {
+     "id": "nrhp-08000847",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/08000847_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Meharry Drug Co.",
+   "nrhp": null,
+   "claim": 3,
+   "tier": "C",
+   "text": "Greenwood Avenue, the heart of the Greenwood District, was called Black Wall Street.",
+   "old": [
+    "ohs-greenwood"
+   ],
+   "status": "Y",
+   "note": "DOJ p.1",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Meharry Drug Co.",
+   "nrhp": null,
+   "claim": 4,
+   "tier": "A",
+   "text": "Tulsa's African Americans rebuilt the district after 1921, and by 1942 it had 242 Black-owned and Black-operated business establishments.",
+   "old": [
+    "ohs-greenwood"
+   ],
+   "status": "Y",
+   "note": "Mount Zion nomination",
+   "new_sources": [
+    {
+     "id": "nrhp-08000847",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/08000847_text",
+     "license": "Facts only; text authored by private consultant (copyright status unclear)"
+    }
+   ]
+  },
+  {
+   "place": "Cain's Ballroom",
+   "nrhp": "03000874",
+   "claim": 0,
+   "tier": "D",
+   "text": "Cain's Ballroom was built in 1924 by W. Tate Brady as his garage.",
+   "old": [
+    "wp-cains"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000874",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000874_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Cain's Ballroom",
+   "nrhp": "03000874",
+   "claim": 1,
+   "tier": "D",
+   "text": "It was during his performances at the Cain's that Bob Wills popularized the Western swing genre.",
+   "old": [
+    "wp-cains"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000874",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000874_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Cain's Ballroom",
+   "nrhp": "03000874",
+   "claim": 2,
+   "tier": "C",
+   "text": "The building was purchased in 1930 by Madison W. Daddy Cain to serve as Cain's Dance Academy.",
+   "old": [
+    "wp-cains"
+   ],
+   "status": "E",
+   "note": "drop 'Daddy' nickname unless found",
+   "new_sources": [
+    {
+     "id": "nrhp-03000874",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000874_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Cain's Ballroom",
+   "nrhp": "03000874",
+   "claim": 3,
+   "tier": "C",
+   "text": "In the 1930s and 40s it offered dance lessons for ten cents.",
+   "old": [
+    "wp-cains"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Cain's Ballroom",
+   "nrhp": "03000874",
+   "claim": 4,
+   "tier": "C",
+   "text": "His first concert at the Cain's was on New Year's Night in 1935, and Wills performed there regularly until 1943.",
+   "old": [
+    "wp-cains"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000874",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000874_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Cain's Ballroom",
+   "nrhp": "03000874",
+   "claim": 5,
+   "tier": "A",
+   "text": "While much of Tulsa was segregated at the time, the Cain's regularly booked black artists such as Count Basie and Ernie Fields.",
+   "old": [
+    "wp-cains"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Cain's Ballroom",
+   "nrhp": "03000874",
+   "claim": 6,
+   "tier": "A",
+   "text": "In 1976, concert promoter Larry Shaeffer purchased the venue for $60,000.",
+   "old": [
+    "wp-cains"
+   ],
+   "status": "E",
+   "note": "nomination spells 'Schaeffer'; 1976 sale stated, $60,000 not",
+   "new_sources": [
+    {
+     "id": "nrhp-03000874",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000874_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Cain's Ballroom",
+   "nrhp": "03000874",
+   "claim": 7,
+   "tier": "A",
+   "text": "The Sex Pistols played the Cain's on January 11, 1978, during their only North American tour.",
+   "old": [
+    "wp-cains"
+   ],
+   "status": "E",
+   "note": "Sex Pistols named, date not",
+   "new_sources": [
+    {
+     "id": "nrhp-03000874",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000874_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Cain's Ballroom",
+   "nrhp": "03000874",
+   "claim": 8,
+   "tier": "A",
+   "text": "In 2002, the Cain's was purchased by James Rodgers and his wife Alice, and the Rodgers family has owned the venue since.",
+   "old": [
+    "wp-cains"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Cain's Ballroom",
+   "nrhp": "03000874",
+   "claim": 9,
+   "tier": "A",
+   "text": "Cain's Dancing Academy was listed in the National Register in 2003.",
+   "old": [
+    "wp-cains"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-03000874",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000874_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Theater",
+   "nrhp": "79002028",
+   "claim": 0,
+   "tier": "D",
+   "text": "The Tulsa Theater was completed in 1914 by The City of Tulsa as a municipal auditorium and convention hall.",
+   "old": [
+    "wp-tulsatheater"
+   ],
+   "status": "E",
+   "note": "1914 opening; check builder in clean scan",
+   "new_sources": [
+    {
+     "id": "nrhp-79002028",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/79002028_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Theater",
+   "nrhp": "79002028",
+   "claim": 1,
+   "tier": "D",
+   "text": "The building was used as a detention center during the 1921 Tulsa race massacre.",
+   "old": [
+    "wp-tulsatheater"
+   ],
+   "status": "Y",
+   "note": "DOJ p.39 convention hall detention",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Theater",
+   "nrhp": "79002028",
+   "claim": 2,
+   "tier": "C",
+   "text": "When it opened, it was billed as the largest hall between Kansas City and Houston.",
+   "old": [
+    "wp-tulsatheater"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-79002028",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/79002028_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Theater",
+   "nrhp": "79002028",
+   "claim": 3,
+   "tier": "C",
+   "text": "The theater hosted traveling opera productions, including Carmen starring Mary Garden in October 1916.",
+   "old": [
+    "wp-tulsatheater"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Tulsa Theater",
+   "nrhp": "79002028",
+   "claim": 4,
+   "tier": "C",
+   "text": "According to a local legend, the building is haunted by the ghost of Enrico Caruso, who performed there in 1920.",
+   "old": [
+    "wp-tulsatheater"
+   ],
+   "status": "E",
+   "note": "Caruso performed there; ghost legend not",
+   "new_sources": [
+    {
+     "id": "nrhp-79002028",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/79002028_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Theater",
+   "nrhp": "79002028",
+   "claim": 5,
+   "tier": "A",
+   "text": "Because of its size and proximity to Greenwood, the building was used to detain black men rounded up by the National Guard during the massacre.",
+   "old": [
+    "wp-tulsatheater"
+   ],
+   "status": "Y",
+   "note": "DOJ p.39",
+   "new_sources": [
+    {
+     "id": "doj-2025-tulsa",
+     "url": "https://www.justice.gov/crt/case/ac-jackson",
+     "license": "Public domain (U.S. government work)"
+    }
+   ]
+  },
+  {
+   "place": "Tulsa Theater",
+   "nrhp": "79002028",
+   "claim": 6,
+   "tier": "A",
+   "text": "It was previously named after W. Tate Brady and was renamed in 2019 due to Brady's affiliation with the Ku Klux Klan.",
+   "old": [
+    "wp-tulsatheater"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Tulsa Theater",
+   "nrhp": "79002028",
+   "claim": 7,
+   "tier": "A",
+   "text": "It was designed with a seating capacity for 4,200 people.",
+   "old": [
+    "wp-tulsatheater"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Boston Avenue Methodist Church",
+   "nrhp": "78002270",
+   "claim": 0,
+   "tier": "D",
+   "text": "The Boston Avenue Church has a 225-foot tower and was designated a National Historic Landmark in 1999.",
+   "old": [
+    "wp-boston"
+   ],
+   "status": "E",
+   "note": "NHL year from NPS NHL list",
+   "new_sources": [
+    {
+     "id": "nrhp-78002270",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002270_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Boston Avenue Methodist Church",
+   "nrhp": "78002270",
+   "claim": 1,
+   "tier": "D",
+   "text": "Art teacher Adah Robinson sketched the original ideas, and her former student Bruce Goff came up with the design.",
+   "old": [
+    "wp-boston"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-78002270",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002270_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Boston Avenue Methodist Church",
+   "nrhp": "78002270",
+   "claim": 2,
+   "tier": "C",
+   "text": "At the top of the tower is a stylized sculpture of two hands raised upward in prayer.",
+   "old": [
+    "wp-boston"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-78002270",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002270_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Boston Avenue Methodist Church",
+   "nrhp": "78002270",
+   "claim": 3,
+   "tier": "C",
+   "text": "Above the south entrance are the equestrian Circuit Riders, statues of the early Methodists.",
+   "old": [
+    "wp-boston"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-78002270",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002270_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Boston Avenue Methodist Church",
+   "nrhp": "78002270",
+   "claim": 4,
+   "tier": "C",
+   "text": "There is still some debate over who was more responsible for the building.",
+   "old": [
+    "wp-boston"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Boston Avenue Methodist Church",
+   "nrhp": "78002270",
+   "claim": 5,
+   "tier": "A",
+   "text": "The exterior has terra cotta sculptures by the Denver sculptor Robert Garrison.",
+   "old": [
+    "wp-boston"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-78002270",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002270_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Boston Avenue Methodist Church",
+   "nrhp": "78002270",
+   "claim": 6,
+   "tier": "A",
+   "text": "The stained glass windows were based on designs drawn from Oklahoma flora, most notably the tritomas and coreopsis flowers.",
+   "old": [
+    "wp-boston"
+   ],
+   "status": "E",
+   "note": "tritoma stated; check coreopsis",
+   "new_sources": [
+    {
+     "id": "nrhp-78002270",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002270_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Boston Avenue Methodist Church",
+   "nrhp": "78002270",
+   "claim": 7,
+   "tier": "A",
+   "text": "Metal, glass, terra cotta, Indiana limestone and Minnesota granite can all be found in the building.",
+   "old": [
+    "wp-boston"
+   ],
+   "status": "E",
+   "note": "Minnesota not found",
+   "new_sources": [
+    {
+     "id": "nrhp-78002270",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002270_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Boston Avenue Methodist Church",
+   "nrhp": "78002270",
+   "claim": 8,
+   "tier": "A",
+   "text": "The church was built by W. S. Bellows Construction Corporation.",
+   "old": [
+    "wp-boston"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-78002270",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002270_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Boston Avenue Methodist Church",
+   "nrhp": "78002270",
+   "claim": 9,
+   "tier": "A",
+   "text": "In 1978 the building was listed on the National Register of Historic Places.",
+   "old": [
+    "wp-boston"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-78002270",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002270_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Philtower Building",
+   "nrhp": "79002032",
+   "claim": 0,
+   "tier": "D",
+   "text": "The Philtower Building was completed in 1928 and financed by oilman Waite Phillips.",
+   "old": [
+    "wp-philtower"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-79002032",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/79002032_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Philtower Building",
+   "nrhp": "79002032",
+   "claim": 1,
+   "tier": "D",
+   "text": "A notable feature is the illuminated, sloping tiled roof.",
+   "old": [
+    "wp-philtower"
+   ],
+   "status": "E",
+   "note": "'polychromed tiled hipped roof'; illumination not stated",
+   "new_sources": [
+    {
+     "id": "nrhp-79002032",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/79002032_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Philtower Building",
+   "nrhp": "79002032",
+   "claim": 2,
+   "tier": "C",
+   "text": "It was designed by Edward Buehler Delk and is an example of neo-Gothic and art deco architecture.",
+   "old": [
+    "wp-philtower"
+   ],
+   "status": "E",
+   "note": "Keen and Simpson with Edward Buehler Delk; Gothic ornament",
+   "new_sources": [
+    {
+     "id": "nrhp-79002032",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/79002032_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Philtower Building",
+   "nrhp": "79002032",
+   "claim": 3,
+   "tier": "C",
+   "text": "In 1941, Phillips deeded the Philtower Building to the Boy Scouts of America, and its income helped support Philmont.",
+   "old": [
+    "wp-philtower"
+   ],
+   "status": "E",
+   "note": "donated to Boy Scouts of America 1941; Philmont not stated",
+   "new_sources": [
+    {
+     "id": "nrhp-79002032",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/79002032_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Philtower Building",
+   "nrhp": "79002032",
+   "claim": 4,
+   "tier": "C",
+   "text": "The office on the 21st floor that was used by Waite Phillips has been preserved.",
+   "old": [
+    "wp-philtower"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Philtower Building",
+   "nrhp": "79002032",
+   "claim": 5,
+   "tier": "A",
+   "text": "The vaulted lobby ceiling has carved stone rosettes that were created in Italy and reassembled in the building by the same craftsmen.",
+   "old": [
+    "wp-philtower"
+   ],
+   "status": "N",
+   "note": "lobby fan vaults in travertine described; rosettes from Italy not",
+   "new_sources": []
+  },
+  {
+   "place": "Philtower Building",
+   "nrhp": "79002032",
+   "claim": 6,
+   "tier": "A",
+   "text": "Floors 12-20 were converted to loft apartments in 2004, making the Philtower Tulsa's first mixed use high-rise.",
+   "old": [
+    "wp-philtower"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Philtower Building",
+   "nrhp": "79002032",
+   "claim": 7,
+   "tier": "A",
+   "text": "The building has 24 floors and is 323 feet tall.",
+   "old": [
+    "wp-philtower"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Philtower Building",
+   "nrhp": "79002032",
+   "claim": 8,
+   "tier": "A",
+   "text": "It was listed on the National Register of Historic Places in 1979.",
+   "old": [
+    "wp-philtower"
+   ],
+   "status": "Y",
+   "note": "NRIS record",
+   "new_sources": [
+    {
+     "id": "nris-79002032",
+     "url": "https://npgallery.nps.gov/AssetDetail/NRIS/79002032",
+     "license": "NRIS record data (federal)"
+    }
+   ]
+  },
+  {
+   "place": "Philcade Building",
+   "nrhp": "86002196",
+   "claim": 0,
+   "tier": "D",
+   "text": "The Philcade Building was designed by Leon B. Senter for oilman Waite Phillips and completed in 1931.",
+   "old": [
+    "wp-philcade"
+   ],
+   "status": "E",
+   "note": "check architect name in text",
+   "new_sources": [
+    {
+     "id": "nrhp-86002196",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/86002196_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Philcade Building",
+   "nrhp": "86002196",
+   "claim": 1,
+   "tier": "D",
+   "text": "It is noted for its Art Deco zigzag style architecture.",
+   "old": [
+    "wp-philcade"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-86002196",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/86002196_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Philcade Building",
+   "nrhp": "86002196",
+   "claim": 2,
+   "tier": "C",
+   "text": "The Philcade was designed to complement the Philtower Building directly across 5th Street.",
+   "old": [
+    "wp-philcade"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-86002196",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/86002196_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Philcade Building",
+   "nrhp": "86002196",
+   "claim": 3,
+   "tier": "C",
+   "text": "Phillips originally planned it to be six stories tall, then nine, and finally 13 stories.",
+   "old": [
+    "wp-philcade"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-86002196",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/86002196_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Philcade Building",
+   "nrhp": "86002196",
+   "claim": 4,
+   "tier": "C",
+   "text": "A penthouse added in 1937 was designed to be a private residence for Waite Phillips and his wife.",
+   "old": [
+    "wp-philcade"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-86002196",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/86002196_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Philcade Building",
+   "nrhp": "86002196",
+   "claim": 5,
+   "tier": "A",
+   "text": "The building was renamed the Stanolind Building after the company bought it from Phillips in 1942.",
+   "old": [
+    "wp-philcade"
+   ],
+   "status": "N",
+   "note": "Stanolind not found in text layer",
+   "new_sources": []
+  },
+  {
+   "place": "Philcade Building",
+   "nrhp": "86002196",
+   "claim": 6,
+   "tier": "A",
+   "text": "The building was listed in the National Register on September 18, 1986.",
+   "old": [
+    "wp-philcade"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-86002196",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/86002196_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "nrhp": "79002029",
+   "claim": 0,
+   "tier": "D",
+   "text": "The Mid-Continent Tower started out as the 16-story Cosden Building, built for oil baron Joshua Cosden in 1918.",
+   "old": [
+    "wp-midcon"
+   ],
+   "status": "X",
+   "note": "nomination says fifteen-story, completed 1918",
+   "new_sources": [
+    {
+     "id": "nrhp-79002029",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/79002029_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "nrhp": "79002029",
+   "claim": 1,
+   "tier": "D",
+   "text": "In 1984 a new 20-story tower was cantilevered over it, bringing the total number of floors to 36.",
+   "old": [
+    "wp-midcon"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "nrhp": "79002029",
+   "claim": 2,
+   "tier": "C",
+   "text": "The tower appears to rest on the Cosden Building, but it is supported by an addition built onto the east side.",
+   "old": [
+    "wp-midcon"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "nrhp": "79002029",
+   "claim": 3,
+   "tier": "C",
+   "text": "The architects of the addition matched the original so carefully that the result is considered a single structure.",
+   "old": [
+    "wp-midcon"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "nrhp": "79002029",
+   "claim": 4,
+   "tier": "C",
+   "text": "It is faced with white terra cotta and crowned with a copper roof.",
+   "old": [
+    "wp-midcon"
+   ],
+   "status": "E",
+   "note": "terra cotta facing stated; white and copper roof not",
+   "new_sources": [
+    {
+     "id": "nrhp-79002029",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/79002029_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "nrhp": "79002029",
+   "claim": 5,
+   "tier": "A",
+   "text": "The Cosden Building was built on the site of the first Tulsa schoolhouse, established as a mission in 1885 on Creek Indian land.",
+   "old": [
+    "wp-midcon"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "nrhp": "79002029",
+   "claim": 6,
+   "tier": "A",
+   "text": "It was designed by Kansas City architect Henry F. Hoit.",
+   "old": [
+    "wp-midcon"
+   ],
+   "status": "X",
+   "note": "nomination names the Kansas City firm (OCR 'Hoyt Price Barnes'), not Henry F. Hoit alone; check clean scan",
+   "new_sources": [
+    {
+     "id": "nrhp-79002029",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/79002029_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "nrhp": "79002029",
+   "claim": 7,
+   "tier": "A",
+   "text": "At 156 meters, it is the fourth-tallest building in Tulsa.",
+   "old": [
+    "wp-midcon"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "nrhp": "79002029",
+   "claim": 8,
+   "tier": "A",
+   "text": "The Cosden Building was listed on the National Register of Historic Places in 1979.",
+   "old": [
+    "wp-midcon"
+   ],
+   "status": "Y",
+   "note": "NRIS record",
+   "new_sources": [
+    {
+     "id": "nris-79002029",
+     "url": "https://npgallery.nps.gov/AssetDetail/NRIS/79002029",
+     "license": "NRIS record data (federal)"
+    }
+   ]
+  },
+  {
+   "place": "Atlas Life Building",
+   "nrhp": "09000358",
+   "claim": 0,
+   "tier": "D",
+   "text": "The Atlas Life Building was completed in 1922, and its four-story neon sign was installed in 1946.",
+   "old": [
+    "wp-atlas"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-09000358",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/09000358_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Atlas Life Building",
+   "nrhp": "09000358",
+   "claim": 1,
+   "tier": "D",
+   "text": "At the top is a cornice surmounted by a crouching statue of Atlas.",
+   "old": [
+    "wp-atlas"
+   ],
+   "status": "E",
+   "note": "Atlas figure; 'crouching' not stated",
+   "new_sources": [
+    {
+     "id": "nrhp-09000358",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/09000358_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Atlas Life Building",
+   "nrhp": "09000358",
+   "claim": 2,
+   "tier": "C",
+   "text": "Atlas Life Insurance Company was founded in Tulsa in 1918.",
+   "old": [
+    "wp-atlas"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-09000358",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/09000358_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Atlas Life Building",
+   "nrhp": "09000358",
+   "claim": 3,
+   "tier": "C",
+   "text": "The company's logo showed Atlas, a Titan of Greek mythology, carrying the world on his back.",
+   "old": [
+    "wp-atlas"
+   ],
+   "status": "E",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-09000358",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/09000358_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Atlas Life Building",
+   "nrhp": "09000358",
+   "claim": 4,
+   "tier": "C",
+   "text": "It is sandwiched between the Philtower and Mid-Continent Tower.",
+   "old": [
+    "wp-atlas"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-09000358",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/09000358_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Atlas Life Building",
+   "nrhp": "09000358",
+   "claim": 5,
+   "tier": "A",
+   "text": "It was designed by the firm Rush, Endacott and Rush.",
+   "old": [
+    "wp-atlas"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-09000358",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/09000358_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Atlas Life Building",
+   "nrhp": "09000358",
+   "claim": 6,
+   "tier": "A",
+   "text": "The company remained in business at this location until it was sold in 1991.",
+   "old": [
+    "wp-atlas"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-09000358",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/09000358_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Atlas Life Building",
+   "nrhp": "09000358",
+   "claim": 7,
+   "tier": "A",
+   "text": "It was added to the National Register of Historic Places on May 19, 2009.",
+   "old": [
+    "wp-atlas"
+   ],
+   "status": "Y",
+   "note": "NRIS record",
+   "new_sources": [
+    {
+     "id": "nris-09000358",
+     "url": "https://npgallery.nps.gov/AssetDetail/NRIS/09000358",
+     "license": "NRIS record data (federal)"
+    }
+   ]
+  },
+  {
+   "place": "Atlas Life Building",
+   "nrhp": "09000358",
+   "claim": 8,
+   "tier": "A",
+   "text": "It was converted to the Courtyard by Marriott Tulsa Downtown hotel in 2010.",
+   "old": [
+    "wp-atlas"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Pythian Building",
+   "nrhp": "82003703",
+   "claim": 0,
+   "tier": "D",
+   "text": "Two Tulsa oilmen began the Pythian Building in 1929 as offices topped by a ten-story hotel.",
+   "old": [
+    "wp-pythian"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Pythian Building",
+   "nrhp": "82003703",
+   "claim": 1,
+   "tier": "D",
+   "text": "During the Great Depression they stopped construction at the third floor, and in 1931 they sold it to the Knights of Pythias.",
+   "old": [
+    "wp-pythian"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Pythian Building",
+   "nrhp": "82003703",
+   "claim": 2,
+   "tier": "C",
+   "text": "Its architecture is a mix of the Art Deco styles Modern and Zig Zag.",
+   "old": [
+    "wp-pythian"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Pythian Building",
+   "nrhp": "82003703",
+   "claim": 3,
+   "tier": "C",
+   "text": "Its piers are decorated with back-to-back diamond patterns, a theme throughout the building.",
+   "old": [
+    "wp-pythian"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Pythian Building",
+   "nrhp": "82003703",
+   "claim": 4,
+   "tier": "C",
+   "text": "The roofline is colored with blue, burnt sienna and green terra cotta.",
+   "old": [
+    "wp-pythian"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Pythian Building",
+   "nrhp": "82003703",
+   "claim": 5,
+   "tier": "A",
+   "text": "The lobby ceiling appears to be a large skylight, but it is a large lighting fixture.",
+   "old": [
+    "wp-pythian"
+   ],
+   "status": "E",
+   "note": "etched 'skylight' glass mentioned; rest needs manual read",
+   "new_sources": [
+    {
+     "id": "nrhp-82003703",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82003703_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Pythian Building",
+   "nrhp": "82003703",
+   "claim": 6,
+   "tier": "A",
+   "text": "It was considered an extremely novel design at the time.",
+   "old": [
+    "wp-pythian"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Pythian Building",
+   "nrhp": "82003703",
+   "claim": 7,
+   "tier": "A",
+   "text": "The building was added to the National Register of Historic Places on January 21, 1982.",
+   "old": [
+    "wp-pythian"
+   ],
+   "status": "Y",
+   "note": "NRIS record",
+   "new_sources": [
+    {
+     "id": "nris-82003703",
+     "url": "https://npgallery.nps.gov/AssetDetail/NRIS/82003703",
+     "license": "NRIS record data (federal)"
+    }
+   ]
+  },
+  {
+   "place": "Mayo Hotel",
+   "nrhp": "80003303",
+   "claim": 0,
+   "tier": "D",
+   "text": "The Mayo Hotel opened in 1925 at 115 West 5th Street.",
+   "old": [
+    "wp-mayo"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-80003303",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003303_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mayo Hotel",
+   "nrhp": "80003303",
+   "claim": 1,
+   "tier": "D",
+   "text": "At the time the 600-room hotel was the tallest building in Oklahoma.",
+   "old": [
+    "wp-mayo"
+   ],
+   "status": "Y",
+   "note": "600 rooms, once tallest in Oklahoma",
+   "new_sources": [
+    {
+     "id": "nrhp-80003303",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003303_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mayo Hotel",
+   "nrhp": "80003303",
+   "claim": 2,
+   "tier": "C",
+   "text": "It was designed by architect George Winkler and financed by John D. and Cass A. Mayo.",
+   "old": [
+    "wp-mayo"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-80003303",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003303_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mayo Hotel",
+   "nrhp": "80003303",
+   "claim": 3,
+   "tier": "C",
+   "text": "Ceiling fans in each room and Tulsa's first running ice water made the hotel a haven from summer heat.",
+   "old": [
+    "wp-mayo"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-80003303",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003303_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mayo Hotel",
+   "nrhp": "80003303",
+   "claim": 4,
+   "tier": "C",
+   "text": "Visitors included President John F. Kennedy, Charles Lindbergh, Babe Ruth and Charlie Chaplin.",
+   "old": [
+    "wp-mayo"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-80003303",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003303_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mayo Hotel",
+   "nrhp": "80003303",
+   "claim": 5,
+   "tier": "A",
+   "text": "In 1951 the segregated hotel had its first black guest, after President Harry Truman phoned and asked that his daughter Margaret be allowed to bring her black maid.",
+   "old": [
+    "wp-mayo"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-80003303",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003303_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mayo Hotel",
+   "nrhp": "80003303",
+   "claim": 6,
+   "tier": "A",
+   "text": "She was still required to use the service elevator.",
+   "old": [
+    "wp-mayo"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-80003303",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003303_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Mayo Hotel",
+   "nrhp": "80003303",
+   "claim": 7,
+   "tier": "A",
+   "text": "In 1980, the hotel was listed on the National Register of Historic Places.",
+   "old": [
+    "wp-mayo"
+   ],
+   "status": "Y",
+   "note": "NRIS record",
+   "new_sources": [
+    {
+     "id": "nris-80003303",
+     "url": "https://npgallery.nps.gov/AssetDetail/NRIS/80003303",
+     "license": "NRIS record data (federal)"
+    }
+   ]
+  },
+  {
+   "place": "Mayo Hotel",
+   "nrhp": "80003303",
+   "claim": 8,
+   "tier": "A",
+   "text": "It closed in early 1981 for a renovation that had ceased by November 1981.",
+   "old": [
+    "wp-mayo"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Mayo Hotel",
+   "nrhp": "80003303",
+   "claim": 9,
+   "tier": "A",
+   "text": "Vacant for 20 years, the Mayo was purchased by John Snyder in June 2001 for $250,000.",
+   "old": [
+    "wp-mayo"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Mayo Hotel",
+   "nrhp": "80003303",
+   "claim": 10,
+   "tier": "A",
+   "text": "The hotel opened for business in late September 2009.",
+   "old": [
+    "wp-mayo"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "nrhp": "82003704",
+   "claim": 0,
+   "tier": "D",
+   "text": "Construction of the Cathedral of the Holy Family began May 23, 1912, and the Mass dedicating the church was on April 1, 1914.",
+   "old": [
+    "wp-holyfamily"
+   ],
+   "status": "E",
+   "note": "ground broken May 23, 1912, completed April 1914; dedication Mass date not found",
+   "new_sources": [
+    {
+     "id": "nrhp-82003704",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82003704_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "nrhp": "82003704",
+   "claim": 1,
+   "tier": "D",
+   "text": "It is the mother church of the Diocese of Tulsa.",
+   "old": [
+    "wp-holyfamily"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "nrhp": "82003704",
+   "claim": 2,
+   "tier": "C",
+   "text": "The parish chose architect J.P. Curtin of the Tulsa firm Curtin, Winkler, and Macdonald.",
+   "old": [
+    "wp-holyfamily"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "nrhp": "82003704",
+   "claim": 3,
+   "tier": "C",
+   "text": "Its stained glass windows based on the life of Christ were designed by Franz Meyer of Munich.",
+   "old": [
+    "wp-holyfamily"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "nrhp": "82003704",
+   "claim": 4,
+   "tier": "C",
+   "text": "Buildings at this site were listed on the National Register of Historic Places on February 11, 1982.",
+   "old": [
+    "wp-holyfamily"
+   ],
+   "status": "Y",
+   "note": "NRIS record",
+   "new_sources": [
+    {
+     "id": "nris-82003704",
+     "url": "https://npgallery.nps.gov/AssetDetail/NRIS/82003704",
+     "license": "NRIS record data (federal)"
+    }
+   ]
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "nrhp": "82003704",
+   "claim": 5,
+   "tier": "A",
+   "text": "Beginning in November 1897, the Rev. Charles Van Hulse visited Tulsa once a month to hold services in a private residence.",
+   "old": [
+    "wp-holyfamily"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "nrhp": "82003704",
+   "claim": 6,
+   "tier": "A",
+   "text": "The first church building was dedicated on September 10, 1899.",
+   "old": [
+    "wp-holyfamily"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "nrhp": "82003704",
+   "claim": 7,
+   "tier": "A",
+   "text": "In 1899, Mother Katharine Drexel provided funds to construct St. Theresa's Institute for Creek Indian Girls, later renamed Holy Family School.",
+   "old": [
+    "wp-holyfamily"
+   ],
+   "status": "U",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "nrhp": "76001576",
+   "claim": 0,
+   "tier": "D",
+   "text": "In 1836 the Lochapokas chose this oak tree, on a hill overlooking the Arkansas River, as the site of their council ground.",
+   "old": [
+    "wp-counciloak"
+   ],
+   "status": "E",
+   "note": "1836 site choice stated; 'Lochapoka' spelling not found in text layer",
+   "new_sources": [
+    {
+     "id": "nrhp-76001576",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/76001576_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "nrhp": "76001576",
+   "claim": 1,
+   "tier": "D",
+   "text": "The tree represents the founding of the modern city of Tulsa by the Lochapoka Tribal Town of the Creek Nation.",
+   "old": [
+    "wp-counciloak"
+   ],
+   "status": "E",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-76001576",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/76001576_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "nrhp": "76001576",
+   "claim": 2,
+   "tier": "C",
+   "text": "The Creeks had been forced to leave their homeland in the southeastern United States.",
+   "old": [
+    "wp-counciloak"
+   ],
+   "status": "X",
+   "note": "1975 form calls it a 'voluntary migration' from Alabama; claim (forced removal) needs a different source, e.g. NPS Trail of Tears",
+   "new_sources": [
+    {
+     "id": "nrhp-76001576",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/76001576_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "nrhp": "76001576",
+   "claim": 3,
+   "tier": "C",
+   "text": "They lit a new ceremonial fire using coals they had carried on their journey.",
+   "old": [
+    "wp-counciloak"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-76001576",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/76001576_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "nrhp": "76001576",
+   "claim": 4,
+   "tier": "C",
+   "text": "The grounds were used for tribal ceremonies, feasts and games until 1896.",
+   "old": [
+    "wp-counciloak"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-76001576",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/76001576_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "nrhp": "76001576",
+   "claim": 5,
+   "tier": "A",
+   "text": "By 1960 it seemed that the tree would be destroyed to create a parking lot.",
+   "old": [
+    "wp-counciloak"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "nrhp": "76001576",
+   "claim": 6,
+   "tier": "A",
+   "text": "Instead, the Creek Nation and several individuals bought the site and donated it to the City of Tulsa.",
+   "old": [
+    "wp-counciloak"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "nrhp": "76001576",
+   "claim": 7,
+   "tier": "A",
+   "text": "The tree was returned to the Muscogee (Creek) Nation in a ceremony on November 9, 2024.",
+   "old": [
+    "wp-counciloak"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "nrhp": "76001576",
+   "claim": 8,
+   "tier": "A",
+   "text": "The Creeks still hold an annual celebration of their arrival at this site on October 20.",
+   "old": [
+    "wp-counciloak"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "11th Street Bridge",
+   "nrhp": "96001488",
+   "claim": 8,
+   "tier": "A",
+   "text": "Engineers estimated that it would cost $15 million just to be made safe for pedestrians.",
+   "old": [
+    "wp-11th"
+   ],
+   "status": "N",
+   "note": "after 1996 form",
+   "new_sources": []
+  },
+  {
+   "place": "11th Street Bridge",
+   "nrhp": "96001488",
+   "claim": 9,
+   "tier": "A",
+   "text": "In 2008, the gates were locked to exclude all visitors.",
+   "old": [
+    "wp-11th"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Cities Service Station No. 8",
+   "nrhp": "11000080",
+   "claim": 0,
+   "tier": "D",
+   "text": "Cities Service, later known as Citgo, built this station at 1648 SW Boulevard in 1940.",
+   "old": [
+    "wp-cities8"
+   ],
+   "status": "E",
+   "note": "NRIS gives 1940 significant date; address and 'Citgo' not checked",
+   "new_sources": [
+    {
+     "id": "nris-11000080",
+     "url": "https://npgallery.nps.gov/AssetDetail/NRIS/11000080",
+     "license": "NRIS record data (federal)"
+    }
+   ]
+  },
+  {
+   "place": "Cities Service Station No. 8",
+   "nrhp": "11000080",
+   "claim": 1,
+   "tier": "D",
+   "text": "It is in the Modern Movement style and was listed on the National Register of Historic Places in 2011.",
+   "old": [
+    "wp-cities8"
+   ],
+   "status": "Y",
+   "note": "NRIS style 'Modern Movement'; 2011 listing",
+   "new_sources": [
+    {
+     "id": "nris-11000080",
+     "url": "https://npgallery.nps.gov/AssetDetail/NRIS/11000080",
+     "license": "NRIS record data (federal)"
+    }
+   ]
+  },
+  {
+   "place": "Riverside Studio",
+   "nrhp": "01000656",
+   "claim": 0,
+   "tier": "D",
+   "text": "Riverside Studio was built in 1928 as a house with a studio wing for a music teacher named Patti Adams Shriner.",
+   "old": [
+    "wp-riverside"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-01000656",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/01000656_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Riverside Studio",
+   "nrhp": "01000656",
+   "claim": 1,
+   "tier": "D",
+   "text": "It was designed by architect Bruce Goff in International Style.",
+   "old": [
+    "wp-riverside"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-01000656",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/01000656_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Riverside Studio",
+   "nrhp": "01000656",
+   "claim": 2,
+   "tier": "C",
+   "text": "It has a large, circular front window.",
+   "old": [
+    "wp-riverside"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-01000656",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/01000656_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Riverside Studio",
+   "nrhp": "01000656",
+   "claim": 3,
+   "tier": "C",
+   "text": "Since 1953, the Tulsa Spotlight Club has used the building to present the temperance melodrama The Drunkard.",
+   "old": [
+    "wp-riverside"
+   ],
+   "status": "E",
+   "note": "Tulsa Spotlight Club named as owner; 1953 and The Drunkard not found",
+   "new_sources": [
+    {
+     "id": "nrhp-01000656",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/01000656_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Riverside Studio",
+   "nrhp": "01000656",
+   "claim": 4,
+   "tier": "C",
+   "text": "The company claims it is the longest-running stage production in America.",
+   "old": [
+    "wp-riverside"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Riverside Studio",
+   "nrhp": "01000656",
+   "claim": 5,
+   "tier": "A",
+   "text": "Facing bankruptcy during the Great Depression, Shriner lost ownership of the building in 1933.",
+   "old": [
+    "wp-riverside"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Riverside Studio",
+   "nrhp": "01000656",
+   "claim": 6,
+   "tier": "A",
+   "text": "Actor Richard Mansfield Dickinson bought it for $2,500 in 1941.",
+   "old": [
+    "wp-riverside"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Riverside Studio",
+   "nrhp": "01000656",
+   "claim": 7,
+   "tier": "A",
+   "text": "Goff commissioned nine murals from Oklahoma artist Olinka Hrdy.",
+   "old": [
+    "wp-riverside"
+   ],
+   "status": "X",
+   "note": "nomination says four murals by Olinka Hrdy in the recital hall (now lost), not nine",
+   "new_sources": [
+    {
+     "id": "nrhp-01000656",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/01000656_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Riverside Studio",
+   "nrhp": "01000656",
+   "claim": 8,
+   "tier": "A",
+   "text": "It was listed on the National Register of Historic Places in 2001.",
+   "old": [
+    "wp-riverside"
+   ],
+   "status": "Y",
+   "note": "NRIS record",
+   "new_sources": [
+    {
+     "id": "nris-01000656",
+     "url": "https://npgallery.nps.gov/AssetDetail/NRIS/01000656",
+     "license": "NRIS record data (federal)"
+    }
+   ]
+  },
+  {
+   "place": "Webster High School",
+   "nrhp": "100006632",
+   "claim": 0,
+   "tier": "D",
+   "text": "Daniel Webster High School opened in 1938 in the West Tulsa section of the city.",
+   "old": [
+    "wp-webster"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Webster High School",
+   "nrhp": "100006632",
+   "claim": 1,
+   "tier": "D",
+   "text": "It is housed in a PWA-style Art Deco building.",
+   "old": [
+    "wp-webster"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Webster High School",
+   "nrhp": "100006632",
+   "claim": 2,
+   "tier": "C",
+   "text": "It was designed by architects Arthur M. Atkinson, John Duncan Forsyth, Raymond Kerr, and William H. Wolaver.",
+   "old": [
+    "wp-webster"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Webster High School",
+   "nrhp": "100006632",
+   "claim": 3,
+   "tier": "C",
+   "text": "The singer Patti Page is among its notable alumni.",
+   "old": [
+    "wp-webster"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Webster High School",
+   "nrhp": "100006632",
+   "claim": 4,
+   "tier": "C",
+   "text": "In 2021, the school was placed on the National Historic Registry.",
+   "old": [
+    "wp-webster"
+   ],
+   "status": "Y",
+   "note": "NRIS record",
+   "new_sources": [
+    {
+     "id": "nris-100006632",
+     "url": "https://npgallery.nps.gov/AssetDetail/NRIS/100006632",
+     "license": "NRIS record data (federal)"
+    }
+   ]
+  },
+  {
+   "place": "Webster High School",
+   "nrhp": "100006632",
+   "claim": 5,
+   "tier": "A",
+   "text": "The main building contains 15 classrooms, two cafeterias, and a 400-seat auditorium.",
+   "old": [
+    "wp-webster"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Webster High School",
+   "nrhp": "100006632",
+   "claim": 6,
+   "tier": "A",
+   "text": "Both buildings have exterior walls of brick trimmed with stone.",
+   "old": [
+    "wp-webster"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Will Rogers High School",
+   "nrhp": "07000918",
+   "claim": 0,
+   "tier": "D",
+   "text": "Will Rogers High School was built by Tulsa Public Schools in 1939 using WPA workers.",
+   "old": [
+    "wp-willrogers"
+   ],
+   "status": "E",
+   "note": "PWA grant project; 'WPA workers' not confirmed (nomination cites PWA)",
+   "new_sources": [
+    {
+     "id": "nrhp-07000918",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/07000918_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Will Rogers High School",
+   "nrhp": "07000918",
+   "claim": 1,
+   "tier": "D",
+   "text": "The National Park Service has stated that it is one of the best examples of Art Deco high school architecture in the United States.",
+   "old": [
+    "wp-willrogers"
+   ],
+   "status": "E",
+   "note": "the statement is in the consultant-written nomination; reword attribution away from 'the National Park Service has stated'",
+   "new_sources": [
+    {
+     "id": "nrhp-07000918",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/07000918_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Will Rogers High School",
+   "nrhp": "07000918",
+   "claim": 2,
+   "tier": "C",
+   "text": "It was named for the humorist Will Rogers, who died in 1935 along with Wiley Post in a plane crash.",
+   "old": [
+    "wp-willrogers"
+   ],
+   "status": "E",
+   "note": "named for Will Rogers; Wiley Post crash not stated",
+   "new_sources": [
+    {
+     "id": "nrhp-07000918",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/07000918_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Will Rogers High School",
+   "nrhp": "07000918",
+   "claim": 3,
+   "tier": "C",
+   "text": "Novelist S. E. Hinton wrote The Outsiders in her junior year at Rogers.",
+   "old": [
+    "wp-willrogers"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Will Rogers High School",
+   "nrhp": "07000918",
+   "claim": 4,
+   "tier": "C",
+   "text": "The building was added to the National Register of Historic Places on September 6, 2007.",
+   "old": [
+    "wp-willrogers"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-07000918",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/07000918_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Will Rogers High School",
+   "nrhp": "07000918",
+   "claim": 5,
+   "tier": "A",
+   "text": "It was designed by Joseph R. Koberling, Jr. and Leon B. Senter.",
+   "old": [
+    "wp-willrogers"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-07000918",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/07000918_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Will Rogers High School",
+   "nrhp": "07000918",
+   "claim": 6,
+   "tier": "A",
+   "text": "The school board received a grant from the federal Public Works Administration on October 22, 1936.",
+   "old": [
+    "wp-willrogers"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-07000918",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/07000918_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Will Rogers High School",
+   "nrhp": "07000918",
+   "claim": 7,
+   "tier": "A",
+   "text": "The students are known as the Ropers, and the school's symbol is based upon the branding iron used by the Rogers family.",
+   "old": [
+    "wp-willrogers"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Will Rogers High School",
+   "nrhp": "07000918",
+   "claim": 8,
+   "tier": "A",
+   "text": "The musician Leon Russell is among its alumni.",
+   "old": [
+    "wp-willrogers"
+   ],
+   "status": "N",
+   "note": "",
+   "new_sources": []
+  },
+  {
+   "place": "Bridge No. 18 at Rock Creek",
+   "nrhp": "95000031",
+   "claim": 5,
+   "tier": "A",
+   "text": "The structure is 18 feet wide and 120 feet in length.",
+   "old": [
+    "wp-rockcreek"
+   ],
+   "status": "Y",
+   "note": "",
+   "new_sources": [
+    {
+     "id": "nrhp-95000031",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/95000031_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Bridge No. 18 at Rock Creek",
+   "nrhp": "95000031",
+   "claim": 6,
+   "tier": "A",
+   "text": "It was built by Creek County, although sources differ as to whether this was in 1921 or 1924.",
+   "old": [
+    "wp-rockcreek"
+   ],
+   "status": "E",
+   "note": "county construction stated; check the 1921/1924 wording",
+   "new_sources": [
+    {
+     "id": "nrhp-95000031",
+     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/95000031_text",
+     "license": "Facts only; see preparer for copyright of the wording"
+    }
+   ]
+  },
+  {
+   "place": "Bridge No. 18 at Rock Creek",
+   "nrhp": "95000031",
+   "claim": 7,
+   "tier": "A",
+   "text": "For the 2026 centennial of Route 66, the State provided a $2 million grant to rehabilitate the bridge for pedestrian use.",
+   "old": [
+    "wp-rockcreek"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  },
+  {
+   "place": "Bridge No. 18 at Rock Creek",
+   "nrhp": "95000031",
+   "claim": 8,
+   "tier": "A",
+   "text": "It was closed completely to vehicles in 2023 and reopened to pedestrians in 2026.",
+   "old": [
+    "wp-rockcreek"
+   ],
+   "status": "N",
+   "note": "after form",
+   "new_sources": []
+  }
+ ]
+}
