@@ -36,3 +36,26 @@ def test_tulsa_v2_has_no_copying_or_unknown_sources():
     assert len(res) > 100
     bad = [(r["place"], r["claim"], r["problems"]) for r in res if r["problems"]]
     assert bad == []
+
+
+def test_okc_clinton_passes_fact_check():
+    res = check_area(ROOT / "content/okc-clinton")
+    assert len(res) > 100
+    bad = [(r["place"], r["claim"], r["problems"]) for r in res if r["problems"]]
+    assert bad == []
+
+
+def test_cached_nomination_text_is_used_and_protected(tmp_path):
+    import json
+    (tmp_path / ".cache").mkdir()
+    (tmp_path / ".cache" / "nom.txt").write_text("The depot was built in 1907 by the railroad company for the town.")
+    (tmp_path / "sources.json").write_text(json.dumps({"sources": [
+        {"id": "nom", "license": "Facts only", "kind": "nomination", "url": "x"}]}))
+    (tmp_path / "stories.json").write_text(json.dumps({"stories": [{"name": "Depot", "claims": [
+        ["D", "It went up in 1907.", ["nom"], ""],
+        ["D", "It went up in 1908.", ["nom"], ""],
+        ["C", "It was built in 1907 by the railroad company.", ["nom"], ""]]}]}))
+    res = check_area(tmp_path)
+    assert res[0]["problems"] == [] and "needs_evidence" not in res[0]["notes"]
+    assert "1908" in res[1]["problems"][0]
+    assert any("copies" in p for p in res[2]["problems"])
