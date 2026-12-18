@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Route 66 car audio test</title>
+<meta name="claude:search" content="A phone test page that plays narrated Route 66 Tulsa history stories back to back, to check how story audio behaves when a navigation app speaks over it in the car. Large play controls, a story list and a short checklist of what to listen for.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111,#eef1f4);--line:light-dark(#e3e6ea,#262c35);--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--blue);color:#fff;padding:28px 16px 22px}
+header h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0 0 8px;font-weight:800}
+header p{margin:0;max-width:62ch}
+main{max-width:760px;margin:0 auto;padding:16px}
+.player{display:grid;gap:12px;padding:18px 0;border-bottom:4px solid var(--amber)}
+.now{font-size:22px;font-weight:800;line-height:1.2}
+.bar{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--amber)}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 17px Figtree,system-ui,sans-serif;min-height:48px;padding:0 18px;border:0;border-radius:8px;background:var(--line);color:var(--ink);cursor:pointer}
+button.go{background:var(--green);color:#fff}button.stop{background:var(--red);color:#fff}
+button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+h2{font-size:20px;margin:28px 0 8px}
+ol.steps{padding-left:22px}ol.steps li{margin:6px 0}
+ul.list{list-style:none;padding:0;margin:0}
+ul.list li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
+ul.list li.on{color:var(--blue);font-weight:700}
+.small{font-size:14px;opacity:.8}
+</style></head><body>
+<header><h1>Car audio test</h1><p>Plays 27 narrated Tulsa stories back to back (18 minutes, one track). Start it, switch to Google Maps or Waze, start navigation, and listen to what happens when the map speaks.</p></header>
+<main>
+<section class="player">
+<div class="now" id="now">Ready</div>
+<div class="bar"><i id="prog"></i></div>
+<div class="row"><button class="go" id="play">Play all</button><button id="pause">Pause</button><button id="next">Next story</button><button class="stop" id="stop">Stop</button></div>
+<div class="small" id="msg">Open this page in Safari or Chrome, not inside the Claude app, so audio keeps playing when you switch apps.</div>
+</section>
+<h2>What to note in the car</h2>
+<ol class="steps">
+<li>Connect the phone to CarPlay or Android Auto. Does the story come out of the car speakers?</li>
+<li>Start Google Maps navigation with a turn soon. When the map speaks, is the story lowered, paused, or talked over?</li>
+<li>After the prompt, does the story resume by itself? Does it resume where it stopped?</li>
+<li>Repeat with Waze and Apple Maps, and with the screen locked.</li>
+<li>Try Google Maps' setting for playing voice over Bluetooth on and off.</li>
+</ol>
+<p class="small">This page cannot test location triggers: browsers stop location in the background. The Expo test app in the repo does that part. Voice: Kokoro-82M, open source, Apache-2.0. Stories are unreviewed drafts.</p>
+<h2>Stories</h2>
+<ul class="list" id="list"></ul>
+</main>
+<script>
+{
+const S=[{"name": "Sinclair Service Station", "start": 0.0, "seconds": 36.2}, {"name": "Casa Loma Hotel", "start": 40.22, "seconds": 36.2}, {"name": "Circle Cinema Theatre", "start": 80.41, "seconds": 35.5}, {"name": "Tulsa Fire Alarm Building", "start": 119.9, "seconds": 41.8}, {"name": "Vickery Phillips 66 Station", "start": 165.68, "seconds": 46.9}, {"name": "Blue Dome Historic District", "start": 216.53, "seconds": 41.5}, {"name": "Greenwood District", "start": 262.05, "seconds": 47.8}, {"name": "Mount Zion Baptist Church", "start": 313.76, "seconds": 42.4}, {"name": "Small Hotel", "start": 360.12, "seconds": 32.4}, {"name": "Meharry Drug Co.", "start": 396.49, "seconds": 25.5}, {"name": "Cain's Ballroom", "start": 426.0, "seconds": 37.7}, {"name": "Tulsa Theater", "start": 467.72, "seconds": 39.1}, {"name": "Boston Avenue Methodist Church", "start": 510.82, "seconds": 36.1}, {"name": "Philtower Building", "start": 550.92, "seconds": 34.3}, {"name": "Philcade Building", "start": 589.26, "seconds": 33.7}, {"name": "Mid-Continent Tower", "start": 626.94, "seconds": 38.1}, {"name": "Atlas Life Building", "start": 669.02, "seconds": 29.3}, {"name": "Pythian Building", "start": 702.34, "seconds": 33.9}, {"name": "Mayo Hotel", "start": 740.27, "seconds": 34.1}, {"name": "Holy Family Cathedral", "start": 778.35, "seconds": 39.0}, {"name": "Creek Council Oak Tree", "start": 821.33, "seconds": 37.7}, {"name": "11th Street Bridge", "start": 863.07, "seconds": 43.2}, {"name": "Cities Service Station No. 8", "start": 910.18, "seconds": 19.9}, {"name": "Riverside Studio", "start": 934.17, "seconds": 29.3}, {"name": "Webster High School", "start": 967.5, "seconds": 27.9}, {"name": "Will Rogers High School", "start": 999.45, "seconds": 39.3}, {"name": "Bridge No. 18 at Rock Creek", "start": 1042.74, "seconds": 34.6}];
+const a=new Audio('all.mp3');a.preload='auto';
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cur=()=>{let k=0;S.forEach((s,j)=>{if(a.currentTime>=s.start-0.2)k=j});return k};
+let shown=-1;
+function draw(){const k=cur();shown=k;$('now').textContent=a.paused&&a.currentTime===0?'Ready':S[k].name;
+ $('list').innerHTML=S.map((s,j)=>`<li data-k="${j}" class="${j===k&&!a.paused?'on':''}"><span>${esc(s.name)}</span><span class="small">${Math.round(s.seconds)} s</span></li>`).join('');
+ if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:S[k].name,artist:'Route 66 test',album:'Tulsa'})}}
+async function play(k){if(k!==undefined)a.currentTime=S[(k+S.length)%S.length].start;try{await a.play();$('msg').textContent='Playing. Now switch to your navigation app.'}catch(e){$('msg').textContent='The browser blocked playback: tap Play again.'}draw()}
+a.addEventListener('timeupdate',()=>{$('prog').style.width=(a.duration?a.currentTime/a.duration*100:0)+'%';if(cur()!==shown)draw()});
+a.addEventListener('pause',draw);a.addEventListener('play',draw);
+$('play').addEventListener('click',()=>play());
+$('pause').addEventListener('click',()=>a.pause());
+$('next').addEventListener('click',()=>play(cur()+1));
+$('stop').addEventListener('click',()=>{a.pause();a.currentTime=0;draw()});
+$('list').addEventListener('click',e=>{const li=e.target.closest('li');if(li)play(+li.dataset.k)});
+if('mediaSession' in navigator){navigator.mediaSession.setActionHandler('nexttrack',()=>play(cur()+1));navigator.mediaSession.setActionHandler('play',()=>play());navigator.mediaSession.setActionHandler('pause',()=>a.pause())}
+draw();
+}
+</script></body></html>
