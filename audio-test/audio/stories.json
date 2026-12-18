@@ -1,0 +1,248 @@
+{
+ "voice": "Kokoro-82M am_michael (Apache-2.0), tiers D+C",
+ "stories": [
+  {
+   "id": "wd:Q55757615",
+   "name": "Sinclair Service Station",
+   "lat": 36.148023172,
+   "lon": -95.937909839,
+   "audio": "story-00.mp3",
+   "text": "Sinclair Service Station. The Sinclair Service Station at 3501 E. 11th St. was built in 1929. The station is located on the original U.S. Route 66. Its NRHP nomination calls it an excellent example of a Spanish Eclectic service station. The station consists of three parts: the office, the covered gas pump area, and an attached double-bay service garage. It was listed on the National Register of Historic Places in 1996.",
+   "seconds": 36.2
+  },
+  {
+   "id": "wd:Q119240964",
+   "name": "Casa Loma Hotel",
+   "lat": 36.14778,
+   "lon": -95.95278,
+   "audio": "story-01.mp3",
+   "text": "Casa Loma Hotel. The Casa Loma Hotel at 2630 E. Eleventh St. was built in 1927. It became the first full-service hotel on Route 66 in Tulsa when Route 66 was realigned to run along 11th Street in 1932. It was built by Max Campbell in Spanish Mission style. It had retail spaces on the first floor and hotel rooms with in-room baths on the second. It is also known as the Max W. Campbell Building or the Campbell Hotel.",
+   "seconds": 36.2
+  },
+  {
+   "id": "wd:Q43189600",
+   "name": "Circle Cinema Theatre",
+   "lat": 36.1595596,
+   "lon": -95.9582842,
+   "audio": "story-02.mp3",
+   "text": "Circle Cinema Theatre. Circle Cinema opened as The Circle Theatre on July 15, 1928, as a single-screen silent picture house. It is the city's oldest movie theater. The cinema was built on the 1926-1932 alignment of U.S. Route 66. Its opening night show was the Warner Bros. film Across the Pacific. The building was featured in the opening scene of the 1983 Francis Ford Coppola film The Outsiders.",
+   "seconds": 35.5
+  },
+  {
+   "id": "wd:Q7852333",
+   "name": "Tulsa Fire Alarm Building",
+   "lat": 36.149869,
+   "lon": -95.978728,
+   "audio": "story-03.mp3",
+   "text": "Tulsa Fire Alarm Building. The Tulsa Fire Alarm Building was built in 1931 and served as the central reporting station for the Tulsa Fire Department. It was designed by architect Frederick V. Kershner and inspired by Mayan temple design. Fires were reported from alarm boxes spread around town to this building. The firemen in this building would alert the fire station closest to the fire. A recurring theme on the front facade is a double-headed dragon. The frieze over the front door depicts a half-naked male figure holding Gamewell alarm tape, flanked by two helmeted firefighters.",
+   "seconds": 41.8
+  },
+  {
+   "id": "wd:Q139265205",
+   "name": "Vickery Phillips 66 Station",
+   "lat": 36.15189,
+   "lon": -95.98499,
+   "audio": "story-04.mp3",
+   "text": "Vickery Phillips 66 Station. In 1931 Phillips Petroleum Company replaced a two-story home at Sixth and Elgin Streets with a gas station. Phillips built it in the Cotswold Cottage design, which the company used throughout the country. In 1926, Second Street was designated as U.S. Route 66. Each station had a central chimney and was painted a distinctive dark green with orange and blue trim. By 1943, it became the Victory V W Phillips 66, a name that hinted at the new lessee, V.W. Vickery. In 1946 the name changed from the Victory Station to the Vickery Phillips 66 Station.",
+   "seconds": 46.9
+  },
+  {
+   "id": "wd:Q117455403",
+   "name": "Blue Dome Historic District",
+   "lat": 36.15451,
+   "lon": -95.98469,
+   "audio": "story-05.mp3",
+   "text": "Blue Dome Historic District. The district is named for the Art Deco-style Blue Dome Building at 318 E. 2nd Street, a former Gulf Oil gas station and auto garage. East Second Street was designated in 1926 to be the official route of Route 66. The district was listed on the National Register of Historic Places in 2016. It is a seventeen block area of commercial, industrial, and mixed-use buildings just east of the downtown business area. The Santa Fe built a large freight depot and rail yard in the district in 1918.",
+   "seconds": 41.5
+  },
+  {
+   "id": "wd:Q3116157",
+   "name": "Greenwood District",
+   "lat": 36.1617,
+   "lon": -95.9866,
+   "audio": "story-06.mp3",
+   "text": "Greenwood District. Greenwood Avenue, the heart of the Greenwood District, was called Black Wall Street. In 1921 the Greenwood District lay in ruins after the worst racial violence in American history. Black Wall Street had nightclubs, hotels, caf\u00e9s, newspapers, movie theaters, doctors' and lawyers' offices, and grocery stores. During eighteen hours on May 31 and June 1, 1921, more than one thousand homes and businesses were destroyed. Credible estimates of deaths range from fifty to three hundred. Tulsa's African Americans rebuilt the district, which by 1942 had 242 Black-owned and Black-operated business establishments.",
+   "seconds": 47.8
+  },
+  {
+   "id": "wd:Q14708609",
+   "name": "Mount Zion Baptist Church",
+   "lat": 36.1644,
+   "lon": -95.99,
+   "audio": "story-07.mp3",
+   "text": "Mount Zion Baptist Church. The first service in the new Mount Zion Baptist Church building was held on April 4, 1921. During the Tulsa Race Massacre, the new church was deliberately burned by a mob of white men. Reverend R. A. Whitaker led a campaign that raised $42,000, and a local Jewish contractor offered an unsecured loan of $50,000. The mob had heard a rumor that the building was used to store rifles. No evidence of such storage ever surfaced. The building was a total loss, and the insurance policy eliminated coverage for damages due to riot.",
+   "seconds": 42.4
+  },
+  {
+   "id": "nps-greenbook:747",
+   "name": "Small Hotel",
+   "lat": 36.15993200032473,
+   "lon": -95.9858520000133,
+   "audio": "story-08.mp3",
+   "text": "Small Hotel. The Small Hotel at 615 E. Archer St. in Tulsa was listed in the Green Book. Its years of operation were 1930-1963. The Green Book was an annual travel guide published from 1936 to 1964 by Victor H. Green. It was intended to provide Black travelers with lodging, dining, and other information necessary to stay safe during the era of segregation.",
+   "seconds": 32.4
+  },
+  {
+   "id": "nps-greenbook:740",
+   "name": "Meharry Drug Co.",
+   "lat": 36.15985144899622,
+   "lon": -95.98603556265677,
+   "audio": "story-09.mp3",
+   "text": "Meharry Drug Co.. Meharry Drug Co. at 101 Greenwood in Tulsa was listed in the Green Book. Its years of operation were 1939-1947. The Green Book was an annual travel guide published from 1936 to 1964 by Victor H. Green. Greenwood Avenue, the heart of the Greenwood District, was called Black Wall Street.",
+   "seconds": 25.5
+  },
+  {
+   "id": "wd:Q5017561",
+   "name": "Cain's Ballroom",
+   "lat": 36.160683,
+   "lon": -95.993142,
+   "audio": "story-10.mp3",
+   "text": "Cain's Ballroom. Cain's Ballroom was built in 1924 by W. Tate Brady as his garage. It was during his performances at the Cain's that Bob Wills popularized the Western swing genre. The building was purchased in 1930 by Madison W. Daddy Cain to serve as Cain's Dance Academy. In the 1930s and 40s it offered dance lessons for ten cents. His first concert at the Cain's was on New Year's Night in 1935, and Wills performed there regularly until 1943.",
+   "seconds": 37.7
+  },
+  {
+   "id": "wd:Q4955223",
+   "name": "Tulsa Theater",
+   "lat": 36.157919,
+   "lon": -95.995147,
+   "audio": "story-11.mp3",
+   "text": "Tulsa Theater. The Tulsa Theater was completed in 1914 by The City of Tulsa as a municipal auditorium and convention hall. The building was used as a detention center during the 1921 Tulsa race massacre. When it opened, it was billed as the largest hall between Kansas City and Houston. The theater hosted traveling opera productions, including Carmen starring Mary Garden in October 1916. According to a local legend, the building is haunted by the ghost of Enrico Caruso, who performed there in 1920.",
+   "seconds": 39.1
+  },
+  {
+   "id": "wd:Q4947741",
+   "name": "Boston Avenue Methodist Church",
+   "lat": 36.143889,
+   "lon": -95.984444,
+   "audio": "story-12.mp3",
+   "text": "Boston Avenue Methodist Church. The Boston Avenue Church has a 225-foot tower and was designated a National Historic Landmark in 1999. Art teacher Adah Robinson sketched the original ideas, and her former student Bruce Goff came up with the design. At the top of the tower is a stylized sculpture of two hands raised upward in prayer. Above the south entrance are the equestrian Circuit Riders, statues of the early Methodists. There is still some debate over who was more responsible for the building.",
+   "seconds": 36.1
+  },
+  {
+   "id": "wd:Q3381275",
+   "name": "Philtower Building",
+   "lat": 36.151944,
+   "lon": -95.988611,
+   "audio": "story-13.mp3",
+   "text": "Philtower Building. The Philtower Building was completed in 1928 and financed by oilman Waite Phillips. A notable feature is the illuminated, sloping tiled roof. It was designed by Edward Buehler Delk and is an example of neo-Gothic and art deco architecture. In 1941, Phillips deeded the Philtower Building to the Boy Scouts of America, and its income helped support Philmont. The office on the 21st floor that was used by Waite Phillips has been preserved.",
+   "seconds": 34.3
+  },
+  {
+   "id": "wd:Q18156803",
+   "name": "Philcade Building",
+   "lat": 36.151496,
+   "lon": -95.988662,
+   "audio": "story-14.mp3",
+   "text": "Philcade Building. The Philcade Building was designed by Leon B. Senter for oilman Waite Phillips and completed in 1931. It is noted for its Art Deco zigzag style architecture. The Philcade was designed to complement the Philtower Building directly across 5th Street. Phillips originally planned it to be six stories tall, then nine, and finally 13 stories. A penthouse added in 1937 was designed to be a private residence for Waite Phillips and his wife.",
+   "seconds": 33.7
+  },
+  {
+   "id": "wd:Q6840691",
+   "name": "Mid-Continent Tower",
+   "lat": 36.152603,
+   "lon": -95.989006,
+   "audio": "story-15.mp3",
+   "text": "Mid-Continent Tower. The Mid-Continent Tower started out as the 16-story Cosden Building, built for oil baron Joshua Cosden in 1918. In 1984 a new 20-story tower was cantilevered over it, bringing the total number of floors to 36. The tower appears to rest on the Cosden Building, but it is supported by an addition built onto the east side. The architects of the addition matched the original so carefully that the result is considered a single structure. It is faced with white terra cotta and crowned with a copper roof.",
+   "seconds": 38.1
+  },
+  {
+   "id": "wd:Q4816823",
+   "name": "Atlas Life Building",
+   "lat": 36.152222,
+   "lon": -95.988889,
+   "audio": "story-16.mp3",
+   "text": "Atlas Life Building. The Atlas Life Building was completed in 1922, and its four-story neon sign was installed in 1946. At the top is a cornice surmounted by a crouching statue of Atlas. Atlas Life Insurance Company was founded in Tulsa in 1918. The company's logo showed Atlas, a Titan of Greek mythology, carrying the world on his back. It is sandwiched between the Philtower and Mid-Continent Tower.",
+   "seconds": 29.3
+  },
+  {
+   "id": "wd:Q60785257",
+   "name": "Pythian Building",
+   "lat": 36.1514,
+   "lon": -95.9911,
+   "audio": "story-17.mp3",
+   "text": "Pythian Building. Two Tulsa oilmen began the Pythian Building in 1929 as offices topped by a ten-story hotel. During the Great Depression they stopped construction at the third floor, and in 1931 they sold it to the Knights of Pythias. Its architecture is a mix of the Art Deco styles Modern and Zig Zag. Its piers are decorated with back-to-back diamond patterns, a theme throughout the building. The roofline is colored with blue, burnt sienna and green terra cotta.",
+   "seconds": 33.9
+  },
+  {
+   "id": "wd:Q6797525",
+   "name": "Mayo Hotel",
+   "lat": 36.15094,
+   "lon": -95.99214,
+   "audio": "story-18.mp3",
+   "text": "Mayo Hotel. The Mayo Hotel opened in 1925 at 115 West 5th Street. At the time the 600-room hotel was the tallest building in Oklahoma. It was designed by architect George Winkler and financed by John D. and Cass A. Mayo. Ceiling fans in each room and Tulsa's first running ice water made the hotel a haven from summer heat. Visitors included President John F. Kennedy, Charles Lindbergh, Babe Ruth and Charlie Chaplin.",
+   "seconds": 34.1
+  },
+  {
+   "id": "wd:Q5885411",
+   "name": "Holy Family Cathedral",
+   "lat": 36.147778,
+   "lon": -95.99,
+   "audio": "story-19.mp3",
+   "text": "Holy Family Cathedral. Construction of the Cathedral of the Holy Family began May 23, 1912, and the Mass dedicating the church was on April 1, 1914. It is the mother church of the Diocese of Tulsa. The parish chose architect J.P. Curtin of the Tulsa firm Curtin, Winkler, and Macdonald. Its stained glass windows based on the life of Christ were designed by Franz Meyer of Munich. Buildings at this site were listed on the National Register of Historic Places on February 11, 1982.",
+   "seconds": 39.0
+  },
+  {
+   "id": "wd:Q19866514",
+   "name": "Creek Council Oak Tree",
+   "lat": 36.1362,
+   "lon": -95.9901,
+   "audio": "story-20.mp3",
+   "text": "Creek Council Oak Tree. In 1836 the Lochapokas chose this oak tree, on a hill overlooking the Arkansas River, as the site of their council ground. The tree represents the founding of the modern city of Tulsa by the Lochapoka Tribal Town of the Creek Nation. The Creeks had been forced to leave their homeland in the southeastern United States. They lit a new ceremonial fire using coals they had carried on their journey. The grounds were used for tribal ceremonies, feasts and games until 1896.",
+   "seconds": 37.7
+  },
+  {
+   "id": "wd:Q4547986",
+   "name": "11th Street Bridge",
+   "lat": 36.142946,
+   "lon": -96.004651,
+   "audio": "story-21.mp3",
+   "text": "11th Street Bridge. The 11th Street Arkansas River Bridge is the first major multi-span concrete bridge in Oklahoma. As the primary crossing over the Arkansas River, the bridge was a major factor in defining the path of Route 66 through Tulsa. It was built by the Missouri Valley Bridge and Iron Company for $180,000, with 18 spans. At 1,470 feet long, it was one of the longest concrete structures in the Midwest. Tulsan Cyrus Avery was involved with construction of the bridge and became a strong proponent of a route from Chicago to Los Angeles through Tulsa.",
+   "seconds": 43.2
+  },
+  {
+   "id": "wd:Q55757611",
+   "name": "Cities Service Station No. 8",
+   "lat": 36.13805556,
+   "lon": -96.00722222,
+   "audio": "story-22.mp3",
+   "text": "Cities Service Station No. 8. Cities Service, later known as Citgo, built this station at 1648 SW Boulevard in 1940. It is in the Modern Movement style and was listed on the National Register of Historic Places in 2011.",
+   "seconds": 19.9
+  },
+  {
+   "id": "wd:Q7338618",
+   "name": "Riverside Studio",
+   "lat": 36.112222,
+   "lon": -95.996389,
+   "audio": "story-23.mp3",
+   "text": "Riverside Studio. Riverside Studio was built in 1928 as a house with a studio wing for a music teacher named Patti Adams Shriner. It was designed by architect Bruce Goff in International Style. It has a large, circular front window. Since 1953, the Tulsa Spotlight Club has used the building to present the temperance melodrama The Drunkard. The company claims it is the longest-running stage production in America.",
+   "seconds": 29.3
+  },
+  {
+   "id": "wd:Q7978929",
+   "name": "Webster High School",
+   "lat": 36.105524,
+   "lon": -96.014238,
+   "audio": "story-24.mp3",
+   "text": "Webster High School. Daniel Webster High School opened in 1938 in the West Tulsa section of the city. It is housed in a PWA-style Art Deco building. It was designed by architects Arthur M. Atkinson, John Duncan Forsyth, Raymond Kerr, and William H. Wolaver. The singer Patti Page is among its notable alumni. In 2021, the school was placed on the National Historic Registry.",
+   "seconds": 27.9
+  },
+  {
+   "id": "wd:Q8003051",
+   "name": "Will Rogers High School",
+   "lat": 36.153833,
+   "lon": -95.933272,
+   "audio": "story-25.mp3",
+   "text": "Will Rogers High School. Will Rogers High School was built by Tulsa Public Schools in 1939 using WPA workers. The National Park Service has stated that it is one of the best examples of Art Deco high school architecture in the United States. It was named for the humorist Will Rogers, who died in 1935 along with Wiley Post in a plane crash. Novelist S. E. Hinton wrote The Outsiders in her junior year at Rogers. The building was added to the National Register of Historic Places on September 6, 2007.",
+   "seconds": 39.3
+  },
+  {
+   "id": "wd:Q125342099",
+   "name": "Bridge No. 18 at Rock Creek",
+   "lat": 35.9937263,
+   "lon": -96.1364856,
+   "audio": "story-26.mp3",
+   "text": "Bridge No. 18 at Rock Creek. Bridge 18 at Rock Creek is a Parker through truss bridge, and unusual for a steel truss bridge, it has brick decking. It became part of Route 66 in 1926. Constructed in 1924, it served as part of the old Ozark Trail. The bridge served Route 66 until the construction of a new alignment in 1952. The bridge was listed in the National Register of Historic Places in 1995.",
+   "seconds": 34.6
+  }
+ ]
+}
