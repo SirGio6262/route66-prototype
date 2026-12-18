@@ -13,41 +13,65 @@ K = 111320.0
 def dist(a, b):
     kx = K*math.cos(math.radians((a[1]+b[1])/2)); return math.hypot((a[0]-b[0])*kx, (a[1]-b[1])*K)
 
-# --- route: Douglas-Peucker simplify to 12 m
-# route_raw.json comes from route2.py (needs the NPS corridor download); the simplified result is committed
-raw = json.load(open('route_raw.json')) if Path('route_raw.json').exists() else json.load(open('route_simplified.json'))
-def dp(pts, eps):
-    if len(pts) < 3: return pts
-    a, b = pts[0], pts[-1]; kx = K*math.cos(math.radians(a[1]))
-    vx, vy = (b[0]-a[0])*kx, (b[1]-a[1])*K; L = math.hypot(vx, vy) or 1e-9
-    dm, idx = 0, 0
-    for i in range(1, len(pts)-1):
-        px, py = (pts[i][0]-a[0])*kx, (pts[i][1]-a[1])*K
-        d = abs(px*vy - py*vx)/L
-        if d > dm: dm, idx = d, i
-    if dm > eps: return dp(pts[:idx+1], eps)[:-1] + dp(pts[idx:], eps)
-    return [a, b]
-sys.setrecursionlimit(10000)
-route = [[round(x, 5), round(y, 5)] for x, y in dp(raw, 12)]
-json.dump(route, open('route_simplified.json', 'w'), separators=(',', ':'))
-cum = [0.0]
-for a, b in zip(route, route[1:]): cum.append(cum[-1] + dist(a, b))
+# --- route: alignments built by geo/build_alignments.py (NPS corridor choice of road, TIGER road geometry)
+# Two drive paths: "main" (later alignment) and "early" (main with every dated 1926 alignment spliced in).
+ALIGN = json.load(open(ROOT / 'data' / 'route66_ok_alignments.geojson'))
+FEATS = {f['id']: f for f in ALIGN['features']}
+MAIN = next(f for f in ALIGN['features'] if f['properties']['kind'] == 'main')
 
-def project(p):
-    """distance along route (m) and offset (m) of the closest point"""
+def cumlen(line):
+    c = [0.0]
+    for a, b in zip(line, line[1:]): c.append(c[-1] + dist(a, b))
+    return c
+
+def cut(line, c, s0, s1):
+    """part of `line` between distances s0 and s1 (m) along it"""
+    def at(s):
+        for i in range(1, len(c)):
+            if c[i] >= s:
+                t = (s - c[i-1]) / ((c[i] - c[i-1]) or 1)
+                a, b = line[i-1], line[i]
+                return [a[0] + t*(b[0]-a[0]), a[1] + t*(b[1]-a[1])]
+        return line[-1]
+    return [at(s0)] + [q for q, ci in zip(line, c) if s0 < ci < s1] + [at(s1)]
+
+def splice(main, alts):
+    """main line with each alternate replacing the stretch between its two junctions"""
+    c = cumlen(main)
+    out, s = [], 0.0
+    for f in sorted(alts, key=lambda f: f['properties']['main_from_km']):
+        a0, a1 = f['properties']['main_from_km'] * 1000, f['properties']['main_to_km'] * 1000
+        alt = f['geometry']['coordinates']
+        if dist(alt[0], cut(main, c, a0, a0)[0]) > dist(alt[-1], cut(main, c, a0, a0)[0]): alt = alt[::-1]
+        out += cut(main, c, s, a0) + alt
+        s = a1
+    return out + cut(main, c, s, c[-1])
+
+r5 = lambda line: [[round(x, 5), round(y, 5)] for x, y in line]
+EARLY = [f for f in ALIGN['features'] if f['properties']['kind'] == 'bypassed' and f['properties']['from_year'] == 1926]
+PATHS = {'main': {'name': 'Later alignment', 'route': r5(MAIN['geometry']['coordinates'])},
+         'early': {'name': '1926 alignment where known', 'route': r5(splice(MAIN['geometry']['coordinates'], EARLY))}}
+for k in PATHS: PATHS[k]['cum'] = cumlen(PATHS[k]['route'])
+route, cum = PATHS['main']['route'], PATHS['main']['cum']
+
+def project(p, path='main'):
+    """distance along the drive path (m) and offset (m) of the closest point"""
+    line, c = PATHS[path]['route'], PATHS[path]['cum']
     best = (1e18, 0)
     kx = K*math.cos(math.radians(p[1]))
-    for i, (a, b) in enumerate(zip(route, route[1:])):
+    for i, (a, b) in enumerate(zip(line, line[1:])):
         px, py = (p[0]-a[0])*kx, (p[1]-a[1])*K; vx, vy = (b[0]-a[0])*kx, (b[1]-a[1])*K
         L = vx*vx+vy*vy; t = 0 if L == 0 else max(0, min(1, (px*vx+py*vy)/L))
         d = math.hypot(px-t*vx, py-t*vy)
-        if d < best[0]: best = (d, cum[i] + t*math.sqrt(L))
+        if d < best[0]: best = (d, c[i] + t*math.sqrt(L))
     return best
 
 GB_ABOUT = json.load(open('gb_about.json'))   # {"id","url","title","claim"} from the NPS article
 SOURCES = {
   'nps-corridor': {'id': 'nps-corridor', 'title': 'NPS Route 66 Corridor Preservation Program, generalized corridor line',
                    'url': 'https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Generalized_Route_66_Corridor/FeatureServer/0', 'license': 'Public (NPS, unrestricted)'},
+  'tiger-2025': {'id': 'tiger-2025', 'title': 'U.S. Census Bureau TIGER/Line 2025 roads (route line geometry)',
+                 'url': 'https://www2.census.gov/geo/tiger/TIGER2025/ROADS/', 'license': 'Public domain (U.S. government work)'},
   'nps-greenbook': {'id': 'nps-greenbook', 'title': 'NPS Route 66 Green Book sites layer',
                     'url': 'https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Greenbook_Sites_Layer_View/FeatureServer/0', 'license': 'Public (NPS)'},
   GB_ABOUT['id']: {'id': GB_ABOUT['id'], 'title': GB_ABOUT['title'], 'url': GB_ABOUT['url'], 'license': 'Public domain (U.S. government work)'},
@@ -77,6 +101,7 @@ for area in sorted((ROOT / 'content').iterdir()):
             HAND[r['place_id']] = r
 for q in P:
     off, along = project((q['lon'], q['lat']))
+    off_e, along_e = project((q['lon'], q['lat']), 'early')
     gb = q.get('green_book', False)
     sid = 'nps-greenbook' if gb else 'wikidata:' + q['id'][3:]
     if not gb:
@@ -136,14 +161,20 @@ for q in P:
                   for i, c in enumerate(full)]
         status, quality, author, note = tiers_status, 1, 'template', ''
     rec = {'id': q['id'], 'name': q['name'], 'lat': round(q['lat'], 6), 'lon': round(q['lon'], 6),
-           'gb': gb, 'along': round(along), 'off': round(off), 'corr': dm, 'claims': claims, 'status': status,
+           'gb': gb, 'along': round(along), 'off': round(off),
+           'paths': {'main': [round(along), round(off)], 'early': [round(along_e), round(off_e)]}, 'corr': dm, 'claims': claims, 'status': status,
            'quality': quality, 'author': author, 'note': note,
            'fields': {k: v for k, v in q.items() if k in ('description', 'nrhp_ref', 'address', 'city', 'dates_of_operation', 'legacy_status') and v}}
     out_places.append(rec)
 
 towns = json.load(open('towns.json'))
-for t in towns: t['along'] = round(project((t['lon'], t['lat']))[1])
-data = {'route': route, 'length_m': round(cum[-1]), 'towns': towns, 'places': out_places, 'sources': SOURCES,
+for t in towns:
+    t['along'] = round(project((t['lon'], t['lat']))[1])
+    t['paths'] = {k: round(project((t['lon'], t['lat']), k)[1]) for k in PATHS}
+alignments = [{'id': f['id'], 'kind': f['properties']['kind'], 'name': f['properties']['name'],
+               'years': f['properties']['years'], 'line': r5(f['geometry']['coordinates'])} for f in ALIGN['features']]
+paths = {k: {'name': v['name'], 'route': v['route'], 'length_m': round(v['cum'][-1])} for k, v in PATHS.items()}
+data = {'route': route, 'length_m': round(cum[-1]), 'paths': paths, 'alignments': alignments, 'towns': towns, 'places': out_places, 'sources': SOURCES,
         'thresholds': {k: getattr(tiers, k) for k in ('SLOW_MS', 'PARKED_AFTER_S', 'LOOKAHEAD_M', 'MAX_SIDE_ANGLE', 'MAX_OFFSET_M', 'BEHIND_M', 'MIN_GAP_S')}}
 json.dump(data, open('data.json', 'w'), separators=(',', ':'))
 st = {}

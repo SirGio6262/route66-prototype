@@ -108,7 +108,7 @@ table.rec td:first-child{color:var(--muted);white-space:nowrap;width:42%}
 <div class="app">
   <header>
     <h1>Route 66 · Oklahoma drive</h1>
-    <span class="sub">A simulated drive along the NPS Route 66 corridor, Kansas line to Texola. 27 Tulsa-area places have written drafts with cited sources; the rest have catalog stubs. No story has been reviewed by a person yet.</span>
+    <span class="sub">A simulated drive on Route 66 road lines (NPS corridor, TIGER road geometry), Kansas line to Texola. Pick the later alignment or the 1926 roads where known. 27 Tulsa-area places have written drafts with cited sources; the rest have catalog stubs. No story has been reviewed by a person yet.</span>
   </header>
 
   <div class="strip"><canvas id="strip" aria-label="Trip progress. Click to jump."></canvas></div>
@@ -123,6 +123,7 @@ table.rec td:first-child{color:var(--muted);white-space:nowrap;width:42%}
       <span><i class="sw" style="background:var(--t-arch)"></i>played</span>
       <span><i class="sw" style="border:2px solid var(--missed);box-sizing:border-box"></i>missed</span>
       <span><i class="sw" style="background:var(--far)"></i>over 1.2 km off the road (announced as off the road)</span>
+      <span><i class="sw" style="border-top:2px dashed var(--muted);height:0"></i>other alignment</span>
     </div>
   </div>
 
@@ -141,6 +142,7 @@ table.rec td:first-child{color:var(--muted);white-space:nowrap;width:42%}
         <button class="primary" id="go">Start the drive</button>
         <select id="warp" aria-label="Time speed"><option value="1">Real time</option><option value="4" selected>4× time</option><option value="15">15× time</option><option value="60">60× time</option></select>
         <select id="jump" aria-label="Jump to a town"><option value="">Jump to…</option></select>
+        <select id="path" aria-label="Which alignment to drive"></select>
       </div>
       <div class="row" role="group" aria-label="Driving">
         <button data-v="26.8" class="on">Cruise 60 mph</button>
@@ -417,6 +419,11 @@ function draw(){
   let i1=i0; while(i1<cum.length-1 && cum[i1]<S.s+span) i1++;
   const pts=[]; for(let i=Math.max(0,i0-1);i<=Math.min(cum.length-1,i1+1);i++) pts.push(P(route[i][0],route[i][1]));
   const stroke=(col,wd,dash)=>{ctx.beginPath(); pts.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1])); ctx.strokeStyle=col; ctx.lineWidth=wd; ctx.lineJoin='round'; ctx.lineCap='round'; ctx.setLineDash(dash||[]); ctx.stroke(); ctx.setLineDash([]);};
+  // other alignments (bypassed or later), thin dashed, only those near the view
+  if(D.alignments){ const R=span/K*1.2, cosl=Math.cos(pos.lat*Math.PI/180);
+    for(const a of D.alignments){ const near=a.line.some(q=>Math.abs(q[1]-pos.lat)<R && Math.abs(q[0]-pos.lon)*cosl<R); if(!near) continue;
+      ctx.beginPath(); a.line.forEach((q,i)=>{const [x,y]=P(q[0],q[1]); i?ctx.lineTo(x,y):ctx.moveTo(x,y);});
+      ctx.strokeStyle=C['--muted']; ctx.lineWidth=Math.max(1.5,4/z); ctx.setLineDash([6,5]); ctx.stroke(); ctx.setLineDash([]); } }
   stroke(C['--roadedge'],Math.max(5,18/z)); stroke(C['--road'],Math.max(3,13/z)); stroke(C['--amber'],1.2,[8,8]);
   // lookahead: the stretch of road the scheduler is looking at
   { const la=[]; for(let s2=Math.max(0,S.s-T.BEHIND_M); s2<=Math.min(cum[cum.length-1],S.s+T.LOOKAHEAD_M); s2+=40){ const r=rawPos(s2); la.push(P(r[0],r[1])); }
@@ -504,14 +511,24 @@ new MutationObserver(readColors).observe(document.documentElement,{attributes:tr
 
 // ---------- load ----------
 readColors();
-fetch('data.json').then(r=>r.json()).then(d=>{
-  D=d; T=d.thresholds||T; route=d.route; cum=[0];
+// switch the drive path: route line, and each place's/town's position along it and offset from it
+function setPath(k){
+  stopStory(); route=D.paths?D.paths[k].route:D.route; cum=[0];
   for(let i=1;i<route.length;i++){ const a=route[i-1],b=route[i]; cum.push(cum[i-1]+bearingAndDistance(a[1],a[0],b[1],b[0])[1]); }
-  D.places.forEach(p=>placesById.set(p.id,p));
-  const j=$('jump'); D.towns.forEach(t=>{const o=document.createElement('option'); o.value=t.along; o.textContent=t.name; j.appendChild(o);});
+  if(D.paths){ for(const p of D.places){ [p.along,p.off]=p.paths[k]; } for(const t of D.towns) t.along=t.paths[k]; }
+  const j=$('jump'); j.length=1; D.towns.forEach(t=>{const o=document.createElement('option'); o.value=t.along; o.textContent=t.name; j.appendChild(o);});
+  sched.played.clear(); sched.missed.length=0; sched.lastEnd=-Infinity; sched.from=-Infinity; log.length=0;
   // start just before Miami so the first stories come quickly
-  S.s=Math.max(0,D.towns[0].along-3000);
+  S.s=Math.max(0,D.towns[0].along-3000); sched.from=S.s-T.BEHIND_M;
   renderLog();
+}
+fetch('data.json').then(r=>r.json()).then(d=>{
+  D=d; T=d.thresholds||T;
+  D.places.forEach(p=>placesById.set(p.id,p));
+  const ps=$('path');
+  if(D.paths){ for(const [k,v] of Object.entries(D.paths)){ const o=document.createElement('option'); o.value=k; o.textContent=v.name; ps.appendChild(o);} ps.onchange=e=>setPath(e.target.value); }
+  else ps.hidden=true;
+  setPath('main');
 }).catch(err=>{ $('mapnote').textContent='Could not load the route data: '+err.message; });
 requestAnimationFrame(tick);
 })();

@@ -10,11 +10,12 @@
 | Route scheduler | `pipeline/tiers.py` (`RouteScheduler`) | Picks places by position along a known route, so places up to 6 km off the line are announced (as off the road); 20 s of silence between stories; visible places first, then written stories over catalog stubs; skipped places go to the "on this drive" list |
 | Tulsa drafts | `content/tulsa/` | 27 places, 3 tiers each, written by hand from excerpts of NPS, Oklahoma Historical Society and Wikipedia pages (`sources.json`); `python3 -m pipeline.hand_drafts content/tulsa` checks every claim against its excerpt and writes `checked.json`. All unreviewed |
 | Review sheet | `pipeline/review_sheet.py` | Excel sheet for reviewers without the codebase (approve / fix / reject per place); `--import` reads decisions back |
+| Route lines | `geo/build_alignments.py` → `data/route66_ok_alignments.geojson` | Main line (618 km) plus six dated 1926 alignments, on Census TIGER road geometry, road choice from the NPS corridor; all sources public domain or facts only. See `geo/README.md` |
 | Web demo | `demo/` | Simulated drive, see `demo/README.md` |
-| Tests | `tests/` | 33 pass (`python3 -m pytest tests`) |
+| Tests | `tests/` | 44 pass (`python3 -m pytest tests`) |
 
 Limits of the check: the lexical test catches invented years, names and negations, but can pass a claim that rearranges true words into a false statement; the model judge and human review cover that.
 
-Not built yet: real script drafting (needs an API key), audio, the iOS/CarPlay app, bypassed alignments (no open dataset found).
+Not built yet: real script drafting (needs an API key), audio, the iOS/CarPlay app, six more dated alignments (see `geo/README.md`).
 
 Oklahoma filter: along the corridor the state lines are 37° N (Kansas) and the 100th meridian (Texas); the panhandle is north of Route 66.
