@@ -1,0 +1,1195 @@
+{
+ "_note": "Claims from the 2026-12-13 drafts that no primary source supports yet. action: what to do next. result: what was done on 2026-12-18 after Keith's OK.",
+ "claims": [
+  {
+   "place": "Casa Loma Hotel",
+   "place_id": "wd:Q119240964",
+   "claim": 0,
+   "tier": "D",
+   "status": "U",
+   "old_text": "The Casa Loma Hotel at 2630 E. Eleventh St. was built in 1927.",
+   "old_sources": [
+    "wp-casaloma"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten from nomination"
+  },
+  {
+   "place": "Casa Loma Hotel",
+   "place_id": "wd:Q119240964",
+   "claim": 1,
+   "tier": "D",
+   "status": "U",
+   "old_text": "It became the first full-service hotel on Route 66 in Tulsa when Route 66 was realigned to run along 11th Street in 1932.",
+   "old_sources": [
+    "wp-casaloma"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten; nomination says Route 66 moved to 11th St in 1933, not 1932, and does not say 'first full-service hotel'"
+  },
+  {
+   "place": "Casa Loma Hotel",
+   "place_id": "wd:Q119240964",
+   "claim": 2,
+   "tier": "C",
+   "status": "U",
+   "old_text": "It was built by Max Campbell in Spanish Mission style.",
+   "old_sources": [
+    "wp-casaloma"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "replaced; nomination gives architect/builder as unknown, so Max Campbell as builder is unconfirmed"
+  },
+  {
+   "place": "Casa Loma Hotel",
+   "place_id": "wd:Q119240964",
+   "claim": 3,
+   "tier": "C",
+   "status": "U",
+   "old_text": "It had retail spaces on the first floor and hotel rooms with in-room baths on the second.",
+   "old_sources": [
+    "wp-casaloma"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
+  },
+  {
+   "place": "Casa Loma Hotel",
+   "place_id": "wd:Q119240964",
+   "claim": 4,
+   "tier": "C",
+   "status": "U",
+   "old_text": "It is also known as the Max W. Campbell Building or the Campbell Hotel.",
+   "old_sources": [
+    "wp-casaloma"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
+  },
+  {
+   "place": "Casa Loma Hotel",
+   "place_id": "wd:Q119240964",
+   "claim": 6,
+   "tier": "A",
+   "status": "U",
+   "old_text": "Its listing was consistent with two studies, in 1994 and 2003, which evaluated historic resources on Route 66 in Oklahoma.",
+   "old_sources": [
+    "wp-casaloma"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "cut"
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "place_id": "wd:Q43189600",
+   "claim": 1,
+   "tier": "D",
+   "status": "N",
+   "old_text": "It is the city's oldest movie theater.",
+   "old_sources": [
+    "wp-circle"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "replaced (nomination: only pre-Vietnam-era movie house left)"
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "place_id": "wd:Q43189600",
+   "claim": 2,
+   "tier": "C",
+   "status": "N",
+   "old_text": "The cinema was built on the 1926-1932 alignment of U.S. Route 66.",
+   "old_sources": [
+    "wp-circle"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "cut (no source found)"
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "place_id": "wd:Q43189600",
+   "claim": 4,
+   "tier": "C",
+   "status": "N",
+   "old_text": "The building was featured in the opening scene of the 1983 Francis Ford Coppola film The Outsiders.",
+   "old_sources": [
+    "wp-circle"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "cut (no source checked)"
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "place_id": "wd:Q43189600",
+   "claim": 5,
+   "tier": "A",
+   "status": "N",
+   "old_text": "In 1978, due to a decline in business in the neighborhood, the cinema converted to an adult movie theater.",
+   "old_sources": [
+    "wp-circle"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "place_id": "wd:Q43189600",
+   "claim": 6,
+   "tier": "A",
+   "status": "N",
+   "old_text": "In the late 1980s, the theater reopened as Cine Centro with a focus on Hispanic-language films.",
+   "old_sources": [
+    "wp-circle"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "place_id": "wd:Q43189600",
+   "claim": 7,
+   "tier": "A",
+   "status": "N",
+   "old_text": "It closed in the mid-1990s and was reopened in October 2004 as Circle Cinema by the non-profit Circle Cinema Foundation.",
+   "old_sources": [
+    "wp-circle"
+   ],
+   "why": "after 2002 form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "place_id": "wd:Q43189600",
+   "claim": 8,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The restoration project was completed with a grand re-opening on July 15, 2013, its 85th anniversary.",
+   "old_sources": [
+    "wp-circle"
+   ],
+   "why": "after form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Circle Cinema Theatre",
+   "place_id": "wd:Q43189600",
+   "claim": 9,
+   "tier": "A",
+   "status": "N",
+   "old_text": "On the front sidewalk is an Oklahoma Walk of Fame.",
+   "old_sources": [
+    "wp-circle"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "place_id": "wd:Q7852333",
+   "claim": 7,
+   "tier": "A",
+   "status": "N",
+   "old_text": "Advances in alarm technology made the Gamewell obsolete by 1958, although Tulsa maintained its system as a backup until 1966.",
+   "old_sources": [
+    "wp-firealarm"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Tulsa Fire Alarm Building",
+   "place_id": "wd:Q7852333",
+   "claim": 9,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The American Lung Association of Oklahoma spent more than five years raising $3.2 million and rebuilding the facility.",
+   "old_sources": [
+    "wp-firealarm"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "place_id": "wd:Q117455403",
+   "claim": 0,
+   "tier": "D",
+   "status": "U",
+   "old_text": "The district is named for the Art Deco-style Blue Dome Building at 318 E. 2nd Street, a former Gulf Oil gas station and auto garage.",
+   "old_sources": [
+    "wp-bluedome"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten; Gulf and 318 E. 2nd not confirmed in pages read"
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "place_id": "wd:Q117455403",
+   "claim": 1,
+   "tier": "D",
+   "status": "U",
+   "old_text": "East Second Street was designated in 1926 to be the official route of Route 66.",
+   "old_sources": [
+    "wp-bluedome"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "place_id": "wd:Q117455403",
+   "claim": 2,
+   "tier": "C",
+   "status": "U",
+   "old_text": "The district was listed on the National Register of Historic Places in 2016.",
+   "old_sources": [
+    "wp-bluedome"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "CORRECTED: nomination dated 12/13/2011, not 2016"
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "place_id": "wd:Q117455403",
+   "claim": 3,
+   "tier": "C",
+   "status": "U",
+   "old_text": "It is a seventeen block area of commercial, industrial, and mixed-use buildings just east of the downtown business area.",
+   "old_sources": [
+    "wp-bluedome"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "place_id": "wd:Q117455403",
+   "claim": 4,
+   "tier": "C",
+   "status": "U",
+   "old_text": "The Santa Fe built a large freight depot and rail yard in the district in 1918.",
+   "old_sources": [
+    "wp-bluedome"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "place_id": "wd:Q117455403",
+   "claim": 5,
+   "tier": "A",
+   "status": "U",
+   "old_text": "The Route 66 designation significantly increased traffic and then auto-related services.",
+   "old_sources": [
+    "wp-bluedome"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "place_id": "wd:Q117455403",
+   "claim": 6,
+   "tier": "A",
+   "status": "U",
+   "old_text": "Trade in the wholesale businesses using the warehouses prospered through World War II, and then declined as transportation shifted from railroads to trucking.",
+   "old_sources": [
+    "wp-bluedome"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
+  },
+  {
+   "place": "Blue Dome Historic District",
+   "place_id": "wd:Q117455403",
+   "claim": 7,
+   "tier": "A",
+   "status": "U",
+   "old_text": "The listing included 73 resources, including 45 contributing buildings and three contributing structures, on 59 acres.",
+   "old_sources": [
+    "wp-bluedome"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
+  },
+  {
+   "place": "Greenwood District",
+   "place_id": "wd:Q3116157",
+   "claim": 6,
+   "tier": "A",
+   "status": "N",
+   "old_text": "As the Greenwood District began to emerge in the early 1900s, rigid segregation held sway.",
+   "old_sources": [
+    "ohs-greenwood"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Greenwood District",
+   "place_id": "wd:Q3116157",
+   "claim": 7,
+   "tier": "A",
+   "status": "N",
+   "old_text": "Most of the city's ten thousand African American residents lived in the Greenwood District.",
+   "old_sources": [
+    "ohs-massacre"
+   ],
+   "why": "DOJ's 10,000 figure is white attackers",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Greenwood District",
+   "place_id": "wd:Q3116157",
+   "claim": 12,
+   "tier": "A",
+   "status": "N",
+   "old_text": "A state commission was formed in 1997 to investigate.",
+   "old_sources": [
+    "ohs-massacre"
+   ],
+   "why": "DOJ gives 2001 report, not 1997 founding",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Greenwood District",
+   "place_id": "wd:Q3116157",
+   "claim": 13,
+   "tier": "A",
+   "status": "N",
+   "old_text": "Integration, urban renewal, and a new business climate caused the community to decline, beginning in the 1960s.",
+   "old_sources": [
+    "ohs-greenwood"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Greenwood District",
+   "place_id": "wd:Q3116157",
+   "claim": 14,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The Greenwood Cultural Center, constructed in the 1980s, anchors the modern-day Greenwood District.",
+   "old_sources": [
+    "ohs-greenwood"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Mount Zion Baptist Church",
+   "place_id": "wd:Q14708609",
+   "claim": 4,
+   "tier": "C",
+   "status": "N",
+   "old_text": "No evidence of such storage ever surfaced.",
+   "old_sources": [
+    "wp-mtzion"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "cut"
+  },
+  {
+   "place": "Cain's Ballroom",
+   "place_id": "wd:Q5017561",
+   "claim": 3,
+   "tier": "C",
+   "status": "N",
+   "old_text": "In the 1930s and 40s it offered dance lessons for ten cents.",
+   "old_sources": [
+    "wp-cains"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "sourced (Oklahoma 100)"
+  },
+  {
+   "place": "Cain's Ballroom",
+   "place_id": "wd:Q5017561",
+   "claim": 5,
+   "tier": "A",
+   "status": "N",
+   "old_text": "While much of Tulsa was segregated at the time, the Cain's regularly booked black artists such as Count Basie and Ernie Fields.",
+   "old_sources": [
+    "wp-cains"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Cain's Ballroom",
+   "place_id": "wd:Q5017561",
+   "claim": 8,
+   "tier": "A",
+   "status": "N",
+   "old_text": "In 2002, the Cain's was purchased by James Rodgers and his wife Alice, and the Rodgers family has owned the venue since.",
+   "old_sources": [
+    "wp-cains"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Tulsa Theater",
+   "place_id": "wd:Q4955223",
+   "claim": 3,
+   "tier": "C",
+   "status": "N",
+   "old_text": "The theater hosted traveling opera productions, including Carmen starring Mary Garden in October 1916.",
+   "old_sources": [
+    "wp-tulsatheater"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "cut (Carmen/Mary Garden not confirmed)"
+  },
+  {
+   "place": "Tulsa Theater",
+   "place_id": "wd:Q4955223",
+   "claim": 6,
+   "tier": "A",
+   "status": "N",
+   "old_text": "It was previously named after W. Tate Brady and was renamed in 2019 due to Brady's affiliation with the Ku Klux Klan.",
+   "old_sources": [
+    "wp-tulsatheater"
+   ],
+   "why": "after form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Tulsa Theater",
+   "place_id": "wd:Q4955223",
+   "claim": 7,
+   "tier": "A",
+   "status": "N",
+   "old_text": "It was designed with a seating capacity for 4,200 people.",
+   "old_sources": [
+    "wp-tulsatheater"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Boston Avenue Methodist Church",
+   "place_id": "wd:Q4947741",
+   "claim": 4,
+   "tier": "C",
+   "status": "N",
+   "old_text": "There is still some debate over who was more responsible for the building.",
+   "old_sources": [
+    "wp-boston"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "replaced (nomination: Robinson credited at least with the iconography)"
+  },
+  {
+   "place": "Philtower Building",
+   "place_id": "wd:Q3381275",
+   "claim": 4,
+   "tier": "C",
+   "status": "N",
+   "old_text": "The office on the 21st floor that was used by Waite Phillips has been preserved.",
+   "old_sources": [
+    "wp-philtower"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "sourced (Oklahoma Magazine); floor number dropped"
+  },
+  {
+   "place": "Philtower Building",
+   "place_id": "wd:Q3381275",
+   "claim": 5,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The vaulted lobby ceiling has carved stone rosettes that were created in Italy and reassembled in the building by the same craftsmen.",
+   "old_sources": [
+    "wp-philtower"
+   ],
+   "why": "lobby fan vaults in travertine described; rosettes from Italy not",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Philtower Building",
+   "place_id": "wd:Q3381275",
+   "claim": 6,
+   "tier": "A",
+   "status": "N",
+   "old_text": "Floors 12-20 were converted to loft apartments in 2004, making the Philtower Tulsa's first mixed use high-rise.",
+   "old_sources": [
+    "wp-philtower"
+   ],
+   "why": "after form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Philtower Building",
+   "place_id": "wd:Q3381275",
+   "claim": 7,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The building has 24 floors and is 323 feet tall.",
+   "old_sources": [
+    "wp-philtower"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Philcade Building",
+   "place_id": "wd:Q18156803",
+   "claim": 5,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The building was renamed the Stanolind Building after the company bought it from Phillips in 1942.",
+   "old_sources": [
+    "wp-philcade"
+   ],
+   "why": "Stanolind not found in text layer",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "place_id": "wd:Q6840691",
+   "claim": 1,
+   "tier": "D",
+   "status": "N",
+   "old_text": "In 1984 a new 20-story tower was cantilevered over it, bringing the total number of floors to 36.",
+   "old_sources": [
+    "wp-midcon"
+   ],
+   "why": "after form",
+   "action": "find another source or cut",
+   "result": "sourced (Dewberry)"
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "place_id": "wd:Q6840691",
+   "claim": 2,
+   "tier": "C",
+   "status": "N",
+   "old_text": "The tower appears to rest on the Cosden Building, but it is supported by an addition built onto the east side.",
+   "old_sources": [
+    "wp-midcon"
+   ],
+   "why": "after form",
+   "action": "find another source or cut",
+   "result": "merged into the Dewberry line"
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "place_id": "wd:Q6840691",
+   "claim": 3,
+   "tier": "C",
+   "status": "N",
+   "old_text": "The architects of the addition matched the original so carefully that the result is considered a single structure.",
+   "old_sources": [
+    "wp-midcon"
+   ],
+   "why": "after form",
+   "action": "find another source or cut",
+   "result": "cut (opinion)"
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "place_id": "wd:Q6840691",
+   "claim": 5,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The Cosden Building was built on the site of the first Tulsa schoolhouse, established as a mission in 1885 on Creek Indian land.",
+   "old_sources": [
+    "wp-midcon"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Mid-Continent Tower",
+   "place_id": "wd:Q6840691",
+   "claim": 7,
+   "tier": "A",
+   "status": "N",
+   "old_text": "At 156 meters, it is the fourth-tallest building in Tulsa.",
+   "old_sources": [
+    "wp-midcon"
+   ],
+   "why": "after form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Atlas Life Building",
+   "place_id": "wd:Q4816823",
+   "claim": 8,
+   "tier": "A",
+   "status": "N",
+   "old_text": "It was converted to the Courtyard by Marriott Tulsa Downtown hotel in 2010.",
+   "old_sources": [
+    "wp-atlas"
+   ],
+   "why": "after form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Pythian Building",
+   "place_id": "wd:Q60785257",
+   "claim": 0,
+   "tier": "D",
+   "status": "U",
+   "old_text": "Two Tulsa oilmen began the Pythian Building in 1929 as offices topped by a ten-story hotel.",
+   "old_sources": [
+    "wp-pythian"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten; nomination does not name two oilmen or a hotel"
+  },
+  {
+   "place": "Pythian Building",
+   "place_id": "wd:Q60785257",
+   "claim": 1,
+   "tier": "D",
+   "status": "U",
+   "old_text": "During the Great Depression they stopped construction at the third floor, and in 1931 they sold it to the Knights of Pythias.",
+   "old_sources": [
+    "wp-pythian"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "replaced; sale to Knights of Pythias not in nomination"
+  },
+  {
+   "place": "Pythian Building",
+   "place_id": "wd:Q60785257",
+   "claim": 2,
+   "tier": "C",
+   "status": "U",
+   "old_text": "Its architecture is a mix of the Art Deco styles Modern and Zig Zag.",
+   "old_sources": [
+    "wp-pythian"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
+  },
+  {
+   "place": "Pythian Building",
+   "place_id": "wd:Q60785257",
+   "claim": 3,
+   "tier": "C",
+   "status": "U",
+   "old_text": "Its piers are decorated with back-to-back diamond patterns, a theme throughout the building.",
+   "old_sources": [
+    "wp-pythian"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "cut (diamonds not in nomination)"
+  },
+  {
+   "place": "Pythian Building",
+   "place_id": "wd:Q60785257",
+   "claim": 4,
+   "tier": "C",
+   "status": "U",
+   "old_text": "The roofline is colored with blue, burnt sienna and green terra cotta.",
+   "old_sources": [
+    "wp-pythian"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "cut (colors not in nomination)"
+  },
+  {
+   "place": "Pythian Building",
+   "place_id": "wd:Q60785257",
+   "claim": 5,
+   "tier": "A",
+   "status": "E",
+   "old_text": "The lobby ceiling appears to be a large skylight, but it is a large lighting fixture.",
+   "old_sources": [
+    "wp-pythian"
+   ],
+   "why": "etched 'skylight' glass mentioned; rest needs manual read",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Pythian Building",
+   "place_id": "wd:Q60785257",
+   "claim": 6,
+   "tier": "A",
+   "status": "U",
+   "old_text": "It was considered an extremely novel design at the time.",
+   "old_sources": [
+    "wp-pythian"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "cut (opinion)"
+  },
+  {
+   "place": "Mayo Hotel",
+   "place_id": "wd:Q6797525",
+   "claim": 8,
+   "tier": "A",
+   "status": "N",
+   "old_text": "It closed in early 1981 for a renovation that had ceased by November 1981.",
+   "old_sources": [
+    "wp-mayo"
+   ],
+   "why": "after form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Mayo Hotel",
+   "place_id": "wd:Q6797525",
+   "claim": 9,
+   "tier": "A",
+   "status": "N",
+   "old_text": "Vacant for 20 years, the Mayo was purchased by John Snyder in June 2001 for $250,000.",
+   "old_sources": [
+    "wp-mayo"
+   ],
+   "why": "after form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Mayo Hotel",
+   "place_id": "wd:Q6797525",
+   "claim": 10,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The hotel opened for business in late September 2009.",
+   "old_sources": [
+    "wp-mayo"
+   ],
+   "why": "after form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "place_id": "wd:Q5885411",
+   "claim": 1,
+   "tier": "D",
+   "status": "U",
+   "old_text": "It is the mother church of the Diocese of Tulsa.",
+   "old_sources": [
+    "wp-holyfamily"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "place_id": "wd:Q5885411",
+   "claim": 2,
+   "tier": "C",
+   "status": "U",
+   "old_text": "The parish chose architect J.P. Curtin of the Tulsa firm Curtin, Winkler, and Macdonald.",
+   "old_sources": [
+    "wp-holyfamily"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten (form spells it Curtain)"
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "place_id": "wd:Q5885411",
+   "claim": 3,
+   "tier": "C",
+   "status": "U",
+   "old_text": "Its stained glass windows based on the life of Christ were designed by Franz Meyer of Munich.",
+   "old_sources": [
+    "wp-holyfamily"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "replaced; Franz Meyer windows not in nomination"
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "place_id": "wd:Q5885411",
+   "claim": 5,
+   "tier": "A",
+   "status": "U",
+   "old_text": "Beginning in November 1897, the Rev. Charles Van Hulse visited Tulsa once a month to hold services in a private residence.",
+   "old_sources": [
+    "wp-holyfamily"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "cut (not in nomination)"
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "place_id": "wd:Q5885411",
+   "claim": 6,
+   "tier": "A",
+   "status": "U",
+   "old_text": "The first church building was dedicated on September 10, 1899.",
+   "old_sources": [
+    "wp-holyfamily"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
+  },
+  {
+   "place": "Holy Family Cathedral",
+   "place_id": "wd:Q5885411",
+   "claim": 7,
+   "tier": "A",
+   "status": "U",
+   "old_text": "In 1899, Mother Katharine Drexel provided funds to construct St. Theresa's Institute for Creek Indian Girls, later renamed Holy Family School.",
+   "old_sources": [
+    "wp-holyfamily"
+   ],
+   "why": "not in the replacement source",
+   "action": "OCR the nomination scan, then re-check",
+   "result": "rewritten"
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "place_id": "wd:Q19866514",
+   "claim": 2,
+   "tier": "C",
+   "status": "X",
+   "old_text": "The Creeks had been forced to leave their homeland in the southeastern United States.",
+   "old_sources": [
+    "wp-counciloak"
+   ],
+   "why": "1975 form calls it a 'voluntary migration' from Alabama; claim (forced removal) needs a different source, e.g. NPS Trail of Tears",
+   "action": "find another source or cut",
+   "result": "sourced (NPS Ocmulgee page)"
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "place_id": "wd:Q19866514",
+   "claim": 5,
+   "tier": "A",
+   "status": "N",
+   "old_text": "By 1960 it seemed that the tree would be destroyed to create a parking lot.",
+   "old_sources": [
+    "wp-counciloak"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "place_id": "wd:Q19866514",
+   "claim": 6,
+   "tier": "A",
+   "status": "N",
+   "old_text": "Instead, the Creek Nation and several individuals bought the site and donated it to the City of Tulsa.",
+   "old_sources": [
+    "wp-counciloak"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "place_id": "wd:Q19866514",
+   "claim": 7,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The tree was returned to the Muscogee (Creek) Nation in a ceremony on November 9, 2024.",
+   "old_sources": [
+    "wp-counciloak"
+   ],
+   "why": "after form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Creek Council Oak Tree",
+   "place_id": "wd:Q19866514",
+   "claim": 8,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The Creeks still hold an annual celebration of their arrival at this site on October 20.",
+   "old_sources": [
+    "wp-counciloak"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "11th Street Bridge",
+   "place_id": "wd:Q4547986",
+   "claim": 8,
+   "tier": "A",
+   "status": "N",
+   "old_text": "Engineers estimated that it would cost $15 million just to be made safe for pedestrians.",
+   "old_sources": [
+    "wp-11th"
+   ],
+   "why": "after 1996 form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "11th Street Bridge",
+   "place_id": "wd:Q4547986",
+   "claim": 9,
+   "tier": "A",
+   "status": "N",
+   "old_text": "In 2008, the gates were locked to exclude all visitors.",
+   "old_sources": [
+    "wp-11th"
+   ],
+   "why": "after form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Riverside Studio",
+   "place_id": "wd:Q7338618",
+   "claim": 4,
+   "tier": "C",
+   "status": "N",
+   "old_text": "The company claims it is the longest-running stage production in America.",
+   "old_sources": [
+    "wp-riverside"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "sourced (News On 6)"
+  },
+  {
+   "place": "Riverside Studio",
+   "place_id": "wd:Q7338618",
+   "claim": 5,
+   "tier": "A",
+   "status": "N",
+   "old_text": "Facing bankruptcy during the Great Depression, Shriner lost ownership of the building in 1933.",
+   "old_sources": [
+    "wp-riverside"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Riverside Studio",
+   "place_id": "wd:Q7338618",
+   "claim": 6,
+   "tier": "A",
+   "status": "N",
+   "old_text": "Actor Richard Mansfield Dickinson bought it for $2,500 in 1941.",
+   "old_sources": [
+    "wp-riverside"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Webster High School",
+   "place_id": "wd:Q7978929",
+   "claim": 0,
+   "tier": "D",
+   "status": "N",
+   "old_text": "Daniel Webster High School opened in 1938 in the West Tulsa section of the city.",
+   "old_sources": [
+    "wp-webster"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "sourced (Living New Deal)"
+  },
+  {
+   "place": "Webster High School",
+   "place_id": "wd:Q7978929",
+   "claim": 1,
+   "tier": "D",
+   "status": "N",
+   "old_text": "It is housed in a PWA-style Art Deco building.",
+   "old_sources": [
+    "wp-webster"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "sourced (Living New Deal)"
+  },
+  {
+   "place": "Webster High School",
+   "place_id": "wd:Q7978929",
+   "claim": 2,
+   "tier": "C",
+   "status": "N",
+   "old_text": "It was designed by architects Arthur M. Atkinson, John Duncan Forsyth, Raymond Kerr, and William H. Wolaver.",
+   "old_sources": [
+    "wp-webster"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "sourced (Living New Deal)"
+  },
+  {
+   "place": "Webster High School",
+   "place_id": "wd:Q7978929",
+   "claim": 3,
+   "tier": "C",
+   "status": "N",
+   "old_text": "The singer Patti Page is among its notable alumni.",
+   "old_sources": [
+    "wp-webster"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "cut"
+  },
+  {
+   "place": "Webster High School",
+   "place_id": "wd:Q7978929",
+   "claim": 5,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The main building contains 15 classrooms, two cafeterias, and a 400-seat auditorium.",
+   "old_sources": [
+    "wp-webster"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Webster High School",
+   "place_id": "wd:Q7978929",
+   "claim": 6,
+   "tier": "A",
+   "status": "N",
+   "old_text": "Both buildings have exterior walls of brick trimmed with stone.",
+   "old_sources": [
+    "wp-webster"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Will Rogers High School",
+   "place_id": "wd:Q8003051",
+   "claim": 3,
+   "tier": "C",
+   "status": "N",
+   "old_text": "Novelist S. E. Hinton wrote The Outsiders in her junior year at Rogers.",
+   "old_sources": [
+    "wp-willrogers"
+   ],
+   "why": "not in the replacement source",
+   "action": "find another source or cut",
+   "result": "sourced (Smithsonian); 'junior year' dropped"
+  },
+  {
+   "place": "Will Rogers High School",
+   "place_id": "wd:Q8003051",
+   "claim": 7,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The students are known as the Ropers, and the school's symbol is based upon the branding iron used by the Rogers family.",
+   "old_sources": [
+    "wp-willrogers"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Will Rogers High School",
+   "place_id": "wd:Q8003051",
+   "claim": 8,
+   "tier": "A",
+   "status": "N",
+   "old_text": "The musician Leon Russell is among its alumni.",
+   "old_sources": [
+    "wp-willrogers"
+   ],
+   "why": "not in the replacement source",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Bridge No. 18 at Rock Creek",
+   "place_id": "wd:Q125342099",
+   "claim": 7,
+   "tier": "A",
+   "status": "N",
+   "old_text": "For the 2026 centennial of Route 66, the State provided a $2 million grant to rehabilitate the bridge for pedestrian use.",
+   "old_sources": [
+    "wp-rockcreek"
+   ],
+   "why": "after form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  },
+  {
+   "place": "Bridge No. 18 at Rock Creek",
+   "place_id": "wd:Q125342099",
+   "claim": 8,
+   "tier": "A",
+   "status": "N",
+   "old_text": "It was closed completely to vehicles in 2023 and reopened to pedestrians in 2026.",
+   "old_sources": [
+    "wp-rockcreek"
+   ],
+   "why": "after form",
+   "action": "cut (archive detail with no primary source yet)",
+   "result": "cut, approved by Sergey 2026-12-18"
+  }
+ ]
+}
