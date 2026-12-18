@@ -1,0 +1,238 @@
+{
+  "note": "Alignment definitions for Oklahoma. Geometry is built by geo/build_alignments.py: 'nps' alignments follow the NPS corridor line through the waypoints (lon, lat) and are then moved onto TIGER road centerlines; 'streets' alignments are routed on TIGER roads through the listed street intersections. Years and streets come from the cited sources only.",
+  "sources": {
+    "nps-corridor": {
+      "title": "NPS Route 66 Corridor Preservation Program, generalized Route 66 corridor (ArcGIS feature service)",
+      "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/ROSI_Generalized_Route_66_Corridor/FeatureServer/0",
+      "license": "U.S. government work, public domain",
+      "use": "which roads each alignment follows"
+    },
+    "tiger-2025": {
+      "title": "U.S. Census Bureau TIGER/Line 2025, all roads by county",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/",
+      "license": "U.S. government work, public domain",
+      "use": "road centerline geometry"
+    },
+    "nps-road-segments": {
+      "title": "NPS, Oklahoma Road Segments (Route 66 Discover Our Shared Heritage)",
+      "url": "https://www.nps.gov/places/oklahoma-road-segments.htm",
+      "license": "U.S. government work, public domain",
+      "use": "years: Miami-Afton 1926-1937, El Reno cut-off 1934"
+    },
+    "wikipedia-us66-ok": {
+      "title": "Wikipedia, U.S. Route 66 in Oklahoma",
+      "url": "https://en.wikipedia.org/wiki/U.S._Route_66_in_Oklahoma",
+      "license": "CC BY-SA 4.0 (only facts used: years and street names; no text copied)",
+      "use": "Tulsa 1926-1932 streets, Beckham County 1926 section-line roads"
+    },
+    "visitokc-alignments": {
+      "title": "Visit OKC, Route 66 alignments through Oklahoma City",
+      "url": "https://www.visitokc.com/things-to-do/route-66/route-66-alignments/",
+      "license": "copyrighted page (only facts used: years and street names)",
+      "use": "Oklahoma City streets and years"
+    },
+    "theroute66-ks-vinita": {
+      "title": "theroute-66.com, Kansas state line to Vinita",
+      "url": "https://www.theroute-66.com/KS-OK-state-line-to-vinita.html",
+      "license": "copyrighted page (only facts used)",
+      "use": "Ribbon Road ends at Miami and Afton"
+    }
+  },
+  "main": {
+    "id": "ok-main",
+    "name": "US 66 main line (later two-lane alignment, avoiding I-44 and I-40 where the old road survives)",
+    "years": "varies by segment, mostly 1930s to 1950s-1970s",
+    "sources": ["nps-corridor", "tiger-2025", "visitokc-alignments", "wikipedia-us66-ok"],
+    "waypoints": [
+      {
+        "ll": [-94.7407, 36.999],
+        "why": "Kansas line"
+      },
+      {
+        "ll": [-94.904, 36.853],
+        "why": "Miami, 1937 route west over the Neosho River (theroute66-ks-vinita)"
+      },
+      {
+        "ll": [-94.9454, 36.7002],
+        "why": "1937 route into Afton"
+      },
+      {
+        "ll": [-95.989864, 36.145944],
+        "why": "Tulsa, 11th St at Cheyenne Ave, 1932-1959 (wikipedia-us66-ok)"
+      },
+      {
+        "ll": [-95.86882, 36.147976],
+        "why": "Tulsa, 11th St at Mingo Rd"
+      },
+      {
+        "ll": [-97.494215, 35.535084],
+        "why": "OKC, Kelley Ave at I-44 (visitokc-alignments 1926-1954)"
+      },
+      {
+        "ll": [-97.501132, 35.493109],
+        "why": "OKC, Lincoln Blvd at 23rd St"
+      },
+      {
+        "ll": [-97.565654, 35.493162],
+        "why": "OKC, 23rd St at May Ave (1933-1954)"
+      },
+      {
+        "ll": [-97.56575, 35.511146],
+        "why": "OKC, May Ave at 39th St"
+      },
+      {
+        "ll": [-98.2121, 35.5366],
+        "why": "El Reno cut-off, 1934 (nps-road-segments)"
+      },
+      {
+        "ll": [-99.54363, 35.36881],
+        "why": "Elk City to Sayre, post-1928 diagonal road, not the 1926 section-line roads"
+      },
+      {
+        "ll": [-99.95, 35.2192],
+        "why": "Erick to Texola, post-1928 road"
+      },
+      {
+        "ll": [-100.0003, 35.2198],
+        "why": "Texas line"
+      }
+    ]
+  },
+  "bypassed": [
+    {
+      "id": "ok-1926-miami-ribbon",
+      "name": "Ribbon Road (Sidewalk Highway), Miami to Narcissa",
+      "from_year": 1926,
+      "to_year": 1937,
+      "summary": "Nine-foot-wide paved road built 1921-22 as State Highway 7, part of US 66 from 1926 until the 1937 realignment and widening.",
+      "sources": ["nps-road-segments", "theroute66-ks-vinita", "wikipedia-us66-ok"],
+      "via": "nps",
+      "waypoints": [[-94.8775, 36.8745], [-94.887, 36.83], [-94.926, 36.817]]
+    },
+    {
+      "id": "ok-1926-afton-ribbon",
+      "name": "Ribbon Road (Sidewalk Highway), south part into Afton",
+      "from_year": 1926,
+      "to_year": 1937,
+      "summary": "Southern end of the 1926-1937 Ribbon Road, entering Afton from the east.",
+      "sources": ["nps-road-segments", "theroute66-ks-vinita", "wikipedia-us66-ok"],
+      "via": "nps",
+      "waypoints": [[-94.932, 36.728], [-94.9453, 36.7147], [-94.95, 36.7]]
+    },
+    {
+      "id": "ok-1926-tulsa-admiral",
+      "name": "Tulsa, 1926-1932: downtown streets and Admiral Place",
+      "from_year": 1926,
+      "to_year": 1932,
+      "summary": "Before the July 7, 1932 relocation to 11th Street, US 66 ran Cheyenne Ave, 7th St, Detroit Ave, 2nd St, Lewis Ave and Admiral Place, then Mingo Rd back to 11th St.",
+      "sources": ["wikipedia-us66-ok"],
+      "via": "streets",
+      "turns": [
+        {
+          "streets": [["W 11th St", "E 11th St"], ["S Cheyenne Ave"]],
+          "hint": [-95.99, 36.146]
+        },
+        {
+          "streets": [["W 7th St", "E 7th St"], ["S Cheyenne Ave"]],
+          "hint": [-95.9914, 36.1487]
+        },
+        {
+          "streets": [["E 7th St"], ["S Detroit Ave"]],
+          "hint": [-95.9855, 36.1508]
+        },
+        {
+          "streets": [["E 2nd St"], ["S Detroit Ave", "N Detroit Ave"]],
+          "hint": [-95.988, 36.1556]
+        },
+        {
+          "streets": [["E 2nd St"], ["S Lewis Ave", "N Lewis Ave"]],
+          "hint": [-95.958, 36.1576]
+        },
+        {
+          "streets": [["E Admiral Pl", "E Admiral Blvd"], ["N Lewis Ave", "S Lewis Ave"]],
+          "hint": [-95.9576, 36.1617]
+        },
+        {
+          "streets": [["E Admiral Pl"], ["N Mingo Rd", "S Mingo Rd"]],
+          "hint": [-95.8688, 36.1617]
+        },
+        {
+          "streets": [["E 11th St"], ["S Mingo Rd"]],
+          "hint": [-95.8688, 36.148]
+        }
+      ],
+      "prefer": ["S Cheyenne Ave", "W 7th St", "E 7th St", "S Detroit Ave", "N Detroit Ave", "E 2nd St", "S Lewis Ave", "N Lewis Ave", "E Admiral Pl", "N Mingo Rd", "S Mingo Rd"]
+    },
+    {
+      "id": "ok-1926-okc-classen",
+      "name": "Oklahoma City, 1926-1930: 23rd Street to Classen Boulevard to 39th Street",
+      "from_year": 1926,
+      "to_year": 1930,
+      "summary": "City route west of the State Capitol: NW 23rd St to Classen Blvd, north on Classen to 39th St, then west on 39th St. Moved to Western Ave in 1930 and May Ave in 1933.",
+      "sources": ["visitokc-alignments", "wikipedia-us66-ok"],
+      "via": "streets",
+      "turns": [
+        {
+          "streets": [["NW 23rd St"], ["N Classen Blvd"]],
+          "hint": [-97.5316, 35.4932]
+        },
+        {
+          "streets": [["NW 39th St"], ["N Classen Blvd"]],
+          "hint": [-97.5343, 35.5114]
+        },
+        {
+          "streets": [["NW 39th St", "NW 39th Expy", "State Hwy 66"], ["N May Ave"]],
+          "hint": [-97.5658, 35.5111]
+        }
+      ],
+      "prefer": ["N Classen Blvd", "NW 39th St"]
+    },
+    {
+      "id": "ok-1926-calumet-geary-bridgeport",
+      "name": "El Reno to Bridgeport via Calumet and Geary",
+      "from_year": 1926,
+      "to_year": 1934,
+      "summary": "Original dirt route that jogged north through Calumet, Geary and Bridgeport; replaced when the El Reno cut-off was completed in 1934.",
+      "sources": ["nps-road-segments"],
+      "via": "nps",
+      "waypoints": [[-98.1146, 35.5372], [-98.1186, 35.562], [-98.195, 35.6093], [-98.31, 35.625], [-98.37, 35.555], [-98.384, 35.537]]
+    },
+    {
+      "id": "ok-1926-beckham-section-roads",
+      "name": "Texola to Elk City on section-line roads via Delhi and Sayre",
+      "from_year": 1926,
+      "to_year": 1928,
+      "summary": "Initial 1926 alignment: E1240 Rd, Texola on Fifth St, N1680, E1250, N1750, E1260, N1810 and E1270 Roads to Delhi, N1870 Rd into Sayre, then Benton Blvd, N1900, E1170, N1960, E1160 and N2000 Roads into Elk City on Randall Ave. A later 1928-1931 alignment ran closer to today's road.",
+      "sources": ["wikipedia-us66-ok"],
+      "via": "nps",
+      "waypoints": [[-99.995, 35.221], [-99.7676, 35.1895], [-99.64, 35.29], [-99.4881, 35.3254], [-99.41, 35.41]],
+      "note": "End year 1928 is when Wikipedia's late-1920s alignment starts; the source gives no explicit end date for the 1926 roads."
+    }
+  ],
+  "not_yet_built": [
+    {
+      "name": "West Sapulpa to Bristow, 1926-1952 (replaced by a straighter road to the north)",
+      "source": "nps-road-segments"
+    },
+    {
+      "name": "Stroud area Ozark Trails segment, 1926-1930",
+      "source": "nps-road-segments"
+    },
+    {
+      "name": "Arcadia, about one mile east of town, 1926-1952",
+      "source": "nps-road-segments"
+    },
+    {
+      "name": "Oklahoma City Western Ave (1930-1933) and the Britton Rd beltline (1931-1953)",
+      "source": "visitokc-alignments"
+    },
+    {
+      "name": "Commerce downtown (1926-1952) and Quapaw dirt road (1926-1932)",
+      "source": "theroute66-ks-vinita"
+    },
+    {
+      "name": "Tulsa Skelly Drive (1959-, now I-44)",
+      "source": "wikipedia-us66-ok"
+    }
+  ]
+}
